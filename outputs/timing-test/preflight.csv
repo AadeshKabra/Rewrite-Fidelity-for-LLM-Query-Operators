@@ -1,0 +1,4 @@
+query_id,dataset,n_rows,gold_positives,gold_negatives,support_status,positive_rows_with_condition_mentions,report_gold_positives,report_gold_negatives,accuracy_reference
+bio_01,biodex,20,,,insufficient_support,0.0,0,20,abstract_reference_missing
+movie_batch_positive,movie,20,14.0,6.0,insufficient_support,,,,benchmark_sentiment
+movie_push_positive,movie_join,21,18.0,3.0,insufficient_support,,,,benchmark_sentiment

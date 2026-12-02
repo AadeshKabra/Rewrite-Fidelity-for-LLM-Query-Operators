@@ -1,0 +1,762 @@
+[
+  {
+    "query_id": "bio_01",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report nausea as an adverse drug reaction in the described patient(s) or treatment group",
+      "The provided title and abstract report vomiting as an adverse drug reaction in the described patient(s) or treatment group"
+    ],
+    "condition_keys": [
+      "nausea",
+      "vomiting"
+    ],
+    "condition_type": "crisp",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "bio_02",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report nausea as an adverse drug reaction in the described patient(s) or treatment group",
+      "The provided title and abstract report diarrhoea as an adverse drug reaction in the described patient(s) or treatment group"
+    ],
+    "condition_keys": [
+      "nausea",
+      "diarrhoea"
+    ],
+    "condition_type": "crisp",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "bio_03",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report a rash as an adverse drug reaction in the described patient(s) or treatment group",
+      "The provided title and abstract report fever as an adverse drug reaction in the described patient(s) or treatment group"
+    ],
+    "condition_keys": [
+      "rash",
+      "fever"
+    ],
+    "condition_type": "crisp",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "bio_04",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report headache as an adverse drug reaction in the described patient(s) or treatment group",
+      "The provided title and abstract report nausea as an adverse drug reaction in the described patient(s) or treatment group"
+    ],
+    "condition_keys": [
+      "headache",
+      "nausea"
+    ],
+    "condition_type": "crisp",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "bio_05",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report liver injury as an adverse drug reaction in the described patient(s) or treatment group",
+      "The provided title and abstract report kidney injury as an adverse drug reaction in the described patient(s) or treatment group"
+    ],
+    "condition_keys": [
+      "liver_injury",
+      "kidney_injury"
+    ],
+    "condition_type": "crisp",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "bio_06",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report fever as an adverse drug reaction in the described patient(s) or treatment group",
+      "The provided title and abstract report diarrhoea as an adverse drug reaction in the described patient(s) or treatment group"
+    ],
+    "condition_keys": [
+      "fever",
+      "diarrhoea"
+    ],
+    "condition_type": "crisp",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "bio_07",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report liver injury as an adverse drug reaction in the described patient(s) or treatment group",
+      "The provided title and abstract describe a clinically severe adverse drug reaction"
+    ],
+    "condition_keys": [
+      "liver_injury",
+      "severe"
+    ],
+    "condition_type": "subjective",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "bio_08",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report a rash as an adverse drug reaction in the described patient(s) or treatment group",
+      "The provided title and abstract present convincing evidence that a drug caused the reaction"
+    ],
+    "condition_keys": [
+      "rash",
+      "clear_causality"
+    ],
+    "condition_type": "subjective",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_01",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review expresses positive sentiment",
+      "The movie review discusses the acting"
+    ],
+    "condition_keys": [
+      "positive",
+      "acting"
+    ],
+    "condition_type": "subjective",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_02",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review expresses negative sentiment",
+      "The movie review discusses the plot"
+    ],
+    "condition_keys": [
+      "negative",
+      "plot"
+    ],
+    "condition_type": "subjective",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_03",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review expresses positive sentiment",
+      "The movie review discusses the plot"
+    ],
+    "condition_keys": [
+      "positive",
+      "plot"
+    ],
+    "condition_type": "subjective",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_04",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review expresses negative sentiment",
+      "The movie review discusses the acting"
+    ],
+    "condition_keys": [
+      "negative",
+      "acting"
+    ],
+    "condition_type": "subjective",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_05",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review expresses mixed feelings",
+      "The movie review discusses the acting"
+    ],
+    "condition_keys": [
+      "mixed",
+      "acting"
+    ],
+    "condition_type": "subjective",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_06",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review is enthusiastic",
+      "The movie review discusses the plot"
+    ],
+    "condition_keys": [
+      "enthusiastic",
+      "plot"
+    ],
+    "condition_type": "subjective",
+    "family": "conjunction",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "split",
+      "fuse",
+      "batch10",
+      "reorder"
+    ],
+    "comparisons": [
+      [
+        "reorder",
+        "split",
+        "reorder"
+      ],
+      [
+        "split",
+        "original",
+        "split"
+      ],
+      [
+        "fuse",
+        "split",
+        "fuse"
+      ],
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_batch_positive",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review expresses positive sentiment"
+    ],
+    "condition_keys": [
+      "positive"
+    ],
+    "condition_type": "crisp",
+    "family": "batch",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "batch10"
+    ],
+    "comparisons": [
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_batch_negative",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review expresses negative sentiment"
+    ],
+    "condition_keys": [
+      "negative"
+    ],
+    "condition_type": "crisp",
+    "family": "batch",
+    "map_instruction": "",
+    "plan_ids": [
+      "original",
+      "batch10"
+    ],
+    "comparisons": [
+      [
+        "batching",
+        "original",
+        "batch10"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_map_positive",
+    "dataset": "movie",
+    "conditions": [
+      "The movie review expresses positive sentiment"
+    ],
+    "condition_keys": [
+      "positive"
+    ],
+    "condition_type": "crisp",
+    "family": "filtermap",
+    "map_instruction": "Summarise the review in at most twelve words.",
+    "plan_ids": [
+      "original",
+      "filtermap_fused"
+    ],
+    "comparisons": [
+      [
+        "filtermap",
+        "original",
+        "filtermap_fused"
+      ]
+    ]
+  },
+  {
+    "query_id": "bio_map_nausea",
+    "dataset": "biodex",
+    "conditions": [
+      "The provided title and abstract report nausea as an adverse drug reaction in the described patient(s) or treatment group"
+    ],
+    "condition_keys": [
+      "nausea"
+    ],
+    "condition_type": "crisp",
+    "family": "filtermap",
+    "map_instruction": "Extract the drug names mentioned in the paper as a comma-separated string.",
+    "plan_ids": [
+      "original",
+      "filtermap_fused"
+    ],
+    "comparisons": [
+      [
+        "filtermap",
+        "original",
+        "filtermap_fused"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_push_positive",
+    "dataset": "movie_join",
+    "conditions": [
+      "The movie review expresses positive sentiment"
+    ],
+    "condition_keys": [
+      "positive"
+    ],
+    "condition_type": "crisp",
+    "family": "pushdown",
+    "map_instruction": "",
+    "plan_ids": [
+      "pushdown_orig",
+      "pushdown"
+    ],
+    "comparisons": [
+      [
+        "pushdown",
+        "pushdown_orig",
+        "pushdown"
+      ]
+    ]
+  },
+  {
+    "query_id": "movie_push_negative",
+    "dataset": "movie_join",
+    "conditions": [
+      "The movie review expresses negative sentiment"
+    ],
+    "condition_keys": [
+      "negative"
+    ],
+    "condition_type": "crisp",
+    "family": "pushdown",
+    "map_instruction": "",
+    "plan_ids": [
+      "pushdown_orig",
+      "pushdown"
+    ],
+    "comparisons": [
+      [
+        "pushdown",
+        "pushdown_orig",
+        "pushdown"
+      ]
+    ]
+  }
+]

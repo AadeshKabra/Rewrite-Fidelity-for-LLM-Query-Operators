@@ -1,0 +1,69 @@
+# Rewrite fidelity analysis
+
+Status: completed pilot. Control gate: **passed**.
+
+20 queries; 2 model(s); 3 repeats; 40, 42 rows per dataset; temperature 0; 1,000 paired row-bootstrap resamples.
+
+Models: ollama_chat/qwen2.5:7b, ollama_chat/llama3.2:3b.
+
+**Accuracy is intentionally omitted in fidelity-only mode.**
+
+| Rule | Valid comparisons | Calls saved/run | Rewrite effect (95% CI), pp | Looser / stricter rows | Delta F1 | Changed rows/call saved |
+|---|---:|---:|---:|---:|---:|---:|
+| batching | 32/32 | 36.00 | 14.82 [13.18, 16.67] | 3.72 / 2.31 | N/A | 0.1675 |
+| filtermap | 4/4 | 10.00 | 7.08 [3.75, 10.63] | 3.00 / 0.00 | N/A | 0.3000 |
+| fuse | 28/28 | 6.86 | 10.00 [8.48, 11.88] | 4.00 / 0.00 | N/A | 0.5833 |
+| pushdown | 4/4 | 2.00 | 0.00 [0.00, 0.00] | 0.00 / 0.00 | N/A | 0.0000 |
+| reorder | 28/28 | 4.39 | 0.00 [0.00, 0.00] | 0.00 / 0.00 | N/A | 0.0000 |
+| split | 28/28 | -6.86 | 9.88 [8.33, 11.70] | 0.00 / 4.00 | N/A | N/A |
+
+## Observed findings
+
+- The maximum absolute control effect was 0.00 percentage points across 32 comparisons.
+- Splitting changed an average 9.88 percentage points of decisions after noise correction. It used 6.86 additional calls per run on average. Looser/stricter counts and F1 are in the table; fusion compares the inverse plan shapes and is not independent evidence.
+- Valid filter/map fusion comparisons saved 10.00 calls per run on average, with a 7.08-point effect. Coverage is 4 comparison(s); unavailable model results are not treated as zero effects.
+
+## Interpretation and limits
+
+Biomedical F1 is disabled unless a separate, human-approved abstract-level reference is frozen for these exact texts and query definitions. Original BioDEX report labels and lexical visibility flags never serve as a fallback. Missing/unknown annotations are not negative labels. See accuracy_reference in comparisons.csv; row disagreement and cost remain label-independent.
+
+Effects are fractions of disagreements after subtracting within-plan noise; negative estimates are retained. Direction counts use majority decisions and count looser and stricter changes separately.
+
+Table values are macro means over query/model comparisons. Delta F1 averages only fully labeled queries with a trusted reference; unlabeled conjunctions are excluded. Zero-division precision/recall/F1 is 0, and gold support is recorded in comparisons.csv. Changed rows per saved call uses summed changed-row counts divided by summed mean savings, and is N/A for zero or negative savings.
+
+Confidence intervals resample row IDs within each query while keeping all repeats paired. They condition on the selected queries, models and repeats; they do not estimate generalisation to new queries, models or additional runs. Joined review/genre rows can share a review; the specified row bootstrap treats those output rows as units and may understate uncertainty from that dependence.
+
+Passing controls means no effect detected beyond the configured tolerance; it does not establish equivalence. Zero measured noise is possible for deterministic local inference and is not by itself evidence of caching.
+
+The output protocol uses schema-constrained batched/fused outputs, accepts one unambiguous JSON payload with surrounding prose, and discards map values for rejected rows. Retained map values remain validated. Malformed or incomplete decisions receive no validation retries. Submitted local transport retries are bounded at 1 and included in run-level call costs. costs.csv additionally includes failed-attempt overhead and flags unknown usage.
+
+BioDEX sampling is gold-enriched for diagnostic class coverage. Its F1, call rates and effects are conditional on this selected sample and are not population estimates. preflight.csv reports class support; visibility-review.csv flags positive labels without lexical evidence. Lexical hits do not certify visibility, negation or drug causality; that review remains explicit.
+
+**This is an exploratory pilot, not the full handoff study.** The full study requires approximately 20 queries, at least two models and larger frozen samples. Rare BioDEX labels and a small sample sharply limit accuracy conclusions.
+
+Complete comparisons: 124. Comparisons without query-level gold: 124. Labeled comparisons with no positive gold rows: 0.
+
+## Disagreement examples
+
+- **bio_01 / batching / ollama_chat/llama3.2:3b / biodex:31234627** (looser): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_01 / split / ollama_chat/qwen2.5:7b / biodex:31234627** (stricter): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_01 / fuse / ollama_chat/qwen2.5:7b / biodex:31234627** (looser): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_01 / batching / ollama_chat/qwen2.5:7b / biodex:31234627** (stricter): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_04 / split / ollama_chat/qwen2.5:7b / biodex:31234627** (stricter): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_04 / fuse / ollama_chat/qwen2.5:7b / biodex:31234627** (looser): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_04 / batching / ollama_chat/qwen2.5:7b / biodex:31234627** (stricter): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_05 / batching / ollama_chat/qwen2.5:7b / biodex:31234627** (looser): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_07 / split / ollama_chat/llama3.2:3b / biodex:31234627** (stricter): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_07 / fuse / ollama_chat/llama3.2:3b / biodex:31234627** (looser): Drug Induced Liver Injury by Prophylactic Administration of Albendazole.  Albendazole is used as a typical antiparasitic agent worldwide. The side effects of albendazole may include nausea, vomiting, abdominal pain, dizziness, headache, alopecia, and increased liver enzymes. Mild elevation of the liver enzyme has been reported in more than 10% of cases, but drug induced liver injury was reported to be very rare. A 30-year-old woman visited the Dong-A University Hospital with anorexia, nausea, jaundice, and elevated liver enzyme. For diagnosis, other acute hepatitis etiologies were excluded, but the prophylactic administration of albendazole w
+- **bio_07 / batching / ollama_chat/llama3.2:3b / biodex:26475804** (looser): Epidermal growth factor receptor-inhibition (EGFR-I) in the treatment of neuropathic pain.  BACKGROUND Neurobiological work has demonstrated that expression of mitogen-activated protein kinases (MAPK) is upregulated on neurones and glial cells after nerve damage. Furthermore, the epidermal growth factor receptor (EGFR) has been identified as having a key role in this process and subsequent interruption of this using EGFR-Inhibitors (EGFR-I), may improve neuropathic pain. The aim of this report was to explore if EGFR-I attenuated neuropathic pain in humans.   METHODS A selection of patients with neuropathic pain were treated off-label with one
+- **bio_07 / batching / ollama_chat/llama3.2:3b / biodex:29102620** (looser): Levels of Cytokines in Serum Associate With Development of Hepatocellular Carcinoma in Patients With HCV Infection Treated With Direct-Acting Antivirals.  Concern has arisen about the development of hepatocellular carcinoma (HCC) in patients with hepatitis C virus (HCV) infection treated with direct-acting antivirals (DAAs). To identify patients at risk for HCC, we evaluated serum levels of immune mediators before, during, and after DAA treatment of HCV infection. Our study included 13 patients who developed HCC within 18 months after treatment (3 with HCC recurrence and 10 with new HCC) and 10 patients who did not develop HCC (controls), wit
+
+Full raw responses and all disagreement rows are in borderline.csv and artifacts/. See summary.csv for condition-type, dataset and model breakdowns; comparisons.csv for individual precision, recall, F1, noise floors and confidence intervals.
+
+Failed execution attempts: 0. Costs in the main table cover successful complete runs only; failed-attempt request counts and observed tokens are reported separately in failures.csv. A transport failure may consume unobserved tokens. Raw failed outputs are retained in errors/.
+
+coverage.csv lists expected and completed runs for every plan/model, separately from failed-attempt counts.
+
+BioDEX gold is a union of expert-coded report reactions, which may include details absent from the title/abstract input.
+
+Filter/map accuracy here scores row inclusion only. Extracted map values are retained but not quality-scored.

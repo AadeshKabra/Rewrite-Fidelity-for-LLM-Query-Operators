@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+*.egg-info/
+reviews/
+
+# Local Claude Code permissions (machine-specific)
+.claude/settings.local.json
+
+# Data: only the frozen study sample is tracked
+data/*
+!data/study-v2/
+
+# Outputs: track summaries (CSV, JSON, report, figures), never raw per-run artifacts
+outputs/**/artifacts/
+outputs/**/errors/

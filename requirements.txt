@@ -1,0 +1,8 @@
+lotus-ai==1.2.4
+torch>=2.6
+pandas==2.3.3
+datasets>=3.0,<5
+# LOTUS requires NumPy <2; newer Arrow wheels require NumPy >=2.
+pyarrow>=15,<22
+python-dotenv>=1.0,<2
+matplotlib>=3.8,<4

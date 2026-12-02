@@ -1,0 +1,10 @@
+{
+  "nausea": "\\bnause(?:a|ated|ous)\\b",
+  "vomiting": "\\b(?:vomit\\w*|emesis|emetic)\\b",
+  "diarrhoea": "\\bdiarrh(?:oea|ea)\\b",
+  "rash": "\\b(?:rash\\w*|exanthem\\w*)\\b",
+  "fever": "\\b(?:fever\\w*|pyrexia|febrile)\\b",
+  "headache": "\\b(?:headache\\w*|cephalalgia)\\b",
+  "liver_injury": "\\b(?:liver|hepatic|hepatotoxic\\w*|hepatitis|jaundice|transaminitis)\\b",
+  "kidney_injury": "\\b(?:kidney|renal|nephrotoxic\\w*|nephritis)\\b"
+}

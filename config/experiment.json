@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "status": "proposed; team review required before experimental freeze",
+  "models": ["gpt-4o-mini", "gemini/gemini-2.5-flash"],
+  "temperature": 0,
+  "repeats": 5,
+  "seed": 724,
+  "pilot_rows": 200,
+  "full_rows": 1000,
+  "batch_size": 10,
+  "cache_enabled": false,
+  "cascade_enabled": false,
+  "pilot_queries": ["bio_01", "movie_batch_positive", "movie_map_positive", "movie_push_positive"],
+  "decisions_columns": ["query_id", "plan_id", "model", "run_idx", "row_id", "decision", "raw_response"],
+  "runs_columns": ["query_id", "plan_id", "model", "run_idx", "n_llm_calls", "input_tokens", "output_tokens", "wall_time_s"]
+}

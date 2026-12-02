@@ -1,0 +1,34 @@
+{
+  "version": 3,
+  "status": "Abstract-aligned accuracy requires separately approved human labels; report metadata is not abstract gold",
+  "models": [
+    "ollama_chat/qwen2.5:7b",
+    "ollama_chat/llama3.2:3b"
+  ],
+  "repeats": 5,
+  "temperature": 0,
+  "num_ctx": 16384,
+  "max_tokens": 2048,
+  "batch_size": 10,
+  "batch_output": "JSON object keyed by every required row ID; Boolean values; no additional properties",
+  "fused_output": "schema constrained; retained values must be strings <=512 characters; rejected values discarded",
+  "parser": "one unambiguous complete JSON payload; prose allowed; duplicate keys and incomplete syntax rejected",
+  "local_transport_retries": 1,
+  "retryable_http_statuses": [
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "validation_retries": 0,
+  "costs": "every submitted request including transport retries; failed-run overhead reported separately and in totals",
+  "seed": 724,
+  "min_gold_positives": 10,
+  "min_gold_negatives": 10,
+  "sampling": "shared deterministic gold-enriched diagnostic sample; not population-representative",
+  "visibility": "lexical evidence is a screening flag, not a gold correction or a human visibility label",
+  "accuracy": "No BioDEX F1 without frozen human-abstract labels; no report/lexical/AI fallback",
+  "input_scope": "Supplied title/abstract; drug-associated reactions in described patients/treatment group; background-only mentions do not suffice",
+  "full_run_gate": "Approved reference plus per-query class support; explicit fidelity-only mode may omit all accuracy"
+}

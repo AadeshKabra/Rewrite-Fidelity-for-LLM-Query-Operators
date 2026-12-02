@@ -1,0 +1,11 @@
+{
+  "complete_runs": 66,
+  "failed_runs": 0,
+  "physical_requests": 600,
+  "schema_validated_requests": 72,
+  "unique_response_timestamps": 600,
+  "all_counters_match_traces": true,
+  "report_metadata_class_support": true,
+  "abstract_reference_ready": false,
+  "accuracy_note": "Request/counter checks do not certify label validity; biomedical F1 is withheld pending approved abstract labels."
+}

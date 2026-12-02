@@ -1,0 +1,14 @@
+{
+  "python": "3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "lotus-ai": "1.2.4",
+    "pandas": "2.3.3",
+    "numpy": "1.26.4",
+    "torch": "2.14.1",
+    "matplotlib": "3.11.2",
+    "datasets": "4.8.5",
+    "litellm": "1.105.0",
+    "pyarrow": "21.0.0"
+  }
+}

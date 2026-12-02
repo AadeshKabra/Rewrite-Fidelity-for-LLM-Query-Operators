@@ -1,0 +1,15 @@
+query_id,class,requested,available,selected,sufficient
+bio_01,positive,10,135,14,True
+bio_01,negative,10,5865,186,True
+bio_02,positive,10,79,11,True
+bio_02,negative,10,5921,189,True
+bio_03,positive,10,36,10,True
+bio_03,negative,10,5964,190,True
+bio_04,positive,10,56,11,True
+bio_04,negative,10,5944,189,True
+bio_05,positive,10,29,10,True
+bio_05,negative,10,5971,190,True
+bio_06,positive,10,44,11,True
+bio_06,negative,10,5956,189,True
+bio_map_nausea,positive,10,270,20,True
+bio_map_nausea,negative,10,5730,180,True

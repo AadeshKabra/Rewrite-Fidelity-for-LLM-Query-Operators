@@ -1,0 +1,103 @@
+% Requires: \usepackage{booktabs,tabularx,array,graphicx}
+% Upload figures/effect_by_model.png and figures/effect_vs_calls.png to Overleaf.
+
+\section{Preliminary Results}
+\label{sec:results}
+
+All results come from the preliminary run (Section~\ref{sec:experiments}): 20 queries, 2 models, 40 rows per dataset (42 joined rows) and 3 repeats. All 124 planned comparisons are complete. Values are macro averages over query--model comparisons, and brackets give 95\% paired row-bootstrap intervals. These results describe this sample only; the full run (200 rows, 5 repeats) will test whether they hold.
+
+\subsection{Controls and noise}
+
+Both prompt-preserving rules behaved exactly as predicted. Across all 32 control comparisons, reorder and pushdown changed \textbf{no} row decision, so the measured effect was 0.00 percentage points (pp) with an interval of $[0.00, 0.00]$. Both rules still saved calls: reorder saved 4.4 calls per run on average, because on most movie queries the reversed order applies the more selective condition first (on BioDEX it cost 1.4 calls more), and pushdown saved 2.0, by evaluating each review once instead of once per joined row. These are pure cost savings at no measurable cost in fidelity.
+
+Run-to-run noise was close to zero. The mean self-disagreement was 0.05\% for original plans and 0.12\% for rewrites, with a maximum of 5\% in a single comparison. At temperature~0 on a single local server, both models are nearly deterministic. As a result, the noise-adjusted effect below is very close to the raw fraction of rows whose decision changed. This contrasts with the larger rerun variance reported in prior work~\cite{hassanzadeh}. One possible reason is that a single local server processing one request at a time avoids sources of nondeterminism present in shared, batched serving; we have not tested this.
+
+\subsection{Effect of each rewrite}
+
+\begin{table}[t]
+  \centering
+  \small
+  \caption{Noise-adjusted rewrite effect and cost by rule (macro mean over query--model comparisons). Looser/stricter rows are mean counts per comparison (of 40 rows).}
+  \label{tab:results-rule}
+  \begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}X
+                                  >{\centering\arraybackslash}p{0.65cm}
+                                  >{\centering\arraybackslash}p{1.95cm}
+                                  >{\centering\arraybackslash}p{1.05cm}
+                                  >{\centering\arraybackslash}p{0.85cm}@{}}
+    \toprule
+    Rule & Calls saved & Effect, pp [95\% CI] & Looser / stricter & Rows per call \\
+    \midrule
+    Batching       & 36.0 & 14.8 [13.2, 16.7] & 3.7 / 2.3 & 0.17 \\
+    Filter+map     & 10.0 & 7.1 [3.8, 10.6]   & 3.0 / 0.0 & 0.30 \\
+    Fuse           & 6.9  & 10.0 [8.5, 11.9]  & 4.0 / 0.0 & 0.58 \\
+    Split          & $-6.9$ & 9.9 [8.3, 11.7] & 0.0 / 4.0 & N/A \\
+    \midrule
+    Reorder (ctrl.)  & 4.4 & 0.0 [0.0, 0.0] & 0 / 0 & 0 \\
+    Pushdown (ctrl.) & 2.0 & 0.0 [0.0, 0.0] & 0 / 0 & 0 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Table~\ref{tab:results-rule} gives the main result. Every prompt-changing rule changed a substantial fraction of decisions, between 7 and 15 pp. Every prompt-preserving rule changed none. This is the separation that the two-class view of rewrites~\cite{kim} predicts, and here it is observed on real models.
+
+\paragraph{Batching} has the largest effect (14.8 pp) and the largest saving: 36 calls per run, because ten rows share one prompt. Its changes go in \emph{both} directions, 3.7 looser and 2.3 stricter rows on average. Batching therefore does not simply make the model more or less permissive. It changes how individual rows are judged, likely because neighboring rows in the same prompt influence each decision.
+
+\paragraph{Split and fuse} are the same comparison in opposite directions: both measure the combined-predicate prompt against the sequential one. Asking about each condition separately is consistently \textbf{stricter}. In every comparison, rows that the combined prompt accepted were rejected once each condition was judged on its own, and no row moved the other way. Splitting also \emph{costs} 6.9 calls per run, so it is a rewrite an optimizer would not choose for cost. Conversely, fusing two conditions into one prompt saves calls but makes the filter looser, with 0.58 changed rows per call saved.
+
+\paragraph{Filter+map fusion} saves 10 calls per run and changes 7.1 pp of inclusion decisions. All of these changes are looser: asking the model to filter and extract in one prompt makes it keep more rows.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/effect_vs_calls.png}
+  \caption{Cost--fidelity trade-off. Each point is one rule: calls saved per run against the noise-adjusted effect, with 95\% CIs. The controls lie on the zero-effect line; every prompt-changing rule lies well above it.}
+  \label{fig:tradeoff}
+\end{figure}
+
+Figure~\ref{fig:tradeoff} shows the trade-off directly. No prompt-changing rule saves calls without changing answers. Batching buys the largest saving with the largest change but the lowest rate (0.17 changed rows per call saved). Fusion changes fewer rows in absolute terms but more per call saved (0.58).
+
+\subsection{Differences by dataset and model}
+
+\begin{table}[t]
+  \centering
+  \small
+  \caption{Rewrite effect (pp) by dataset and by model.}
+  \label{tab:results-breakdown}
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+     & \multicolumn{2}{c}{Dataset} & \multicolumn{2}{c}{Model} \\
+    \cmidrule(lr){2-3}\cmidrule(l){4-5}
+    Rule & BioDEX & Movie & Llama-3B & Qwen-7B \\
+    \midrule
+    Batching   & 2.2 & 27.4 & 19.7 & 9.9 \\
+    Filter+map & 1.2 & 12.9 & 10.4 & 3.8 \\
+    Fuse       & 0.8 & 22.3 & 10.0 & 10.0 \\
+    Split      & 0.8 & 22.0 & 9.9  & 9.9 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Table~\ref{tab:results-breakdown} shows that the effects are concentrated in the \textbf{movie} queries. On BioDEX, every prompt-changing rule changed at most 2.2 pp of decisions. On movie reviews, the same rules changed 13--27 pp. One plausible explanation is that the BioDEX conditions ask about specific, explicitly reported reactions, while the movie conditions ask about sentiment and content that a review expresses less directly, which leaves more room for the prompt's framing to matter. Testing this explanation requires the full run and a per-query analysis.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/effect_by_model.png}
+  \caption{Noise-adjusted rewrite effect by model, with 95\% CIs.}
+  \label{fig:by-model}
+\end{figure}
+
+Model size matters for the rules that change the \emph{output format} (Figure~\ref{fig:by-model}). The smaller Llama-3.2-3B is twice as sensitive to batching as Qwen2.5-7B (19.7 vs.\ 9.9 pp), and its batching changes are mostly looser (6.4 looser vs.\ 1.6 stricter rows), whereas Qwen's are mostly stricter (1.1 vs.\ 3.0). Llama is also more sensitive to filter+map fusion (10.4 vs.\ 3.8 pp). By contrast, split and fuse affect both models equally (9.9--10.0 pp). Changing how a predicate is \emph{worded} therefore seems to affect both models alike, while asking for a different \emph{output structure} affects the smaller model more.
+
+\subsection{Example of a changed row}
+
+The rows that change are typically genuinely ambiguous. In one BioDEX paper, the abstract first lists nausea and vomiting as \emph{known} side effects of the drug in general, and then describes a patient who presented with nausea. Whether this paper ``reports nausea as an adverse reaction in the described patient'' depends on how the background sentence is read. Different rewrites resolve this ambiguity differently for the same row: splitting rejects it, fusing accepts it, and batching flips it in either direction depending on the model. As stated in Section~\ref{sec:method}, we do not judge which answer is correct; such examples show \emph{where} rewrites change answers, not whether the change helps.
+
+\subsection{Limitations of these results}
+
+\begin{itemize}
+  \item \textbf{Small sample.} The run uses 40 rows and 3 repeats. Intervals resample rows within the selected queries and do not capture variation across queries or models.
+  \item \textbf{Enriched sample.} Rows were selected to contain positive examples, so the effect sizes are not population estimates.
+  \item \textbf{Split and fuse are not independent.} They measure the same pair of prompts in opposite directions.
+  \item \textbf{Shared reviews in the join.} Joined rows that share a review are treated as independent in the bootstrap, which may understate uncertainty for pushdown.
+  \item \textbf{No accuracy.} We measure whether answers change, not whether they improve.
+\end{itemize}
+The full run (200 rows, 5 repeats) is planned for the final report and addresses the first of these directly.

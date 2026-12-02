@@ -1,0 +1,1432 @@
+{
+  "schema":{
+    "fields":[
+      {
+        "name":"row_id",
+        "type":"string"
+      },
+      {
+        "name":"base_id",
+        "type":"string"
+      },
+      {
+        "name":"text",
+        "type":"string"
+      },
+      {
+        "name":"movie_id",
+        "type":"string"
+      },
+      {
+        "name":"genre",
+        "type":"string"
+      }
+    ],
+    "primaryKey":[
+      "row_id"
+    ],
+    "pandas_version":"1.4.0"
+  },
+  "data":[
+    {
+      "row_id":"join:de6b685925a4e99bae2382f2",
+      "base_id":"movie:2559403",
+      "text":"A Star is Born will tug at the heartstrings of even those who have seen this story play out time and time again.",
+      "movie_id":"a_star_is_born_2018",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:e1ba3b015bda8f168def4dc9",
+      "base_id":"movie:2597003",
+      "text":"The late unsuperness of our heroes may be a real guide, a source of hope rather than disappointment.",
+      "movie_id":"avengers_endgame",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:ec7e4da756d12ecc3ceeed9c",
+      "base_id":"movie:2834394",
+      "text":"The best kind of popcorn movie with aspirations to a monumental tone and a feeling of grave importance to its razzle dazzle.",
+      "movie_id":"dune_2021",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:7e94e55128f96991b57c9152",
+      "base_id":"movie:1172466",
+      "text":"[H]umanistic and unsentimental, like some lost science fiction flick from the 70s that's just been rediscovered.",
+      "movie_id":"28_days_later",
+      "genre":"Horror"
+    },
+    {
+      "row_id":"join:b192b434fe4489d82b1bd548",
+      "base_id":"movie:2822500",
+      "text":"Black Widow is not as tedious and self-serious an entry as some of them. But that is setting the bar low.",
+      "movie_id":"black_widow_2021",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:89388e99a2d557b67d4b417a",
+      "base_id":"movie:2508690",
+      "text":"With sociopolitical issues at the core of this thriller, Widowsis able to tackle many themes while planning a heist on top.",
+      "movie_id":"widows_2018",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:6a292801d5638f274f5b9103",
+      "base_id":"movie:2552891",
+      "text":"Personally, I think that most people will either like this movie or love it.",
+      "movie_id":"avengers_infinity_war",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:ec602111fa7a2d49af1f7a8b",
+      "base_id":"movie:2598960",
+      "text":"Toy Story 4 lacks the heart and originality of the original trilogy but it remains a fun distraction with Woody and the gang.",
+      "movie_id":"toy_story_4",
+      "genre":"Animation"
+    },
+    {
+      "row_id":"join:164aa74bc724769dfa1842d3",
+      "base_id":"movie:2316391",
+      "text":"More befuddled, plot-wise, than just about any other superhero epic of the last decade, Batman v Superman nevertheless deserves points for creating a vision of modern America that feels truly fractured.",
+      "movie_id":"batman_v_superman_dawn_of_justice",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:c469ec664588909977bd75e1",
+      "base_id":"movie:102688688",
+      "text":"In the vacuum of Maverick\u2019s 130 minute run, a disarming wistfulness, and a friendliness, give interesting shape to what could have been mere pointless rehash.",
+      "movie_id":"top_gun_maverick",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:e00b189c81c4fda7e97e4053",
+      "base_id":"movie:2397159",
+      "text":"It's a winner! Every bit the Amazonian warrior princess, Gal Gadot leaps onto the screen in a smartly written girls' own superhero adventure with an appealing mix of action, romance, humour and spectacular effects.",
+      "movie_id":"wonder_woman_2017",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:278097abd6376f7264daf192",
+      "base_id":"movie:2649226",
+      "text":"Bong effortlessly blends the horrific and the comic en route to the icebox talk that has viewers questioning their own attitudes and beliefs through the unanswered mysteries of the story.",
+      "movie_id":"parasite_2019",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:98392324295e5791cbe95748",
+      "base_id":"movie:102779544",
+      "text":"Strictly on its own terms, \u201cAnt-Man and the Wasp: Quantumania\u201d isn\u2019t much.",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:43805afc88585ef8f30c5186",
+      "base_id":"movie:102779528",
+      "text":"In terms of scale and importance&#44; Ant-Man and the Wasp&#58; Quantumania is an enormous step forward&#44; but there are some growing pains that come along with it&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:4c1a20e9701b5c2ee94a1eb5",
+      "base_id":"movie:2481043",
+      "text":"A modest yet fun movie full of energetic action sequences, great special effects and efficient performances. [Full review in Spanish]",
+      "movie_id":"solo_a_star_wars_story",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:2c9aa77a4cfe99745d7bfcf8",
+      "base_id":"movie:2755742",
+      "text":"This has a few saving graces with Chris Pine and Kristen Wiig. I still love what this character represents but want them to have top quality and writing for the next one.",
+      "movie_id":"wonder_woman_1984",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:2e29b3cf4553053b3627fc92",
+      "base_id":"movie:2518375",
+      "text":"From start to finish the moon landing segment is arguably the most sensational bit of filmmaking I've had the pleasure of witnessing in all of 2018.",
+      "movie_id":"first_man",
+      "genre":"History"
+    },
+    {
+      "row_id":"join:5e4d348430f1418c0713c8f4",
+      "base_id":"movie:2628181",
+      "text":"Ad Astra is a visually astonishing movie and its director reminds us once again that the genre doesn't matter when telling a story about a man who wants to know more about himself. [Full Review in Spanish]",
+      "movie_id":"ad_astra",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:80cc10fb7acbcd515c63e261",
+      "base_id":"movie:2833333",
+      "text":"Flawed as it is, \"Dune\" is a passion project, an ambitious film that feels more honest than 90% of blockbusters that are released each year. [Full review in Spanish]",
+      "movie_id":"dune_2021",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:f0b2ddb0e0f01ef5f432e1de",
+      "base_id":"movie:1169980",
+      "text":"The deep thematic concerns are never fully developed, but the characters are, and the story compels. Also, the movie's pretty scary.",
+      "movie_id":"28_days_later",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:498e063554b9f0a6c13c5047",
+      "base_id":"movie:102779490",
+      "text":"Marvel meets Star Wars kicks off the MCU Phase 5 with pure insanity and action&#46; Paul Rudd continues to deliver great humor&#44; but Jonathan Majors as Kang is the standout&#44; as he commands attention in every scene he&apos;s in&#46; It&apos;s not perfect&#44; but it&apos;s fun&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:1cd55798351ef4db16fb2828",
+      "base_id":"movie:102781469",
+      "text":"One of Marvel&apos;s most visually inventive films with fantastical world-building&#44; and the franchise&apos;s most imposing villain yet in Kang the Conqueror&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:27fd446456d9ed564b00785b",
+      "base_id":"movie:2688460",
+      "text":"Judged on equal footing as all other superhero films, as it and all movies should be, this is a terrific action film, a sly take on gender politics of the early 1900s, and a wonderfully crafted antiwar picture.",
+      "movie_id":"wonder_woman_2017",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:dc23a0b695d0ef5f226bd059",
+      "base_id":"movie:2539629",
+      "text":"A star turn for Momoa, who leads the ridiculousness of this anarchic, campy superhero outing with serious energy and charm. Another promising move for the DCEU.",
+      "movie_id":"aquaman_2018",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:8851cde0c19092b80633599b",
+      "base_id":"movie:2382871",
+      "text":"Unlike any of its predecessors, Logan feels organic and, despite being loaded with plenty of references and Easter eggs, manages to work well as a standalone film.",
+      "movie_id":"logan_2017",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:ae2198fa6e77f5faaf280e28",
+      "base_id":"movie:2646681",
+      "text":"The way the plots are spun, taking into account the bulky footage, is very admirable [in the hands of Thelma Schoonmaker]. [Full review in Spanish]",
+      "movie_id":"the_irishman",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:e7b7d5caf438b5caf0e962f0",
+      "base_id":"movie:2459794",
+      "text":"The feelings of loss and envy running through the film...add a level of emotional complexity to Black Panther beyond anything you might reasonably have expected.",
+      "movie_id":"black_panther_2018",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:98743699dc887211553d5054",
+      "base_id":"movie:2753843",
+      "text":"[D]espite the plot's shopworn elements, there's a warm, nurturing vibe driving \"Wonder Woman 1984.\"",
+      "movie_id":"wonder_woman_1984",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:7341bfca025a003caa622cd6",
+      "base_id":"movie:102779563",
+      "text":"The best entry of the trilogy&#46; Higher stakes&#44; dangers and repercussions within the trippy Quantum Realm and for the rest of the MCU&#46; Jonathan Majors is fantastic as Kang&#44; the next big villain for Marvel&#46; &#91;Full review in Spanish&#93;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:ddd7c62b3af447300d1f5ae0",
+      "base_id":"movie:102760710",
+      "text":"The Na&#8217;vi aren&#8217;t just &#8220;fighting the good fight&#8221; this time around&#46; Avatar&#58; The Way of Water is about perseverance&#44; loyalty&#44; and the lengths they go to keep their family safe&#46; ",
+      "movie_id":"avatar_the_way_of_water",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:e07b1ae1fdb94add172dff69",
+      "base_id":"movie:2576876",
+      "text":"A definite skip.",
+      "movie_id":"suicide_squad_2016",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:b572ce947fa507262adcb82d",
+      "base_id":"movie:2473255",
+      "text":"It's overlong, overcrowded and over here. But it gives everyone a go on the tricycle and propels each to dramatic (if not exactly fresh) catastrophes.",
+      "movie_id":"avengers_infinity_war",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:7cdf5b16e5694471af2396e2",
+      "base_id":"movie:2356181",
+      "text":"Some grossly overstated dialogue keeps an immensely fascinating story and inventive visualization of a human-alien struggle to communicate from touching our tenderest sci-fi cinema soft-spots.",
+      "movie_id":"arrival_2016",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:9047dbc7f26e32063e7bb6f5",
+      "base_id":"movie:2459535",
+      "text":"Normally I'm inclined to not see comic-book movies in the first place, but this is one I'd like to see a second time.",
+      "movie_id":"black_panther_2018",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:18055f61456251920ef739fe",
+      "base_id":"movie:2557616",
+      "text":"This IT, is an exceptional page-to-screen translation, a visceral and gut-wrenching horror story filled with unrelenting tension and delicious frights.",
+      "movie_id":"it_2017",
+      "genre":"Horror"
+    },
+    {
+      "row_id":"join:5fa442667688d93d2a41a234",
+      "base_id":"movie:2241890",
+      "text":"Producer Luc Besson and director Olivier Megaton appear to have forgotten what made the earlier Taken movies such guilty-pleasure hits.",
+      "movie_id":"taken_3",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:867d6ac7e9b6150b41350edf",
+      "base_id":"movie:2709173",
+      "text":"The Rise of Skywalker is so scared of doing something wrong that, by the end, it doesn't do much at all.",
+      "movie_id":"star_wars_the_rise_of_skywalker",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:3174323a9509d6802e4af82d",
+      "base_id":"movie:102779597",
+      "text":"Quantunmania is colorful, original, and different, and corrects the mistakes that Marvel has made during these three years of experimentation. [Full review in Spanish]",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:958e431fb3abfdb446dcaf5d",
+      "base_id":"movie:2306411",
+      "text":"Star Wars: The Force Awakens dazzles audiences with a surface of nostalgic fun made shiny new-but beneath that mask, if you care to notice it, lurks an abyss of futility.",
+      "movie_id":"star_wars_episode_vii_the_force_awakens",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:5828586ec188431e7f2a7993",
+      "base_id":"movie:2666866",
+      "text":"It's certainly not perfect, but with a ton of bright spots - including an ode to Marilyn Monroe - BIRDS OF PREY manages to take flight near the end of the first act making for an engagingly giddy ride.",
+      "movie_id":"birds_of_prey_2020",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:2eddb4c9e4d5bca39efbea30",
+      "base_id":"movie:2120496",
+      "text":"More puzzling than it is unwatchable, squandering some really quite exceptional moments under the weight of a dreary and dull tale.",
+      "movie_id":"snow_white_and_the_huntsman",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:6839e64a1a08ad40602244f6",
+      "base_id":"movie:2688460",
+      "text":"Judged on equal footing as all other superhero films, as it and all movies should be, this is a terrific action film, a sly take on gender politics of the early 1900s, and a wonderfully crafted antiwar picture.",
+      "movie_id":"wonder_woman_2017",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:87cc667a5b2733b33eeaa3d3",
+      "base_id":"movie:2457775",
+      "text":"Like all the best comics movies, this one's got a villain (Michael B. Jordan) so compelling he nearly steals the show from the hero (Chadwick Boseman).",
+      "movie_id":"black_panther_2018",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:19c339751102244cfea9ef10",
+      "base_id":"movie:2699630",
+      "text":"It is not the best superhero movie that boast around so much, but it is one where you can have a good time. [Full review in Spanish]",
+      "movie_id":"black_panther_2018",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:c053d04a050af40432ce3118",
+      "base_id":"movie:2261481",
+      "text":"Essentially, the story is one extended, spectacular car chase, which changes directions mid-movie to retrace its own footsteps as the stunts grow bigger and more outrageous with each passing mile.",
+      "movie_id":"mad_max_fury_road",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:2323af64bd6403950dbfc81b",
+      "base_id":"movie:2725469",
+      "text":"A shaggy dog story wrapped in a fairytale...Tarantino respects the Chekhovian rule that if you show a flamethrower earlier in the movie, you have to use it later.",
+      "movie_id":"once_upon_a_time_in_hollywood",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:b0617e5080111ba191b66fb7",
+      "base_id":"movie:2598180",
+      "text":"There is a fresh, creative heartbeat pumping at the center of Captain Marvel that wills it into being something special, even if it could have been somewhat more so.",
+      "movie_id":"captain_marvel",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:3eec738e681eacdbde0a5c90",
+      "base_id":"movie:102663959",
+      "text":"With a sweeping soundtrack, actual detective work, and a surprising turn by a capable Pattinson leading a great cast, this Caped Crusader is learning to be better than he was yesterday in a city losing hope... a reconstruction of the superhero genre?",
+      "movie_id":"the_batman",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:6e6b1f292bcfce28cce12aa2",
+      "base_id":"movie:2437056",
+      "text":"Ribbing wisecracks, courtesy of co-writer Joss Whedon, jar with director Zack Snyder's oppressive, dour approach to the source material.",
+      "movie_id":"justice_league_2017",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:4fc5ee5d3d23b196a94cd8fa",
+      "base_id":"movie:2375090",
+      "text":"La La Land offers a warming, renewing sense of magic and hope in the world, the perfect antidote to all the chaos of the present. In the end it's an unapologetically bona fide love affair with love and dreams.",
+      "movie_id":"la_la_land",
+      "genre":"Romance"
+    },
+    {
+      "row_id":"join:f9e0f6f69f7d4ac2ae2988fc",
+      "base_id":"movie:2567862",
+      "text":"Brie Larson seems oddly detached from the proceedings.",
+      "movie_id":"captain_marvel",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:7d7a021d553d63f80edbea02",
+      "base_id":"movie:2522243",
+      "text":"Full of the music you will fondly remember and featuring one of the most immersive performances by an actor EVER, \"Bohemian Rhapsody\" is a musical masterpiece.",
+      "movie_id":"bohemian_rhapsody",
+      "genre":"Lgbtq+"
+    },
+    {
+      "row_id":"join:d41f569bf3122de9dc637854",
+      "base_id":"movie:102662495",
+      "text":"At its best, The Batman is a helluva tough-guy yarn -- an entertaining pulp-fiction epic under the guise of sure-thing blockbuster. At its worst, it\u2019s the cinematic equivalent of a mixtape.",
+      "movie_id":"the_batman",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:c328343904a2058ee03c8a2c",
+      "base_id":"movie:2637645",
+      "text":"A study of descent into primal levels of reaction. Forget about superheroes. There are none to be seen in this version of Gotham. [Full review in Spanish].",
+      "movie_id":"joker_2019",
+      "genre":"Crime"
+    },
+    {
+      "row_id":"join:8c3157d8c8e1a8b632277786",
+      "base_id":"movie:2636731",
+      "text":"The hilarious, thrilling, and thought-provoking Parasite is a master class of tone control.",
+      "movie_id":"parasite_2019",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:395b3e9eee68e400a1769058",
+      "base_id":"movie:2589991",
+      "text":"This film is technically well executed and there is nothing inherently wrong with it as a relaxed viewing experience, but HALLOWEEN deserved to be so much more.",
+      "movie_id":"halloween_2018",
+      "genre":"Horror"
+    },
+    {
+      "row_id":"join:a39b81b3000d4ed590c6bd74",
+      "base_id":"movie:2588931",
+      "text":"While it'll never replace the near perfection of the original film, Aladdin has the kind of grand spectacle a younger generation expects from a trip to the movies and simultaneously takes their parents on a magic carpet ride back to their youths.",
+      "movie_id":"aladdin",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:26b34b8f85290210af3061c3",
+      "base_id":"movie:102780692",
+      "text":"Despite being an example of why a movie shouldn&#8217;t be shot almost entirely in The Volume&#44; every time Jonathan Majors steps on screen as Kang&#44; Ant-Man and The Wasp&#58; Quantumania is an epic tale to astonish and a monumental chapter in the Multiverse Saga&#46; ",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:79692b047a46a3897dc49c9f",
+      "base_id":"movie:2654388",
+      "text":"An exhilarating and emotional end to the saga, full of action, delight and visual splendour.",
+      "movie_id":"star_wars_the_rise_of_skywalker",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:492809db2e4afc1819510d7c",
+      "base_id":"movie:2241147",
+      "text":"No obvious connection to Takens passim other than its focus on a middle-aged man who'll punch or shoot anyone with a Slavic accent.",
+      "movie_id":"taken_3",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:42d8b78f00681f76559e3156",
+      "base_id":"movie:2519593",
+      "text":"The chemistry shared by Gaga and Cooper - whether on stage during the movie's dynamic live music sequences, or casually swapping lines walking along a street - is at once appealing, involving and concerning.",
+      "movie_id":"a_star_is_born_2018",
+      "genre":"Romance"
+    },
+    {
+      "row_id":"join:6c72d75c657490f84a57d7f0",
+      "base_id":"movie:2654467",
+      "text":"In the end, it feels like a film that has completely lost its nerve.",
+      "movie_id":"star_wars_the_rise_of_skywalker",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:42690e5b279f501791639829",
+      "base_id":"movie:102686359",
+      "text":"... the story is deadite simple, the framework for a character piece exploring the consequences of ego, power, and grief. Sam Raimi injects a welcome dose of gothic horror into the MCU... parental guidance is highly suggested.",
+      "movie_id":"doctor_strange_in_the_multiverse_of_madness",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:880d2844ee559e6f95e420ba",
+      "base_id":"movie:2657555",
+      "text":"It all feels just a little underwhelming, but John Williams' done-to-death score swells to hopefully convince you that you are indeed having an awesome experience, and [Daisy] Ridley, in particular, acts her heart out.",
+      "movie_id":"star_wars_the_rise_of_skywalker",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:f5868a0aeca407f083becc61",
+      "base_id":"movie:2619649",
+      "text":"A well executed work, with extraordinary performances, an impeccable production design and a memorable soundtrack, however, there is something that makes this one of the best feature films from Tarantino. [Full Review in Spanish]",
+      "movie_id":"once_upon_a_time_in_hollywood",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:da9fcfa34381114b5f896dc4",
+      "base_id":"movie:2579893",
+      "text":"Surprisingly smaller-scale and lighter than INFINITY WAR, with disappointing action to boot, but it ends on a high note and the key characters get pushed in interesting directions.",
+      "movie_id":"avengers_endgame",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:b1a5fe50060eb24654487869",
+      "base_id":"movie:2565545",
+      "text":"The Brie Larson film has more similarities with Phase 1 MCU and it's not necessarily a bad thing. but it does feel like a step backwards. [Full Review in Spanish]",
+      "movie_id":"captain_marvel",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:c97100d4bf0e6b429556e565",
+      "base_id":"movie:2360340",
+      "text":"It's a slog of exposition but offers glimpses of better sequels.",
+      "movie_id":"doctor_strange_2016",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:60a7b635d7244a38c409a12a",
+      "base_id":"movie:2608748",
+      "text":"If it's not top-drawer QT, Once Upon A Time In Hollywood is at once an engaging buddy comedy, an intoxicating fact and fiction mash-up, gorgeous filmmaking and a valentine to the movies that delivers geek nirvana.",
+      "movie_id":"once_upon_a_time_in_hollywood",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:2f7f01906fd9b3c409bf7be9",
+      "base_id":"movie:2478117",
+      "text":"Best of all, the movie is different.",
+      "movie_id":"solo_a_star_wars_story",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:e1bb3560eb87c64c05ae06bb",
+      "base_id":"movie:2507819",
+      "text":"If the previous film was a bubbly champagne cocktail of a superhero movie, its sequel is something flatter and more concussive-akin to a series of vodka shots. Bottom line though, as long Paul Rudd is invited, it's still a party.",
+      "movie_id":"ant_man_and_the_wasp",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:79edfeddf2fea36f0f0b9e84",
+      "base_id":"movie:102664602",
+      "text":"However bleak and disturbing the movie might be, The Batman's grittiness is in service of an unexpectedly optimistic message, and Reeves brings some much-needed glimmers of hope to this otherwise gloomy picture. ",
+      "movie_id":"the_batman",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:f75b9c2222dce6a8e97c15d3",
+      "base_id":"movie:2150739",
+      "text":"...seriously, how often do we want to escape into worlds that are hell-bent on ravaging our sense of security with invading aliens and furious natural disasters?",
+      "movie_id":"2012",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:57931e6746654234685ea37d",
+      "base_id":"movie:102780513",
+      "text":"Rudd&#8217;s charisma brings a lightness of touch&#44; and he provides some genuinely funny moments in the film&#46; Majors brings the secret sauce as a great cartoon villain&#44; but the talky script and messy action scenes suck away much of the fun&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:4b91e44fe8c1c0f3d5fb3ab8",
+      "base_id":"movie:2490547",
+      "text":"A combination of thrilling stunts, insane daring and clever writing make this a stunning piece of action cinema.",
+      "movie_id":"mission_impossible_fallout",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:86e4a071199a488ef6c3dedc",
+      "base_id":"movie:102780725",
+      "text":"While I had fun with this film&#44; I was disappointed&#46; That being said&#44; the movie is worth it just for Jonathan Majors&#46; ",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:5e6b9dc48304611c3c99a677",
+      "base_id":"movie:2375090",
+      "text":"La La Land offers a warming, renewing sense of magic and hope in the world, the perfect antidote to all the chaos of the present. In the end it's an unapologetically bona fide love affair with love and dreams.",
+      "movie_id":"la_la_land",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:295e55772bfe15e2dc76ec4d",
+      "base_id":"movie:2494765",
+      "text":"Even as Fallout marches to a surprisingly generic ticking-clock-and-explosive climax, the action is energised by Cruise's wild zeal.",
+      "movie_id":"mission_impossible_fallout",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:1e0f582fd5e396efa4c21818",
+      "base_id":"movie:2477011",
+      "text":"A $175 million, effect-laden sci-fi epic that's pitched at the level of a Tonight Show With Jimmy Fallon sketch- it's \"hey, remember that thing: The Movie\" (Living Life Fearless)",
+      "movie_id":"ready_player_one",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:9f40b598c038808771b5be5d",
+      "base_id":"movie:2242565",
+      "text":"With a damp squib of a sequel under its belt, the 'Taken' franchise grinds to an utterly underwhelming finale.",
+      "movie_id":"taken_3",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:61ea45495b01fb466f2ecc2a",
+      "base_id":"movie:1854919",
+      "text":"Actors say silly lines with deadly seriousness. Exposition is wielded like a sledgehammer. All you can do is grit your teeth and wait for the next wave of destruction.",
+      "movie_id":"2012",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:475ad325b342fb0bfa87c974",
+      "base_id":"movie:2849087",
+      "text":"These are complex dynamics. It's a reason why Dune has been so tough to crack in this medium. I think Villeneuve has done it.",
+      "movie_id":"dune_2021",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:84f4bd616fe5dd34daf98f31",
+      "base_id":"movie:102779553",
+      "text":"Ant-Man and the Wasp&#58; Quantumania is an epic sci-fi adventure that explores the family dynamics against the backdrop of a sci-fi war movie&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:307a905acaa10cdbc2d9ee64",
+      "base_id":"movie:2699533",
+      "text":"Parasite is a masterful piece of social satire and dark comedy, a scathing portrait of both the upper and lower classes.",
+      "movie_id":"parasite_2019",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:b9a991943b93f4298e819c3f",
+      "base_id":"movie:2748670",
+      "text":"It's baffling that this movie struggled with its storyline to such a distressing degree.",
+      "movie_id":"suicide_squad_2016",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:589e5a1a16ce5ee17bea1465",
+      "base_id":"movie:2131078",
+      "text":"If you're going to mess with a fairy tale, then you'd better mess with it well. \"Snow White and the Huntsman\" toes the line - very closely - but eventually falls on the right side of it, once you get past the first half hour or so.",
+      "movie_id":"snow_white_and_the_huntsman",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:cb270cc9452586c5e8bca9fd",
+      "base_id":"movie:2324906",
+      "text":"Even if it's a great movie for the genre, the movie is far from perfect. [Full review in Spanish]",
+      "movie_id":"captain_america_civil_war",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:c6ebb219385288ee92a3a2dd",
+      "base_id":"movie:2791448",
+      "text":"Another mammoth slice of superhero mayhem...",
+      "movie_id":"avengers_infinity_war",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:72d827418907a4b00c863c5e",
+      "base_id":"movie:2515254",
+      "text":"With A Star Is Born, Lady Gaga nails those 12 notes. And she takes it up a key, too.",
+      "movie_id":"a_star_is_born_2018",
+      "genre":"Music"
+    },
+    {
+      "row_id":"join:679d03dbae98e4e1ca73631b",
+      "base_id":"movie:2351456",
+      "text":"Chazelle has crafted that rare thing, a genuinely romantic comedy, and as well, a rhapsody in blue, red, yellow and green.",
+      "movie_id":"la_la_land",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:7a3108d52122f613dcaaff04",
+      "base_id":"movie:2626020",
+      "text":"Like a mosaic put together by a not-gifted preschooler. It just doesn't come together.",
+      "movie_id":"glass_2019",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:85d9dee284852caaba464fbf",
+      "base_id":"movie:102660193",
+      "text":"Capably made but misguided in its attempts to satiate its fanbase, The Rise of Skywalker marks some kind of end to the franchise.",
+      "movie_id":"star_wars_the_rise_of_skywalker",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:cc9ffd97aac17381aee1d562",
+      "base_id":"movie:2845586",
+      "text":"I have a well-documented weakness for sci-fi and expected Dune to feed my soul. I didn't expect it to entirely blow my mind.",
+      "movie_id":"dune_2021",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:40a323d65dc77592dee6cbc0",
+      "base_id":"movie:2749071",
+      "text":"Even in its messy storytelling, it's undeniably fun to revisit this comical take on the Fantastic Four, which gains lagging newness yet welcome nostalgia.",
+      "movie_id":"incredibles_2",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:1a7c50c2b845548c115b161a",
+      "base_id":"movie:2528682",
+      "text":"Although it felt bitty and disjointed at times it did keep coming back, thanks to some great characters, wonderful acting and some great plot work.",
+      "movie_id":"widows_2018",
+      "genre":"Crime"
+    },
+    {
+      "row_id":"join:a8732809186c8a398f83d22a",
+      "base_id":"movie:102762086",
+      "text":"It may not be the most exciting superhero flick, but Wakanda Forever makes up for its shortcomings with touching drama and terrific acting.",
+      "movie_id":"black_panther_wakanda_forever",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:a04a823b10ac2fa1a58ced7a",
+      "base_id":"movie:102779761",
+      "text":"Quantumania throws every can of paint in the garage at the screen while struggling with tone and convincing character dynamics&#46; Jonathan Majors is an absolute beast as Kang the Conqueror&#46; The MCU&apos;s Phase Five starts on uneven footing&#46;  ",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:89f405865479e6d44d0ce2fb",
+      "base_id":"movie:2843623",
+      "text":"For all its futuristic technology and sandworms, Dune is deeply humanistic, which does not mean it necessarily celebrates humanity, but rather in the sense that Greek tragedies of hubris and self-annihilation are humanistic.",
+      "movie_id":"dune_2021",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:713b20d7772fc5be80ed2404",
+      "base_id":"movie:2542234",
+      "text":"Christopher Nolan cements his directorial seal on the historical drama genre with \"Dunkirk,\" a sweeping World War II film unlike anything you've ever seen before.",
+      "movie_id":"dunkirk_2017",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:92e7cb9826da59bd54e62685",
+      "base_id":"movie:102764053",
+      "text":"&#40;The Daniels&#41; Kwan and Scheinert make everything seem possible&#46; ",
+      "movie_id":"everything_everywhere_all_at_once",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:f13c80972f375553a89e845f",
+      "base_id":"movie:2442307",
+      "text":"... The Last Jedi challenges itself with moments that, if mishandled, could easily have tainted beloved Star Wars moments in the same way that many people feel the prequel trilogy did. Instead, it navigates those narrative rapids with aplomb.",
+      "movie_id":"star_wars_the_last_jedi",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:b62fe6f688e458d2ab3d7c71",
+      "base_id":"movie:2657869",
+      "text":"The Rise of Skywalker banks on franchise nostalgia for a finale designed to please fans while playing it safe and suffering, perhaps, as a consequence.",
+      "movie_id":"star_wars_the_rise_of_skywalker",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:25103bc8134b05e39a1f9297",
+      "base_id":"movie:2704185",
+      "text":"Knives Out is a brilliant whodunnit film that is so much fun to unwrap and piece together. With a stellar cast, some killer humor, and a mild political undertone - it's surely set to entertain everyone.",
+      "movie_id":"knives_out",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:93977caa146bc810d50c5614",
+      "base_id":"movie:2477785",
+      "text":"Lee's most flat-out entertaining film in quite a long time, as well as his most commercial.",
+      "movie_id":"blackkklansman",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:e891c5c878111d1e62d0ea9f",
+      "base_id":"movie:2394142",
+      "text":"Nobody comes to see Alien: Covenant for surprises of the pleasant sort. The unpleasant ones come at us with such intensity that in this space, everyone really can hear you scream.",
+      "movie_id":"alien_covenant",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:3e783ebba57e7f576036a8cb",
+      "base_id":"movie:2487166",
+      "text":"Inconsequential, but damn, is it fun.",
+      "movie_id":"ant_man_and_the_wasp",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:93b1b46a28dd2b12c487505b",
+      "base_id":"movie:2602562",
+      "text":"The twist in the story turns out to be more convoluted than it needs to be, but when returning director Jon Watts keeps the focus on Peter and his classmates, Spider-Man Far from Home proves to be a good time in the MCU.",
+      "movie_id":"spider_man_far_from_home",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:8b61b137ea4238035d9d18d4",
+      "base_id":"movie:2316759",
+      "text":"How do you solve the problem of Superman? It's a hurdle that not even the producers of \"Batman v Superman\" can leap in a single bound.",
+      "movie_id":"batman_v_superman_dawn_of_justice",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:8baf6447a9357d0a85a809c9",
+      "base_id":"movie:2515938",
+      "text":"While Hindi viewers will be able to follow the vastness of the Marvel universe and enjoy the movie for the big ticket spectacle that it is, we wish the voice cast was kept constant in all the Avenger Hindi dubs.",
+      "movie_id":"avengers_infinity_war",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:68cfb9c978715893ace27f78",
+      "base_id":"movie:2603823",
+      "text":"Brie Larson as Captain Marvel is amazing from the get-go. She embodies the character in the way she carries herself, the confidence, the poise is infectious.",
+      "movie_id":"captain_marvel",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:64a65b643d47d6a6093b220a",
+      "base_id":"movie:102784444",
+      "text":"Despite a smattering of jokes, Peyton Reed\u2019s film just isn\u2019t as much fun as the others. ",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:03d7d0c70718acc23d0faecd",
+      "base_id":"movie:2602432",
+      "text":"Aster's heroes start knocked off-balance by grief. This makes them more open to new experiences and ideas, but also susceptible to whatever evil lurks in the vicinity.",
+      "movie_id":"midsommar",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:14dedcc76a8ae9cd86ad2c2a",
+      "base_id":"movie:102780006",
+      "text":"&#46;&#46;&#46; &quot;Quantumania&quot; is a stellar time&#46; &#46;&#46;&#46; some truly trippy sequences&#44; some genuine excitement&#44; and the characteristic laughs the &quot;Ant-Man&quot; films offer&#44; and &quot;Quantumania&quot; is a strong start to Phase 5&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:a296c632600b28899f1dc4c9",
+      "base_id":"movie:102686284",
+      "text":"A surprisingly weak MCU entry, but it still gets the job done. Cumberbatch & Olsen do a lot of heavy lifting despite being undercut by director Raimi and writer Waldron. Oddly, hit show WandaVision seems largely ignored. Very good mid credits scene.",
+      "movie_id":"doctor_strange_in_the_multiverse_of_madness",
+      "genre":"Horror"
+    },
+    {
+      "row_id":"join:703f7716b3fed44b40c44314",
+      "base_id":"movie:2429128",
+      "text":"It's a very human film and is all the more painful for it.",
+      "movie_id":"blue_is_the_warmest_color",
+      "genre":"Lgbtq+"
+    },
+    {
+      "row_id":"join:bc14614bd47e671100bba881",
+      "base_id":"movie:102781297",
+      "text":"On the whole&#44; Quantamania lacked heart because the actors didn&apos;t really have anything to work with&#44; and it felt like Disney&#47;Marvel didn&apos;t really care about the film at all&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:4da0279cbd495c102db09529",
+      "base_id":"movie:2428486",
+      "text":"One thing about Taika Waititi is evident: he is 100% worthy, and the power of Thor is his.",
+      "movie_id":"thor_ragnarok_2017",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:0959f9ab38e21e0a940da1d2",
+      "base_id":"movie:2528394",
+      "text":"[It's] possible I hated this overblown mess of a musical biopic something fierce, and I'd rather not say another word about it.",
+      "movie_id":"bohemian_rhapsody",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:dd2109aeb6a1405d2afb343e",
+      "base_id":"movie:2406029",
+      "text":"Christopher Nolan's Dunkirk is a stunning technical accomplishment -- like all of writer\/producer\/director Nolan's films, I suppose -- and also the leanest, sharpest thing he's made since Memento.",
+      "movie_id":"dunkirk_2017",
+      "genre":"History"
+    },
+    {
+      "row_id":"join:805a4633ac6a251a2f95f8c0",
+      "base_id":"movie:102783989",
+      "text":"... While the film has a bunch of things to pick apart, it's aesthetic and visual enjoyability isn't one of them.",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:3ac48ef0e1ae0eee92343f93",
+      "base_id":"movie:2316096",
+      "text":"It hurtles not with the kinetic momentum of Mad Max: Fury Road nor the comparatively spry skip of a Marvel movie, but with an operatic grandeur it sometimes earns and often doesn't.",
+      "movie_id":"batman_v_superman_dawn_of_justice",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:3cdef383b0b0f0c8c39922e5",
+      "base_id":"movie:2544644",
+      "text":"The Favourite doesn't offer horrors to compare with Lanthimos's The Lobster or his The Killing of a Sacred Deer, but the creative misanthropy and orchestral cruelty are every bit as striking.",
+      "movie_id":"the_favourite_2018",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:447da18d50a9e7f8c96c7ef3",
+      "base_id":"movie:2480756",
+      "text":"Considering its production history and the fact that most \"origin\" films are inherently blas\u00e9, \"Solo\" acquits itself quite nicely. Maybe it doesn't add a great deal to the mythology, but for fans of the space western genre, it's solid entertainment.",
+      "movie_id":"solo_a_star_wars_story",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:6e6e5175d2d09ded1f2489ae",
+      "base_id":"movie:2480091",
+      "text":"The heavy Star Wars legacy sits lightly on Mr. Ehrenreich's shoulders in a Disney-Lucasfilm movie that is finally having fun.",
+      "movie_id":"solo_a_star_wars_story",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:5751979952db91a9bb2d413e",
+      "base_id":"movie:102779557",
+      "text":"While brimming with imagination thanks to environmental Quantum designs&#44; Quantumania doesn&apos;t escape feeling like a layover between major franchise destinations&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:6995a6e8f5199422af41b63a",
+      "base_id":"movie:102779596",
+      "text":"Marvel's mini-hero swaps charm for epic: bad call. [Full review in Spanish]",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:0a2ad6b542ea03b4e7792b9f",
+      "base_id":"movie:2599336",
+      "text":"With its constantly smart humor (from eight credited screenwriters), a few more unexpected vocal cameos, and the franchise's ever-evident emotion, recycling never has felt so fresh.",
+      "movie_id":"toy_story_4",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:847bae8d13e4750871ee6998",
+      "base_id":"movie:102760606",
+      "text":"A meticulous world-building as astonishing and enveloping as anything we've ever seen on screen \u2014 until that crown is passed, inevitably, in December 2024, the projected release date for Avatar 3.",
+      "movie_id":"avatar_the_way_of_water",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:b2b8192f576fc618b77606dd",
+      "base_id":"movie:2379649",
+      "text":"If you're open to seeing a new, previously unknown Wolverine, Logan is going to stay with you for a long time.",
+      "movie_id":"logan_2017",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:d9f76e1e078274214d44512e",
+      "base_id":"movie:2660347",
+      "text":"It's the careful balance between the emotional realism of the acting and the sheer technical audacity of the musical numbers that elevates the movie into the realm of greatness even before Chazelle rips out your heart with the extended, bittersweet coda.",
+      "movie_id":"la_la_land",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:ed60353ea6fc4de085f1af66",
+      "base_id":"movie:102780821",
+      "text":"This is the Marvel way&#58; The studio recruits actors and directors for their distinctive qualities&#44; but over time the thing that stuck out  gets filed down&#44; until they&apos;re just part of the machine&#46;  Ant-Man and the Wasp&#58; Quantumania is more of the same&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:f1dd0036f0627b37c8ee71b0",
+      "base_id":"movie:2647135",
+      "text":"Joker doesn't understand its representation of violence because it doesn't know what to do with its politics, opting instead for a confused aestheticization of anarchy, all incendiary chants and masked malcontents thronging the streets.",
+      "movie_id":"joker_2019",
+      "genre":"Crime"
+    },
+    {
+      "row_id":"join:a60ab8fb6c503f0ec1d3914b",
+      "base_id":"movie:102706879",
+      "text":"There was no way Taika Waititi was going to meet sky-high expectations he set with 2017&apos;s &apos;Thor&#58; Ragnarok&apos;&#46; And he does fall way&#44; way short with &apos;Thor&#58; Love and Thunder&apos;&#46; But the film is not just disappointing&#44; it is also a complete mess&#46; ",
+      "movie_id":"thor_love_and_thunder",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:cb8fac3ecc45fb7963e8b86d",
+      "base_id":"movie:2667759",
+      "text":"A film that is not nearly and transgressive or anarchistic as it clearly thinks it is, but which still packs enough charm and gleefully brutal go-girl insouciance to make for a reasonably winning entertainment.",
+      "movie_id":"birds_of_prey_2020",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:ac30ede8a5ca48d2a9e7958f",
+      "base_id":"movie:2486528",
+      "text":"If Jurassic World: Fallen Kingdom is indicative of anything, it's that Spanish director, Jose Antonio Bayona is able to take the most absurd premise and give it some artistic gravitas. [Full Review in Spanish]",
+      "movie_id":"jurassic_world_fallen_kingdom",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:9a731b46fb34e2f3280091ae",
+      "base_id":"movie:2674982",
+      "text":"Everything is superbly controlled and nailed to the point at which you begin to question, how is this possible?",
+      "movie_id":"parasite_2019",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:244c63b909a84d7faeb7ffd5",
+      "base_id":"movie:2499778",
+      "text":"Even the plot is lackluster. Couldn't writer\/director Christopher McQuarrie have come up with something a little more original than the tired old stolen plutonium schtick?",
+      "movie_id":"mission_impossible_fallout",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:482af8c4bc7a9bfad8663db3",
+      "base_id":"movie:2608757",
+      "text":"Once Upon a Time... in Hollywood\" stumbles because it runs out of story before the credits role. But it succeeds, in part, because it is such a loving tribute to the TV and film industries during a beautifully recreated era.",
+      "movie_id":"once_upon_a_time_in_hollywood",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:8463e207051239a02031d793",
+      "base_id":"movie:2547962",
+      "text":"We have such feels when we watch Infinity War because Marvel has earned our emotions. They built these characters, they developed our connection to them and we've seen them struggle with heroics to always come out on the right side.",
+      "movie_id":"avengers_infinity_war",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:114316578a78cc698d408c8c",
+      "base_id":"movie:2534917",
+      "text":"A not-quite-sensational thriller with villains around every corner, including one the director thinks is the hero.",
+      "movie_id":"the_front_runner_2018",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:0758f4818fadf390396037db",
+      "base_id":"movie:102780374",
+      "text":"The fun comes with Pfeiffer and the nonsense physics, the bubblegum vibe and Rudd\u2019s fail-safe deadpan. The blockbuster fight scenes that were once every Marvel film\u2019s centerpiece are throwaway. That much makes this an odd entry to the studio\u2019s world...",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:ee93a5fc26d9c3bf94bd0103",
+      "base_id":"movie:2687508",
+      "text":"James Gray's Ad Astra is an inwards journey about the necessity to feel things.",
+      "movie_id":"ad_astra",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:322552914ed201b044ee0f17",
+      "base_id":"movie:2804151",
+      "text":"A throwback to the beginnings of the MCU when Marvel movies were a little simpler, a little more stripped down, and focused a wee bit more on character interactions than shoving 900 units of plot in our faces.",
+      "movie_id":"black_widow_2021",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:9c261bb3a7b31a9c8f77ef32",
+      "base_id":"movie:2549224",
+      "text":"As it is formed - and in spite of its weaknesses - it's a great trilogy that satisfies simply by being different and original. [Full review in Spanish]",
+      "movie_id":"glass_2019",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:abdec7c56af4b06e2b271ed9",
+      "base_id":"movie:102663177",
+      "text":"The Batman is a needless collage of not only better movies, but more egregiously of better Batman movies as director\/co-writer Matt Reeves and co-writer Peter Craig create an utterly inferior and infuriating vision of the Dark Knight.",
+      "movie_id":"the_batman",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:34721bca7238aa6879373f6a",
+      "base_id":"movie:1343459",
+      "text":"It's scary because, while we may never be stalked by slimy zombies, we're coming to know what it is like to live in the midst of an angry, violent, explosive populace.",
+      "movie_id":"28_days_later",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:0e4a1c77fbc6fc8e0350a39b",
+      "base_id":"movie:2403166",
+      "text":"Baby Driver is a nice twist on an old car chase, car crash, bullets flying everywhere and hitting everyone but the main characters genre. Fun flick.",
+      "movie_id":"baby_driver",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:909570353c59390c4c5f7736",
+      "base_id":"movie:2524395",
+      "text":"Excellent acting and direction enables A Star is Born to rise above its somewhat prosaic dramatic structure to fashion surely one of the better Hollywood films of the year.",
+      "movie_id":"a_star_is_born_2018",
+      "genre":"Music"
+    },
+    {
+      "row_id":"join:a6d8c99b976bf8f78bfee3a3",
+      "base_id":"movie:2242951",
+      "text":"It is time for Mills to finally settle into a quiet retirement while Neeson moves on to better, heretofore untaken (in every sense) action showcases.",
+      "movie_id":"taken_3",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:fd930ad35fd56865936c9575",
+      "base_id":"movie:2804395",
+      "text":"Black Widow wants to give MCU fans the reward of understanding a reference without asking them to do the work. This is diluted fandom.",
+      "movie_id":"black_widow_2021",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:f8353f617434afa0a44150e5",
+      "base_id":"movie:2456447",
+      "text":"Surprisingly, \"I, Tonya\" works so well because writer Steve Rogers and director Craig Gillespie establish a winking, ironic, darkly devilish tone from the opening scene and never let go.",
+      "movie_id":"i_tonya",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:4002aceb7a45e735194c227a",
+      "base_id":"movie:2241700",
+      "text":"\"Taken 3\" is so unintentionally hilarious I couldn't help but wonder - do movie contracts carry a humiliation bonus clause these days?",
+      "movie_id":"taken_3",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:ed458f1cca786396dabbdfa7",
+      "base_id":"movie:2713507",
+      "text":"This could easily have been exhausting - and it occasionally is - but there's a certain joy to seeing these iconic characters done slightly differently.",
+      "movie_id":"solo_a_star_wars_story",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:77d7c2df7407a5218b141491",
+      "base_id":"movie:2482051",
+      "text":"You can't make fun of superhero action films and, at the same time, be a good example of one...[but] the exception in the case of superhero action films is the \"Deadpool\" series.",
+      "movie_id":"deadpool_2",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:247b7cff836c5f0de2be6942",
+      "base_id":"movie:2491385",
+      "text":"A Marvel film giving off the repeated vibe that in some other space and time, Pixar might have made it.",
+      "movie_id":"ant_man_and_the_wasp",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:1d47efc97574fad62b562e41",
+      "base_id":"movie:102766551",
+      "text":"We want the thrill of suspense&#44; to root for characters&#44; to be in awe of cinematography&#44; and to share the collective experience of unity in watching a film with strangers&#46;This movie gives you that and more&#33;",
+      "movie_id":"top_gun_maverick",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:270cc44106e698a95776785d",
+      "base_id":"movie:2495253",
+      "text":"This a film that's difficult to actively dislike - Rudd and his equally charming co-stars take care of that - and fun in the moment, but there's precious little that lingers after the credits roll.",
+      "movie_id":"ant_man_and_the_wasp",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:3ec763b288e8b8f60b05d6ce",
+      "base_id":"movie:2406214",
+      "text":"Nolan has given us the cinematic equivalent of the British stiff upper lip.",
+      "movie_id":"dunkirk_2017",
+      "genre":"History"
+    },
+    {
+      "row_id":"join:bd0ea3de26b060ba4a8ce62a",
+      "base_id":"movie:2655840",
+      "text":"[T]he last chapter of \"Star Wars\" will be both deeply, immensely satisfying, and also not everything it could have been.",
+      "movie_id":"star_wars_the_rise_of_skywalker",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:81e52000f1c1c424b8b5ca79",
+      "base_id":"movie:2316096",
+      "text":"It hurtles not with the kinetic momentum of Mad Max: Fury Road nor the comparatively spry skip of a Marvel movie, but with an operatic grandeur it sometimes earns and often doesn't.",
+      "movie_id":"batman_v_superman_dawn_of_justice",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:014e5cad7b5590b6b35bc1da",
+      "base_id":"movie:2511533",
+      "text":"Maybe twenty years ago, in the age of Titanic and Apollo 13, it would've been seen as groundbreaking. Nowadays, it's all a bit too stuffy and proper.",
+      "movie_id":"first_man",
+      "genre":"Biography"
+    },
+    {
+      "row_id":"join:555737c0c9f38b9f73ce5f08",
+      "base_id":"movie:2499337",
+      "text":"It's an airy confection of delight that is at the same time wised-up and nostalgic. And it aims for a vision of moviemaking that is rhapsodic and earnest without being sentimental.",
+      "movie_id":"la_la_land",
+      "genre":"Romance"
+    },
+    {
+      "row_id":"join:df9411df627b393155ee7d61",
+      "base_id":"movie:102779968",
+      "text":"This supersized&#44; noisy and sometimes chaotic superhero adventure won&#8217;t be for everyone&#8212;particularly those who like their movies smaller&#44; quieter&#44; a bit more subtle and with less blowout spectacle&#44; and fewer ants&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:92d5bf4a9261a8a2740fe67c",
+      "base_id":"movie:102779634",
+      "text":"Peyton Reed and screenwriter Jeff Loveness seem to have gotten the tone just right this time around&#46; ",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:56d8ea6d8801a90f5335e92c",
+      "base_id":"movie:1853158",
+      "text":"Terrible; wonderfully terrible.",
+      "movie_id":"2012",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:9256538bffdbfdc8963cbd74",
+      "base_id":"movie:2444490",
+      "text":"Pleasingly ostentatious.",
+      "movie_id":"thor_ragnarok_2017",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:53d28d52cf25ba9ed6065640",
+      "base_id":"movie:2588848",
+      "text":"Wilde delivers a confident feature directorial debut, mixing humour, embarrassment and poignancy to crowd-pleasing effect.",
+      "movie_id":"booksmart",
+      "genre":"Lgbtq+"
+    },
+    {
+      "row_id":"join:bcd96159561aa17ee6a32fe5",
+      "base_id":"movie:2597003",
+      "text":"The late unsuperness of our heroes may be a real guide, a source of hope rather than disappointment.",
+      "movie_id":"avengers_endgame",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:b1043a008d1ccf1a0b68f043",
+      "base_id":"movie:102755277",
+      "text":"Johnson and the actors make the playful&#44; barbed interactions between the characters a delight&#44; all while seeding clues for the eventual solution to the crime&#46;",
+      "movie_id":"glass_onion_a_knives_out_mystery",
+      "genre":"Mystery & thriller"
+    },
+    {
+      "row_id":"join:ab424c75b5d9c1d5fdfdd17d",
+      "base_id":"movie:2563995",
+      "text":"With an endearing heart that's impossible to resist and a glorious leading lady steering the ship, 'Captain Marvel' is an imperfect but supremely entertaining blast.",
+      "movie_id":"captain_marvel",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:ad4048b63e9e48534b6107f5",
+      "base_id":"movie:2574754",
+      "text":"There are plenty of sight jokes, but these never descend into farce and the dialogue is quick and witty.",
+      "movie_id":"shazam",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:07f81b6a6585e46270256f7b",
+      "base_id":"movie:2654465",
+      "text":"Star Wars IX may be imperfect, but it offers nostalgia hounds the space odyssey of their dreams.",
+      "movie_id":"star_wars_the_rise_of_skywalker",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:3f89e94f1c3924cce01804bc",
+      "base_id":"movie:2527492",
+      "text":"With such a cultural purview, who's to say that Bohemian Rhapsody - which aspires to little beyond simply entertaining its audience in the most generalist way - isn't successful?",
+      "movie_id":"bohemian_rhapsody",
+      "genre":"History"
+    },
+    {
+      "row_id":"join:2ff76e62398a32a11f81d024",
+      "base_id":"movie:2467895",
+      "text":"Rylance infuses \"Ready Player One\" with the warmth and spark of humanity it needs to transcend its VR roots and become something meaningful.",
+      "movie_id":"ready_player_one",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:eec58b54510c7d8bedb754c1",
+      "base_id":"movie:2148680",
+      "text":"Stewart's Snow White, meanwhile, pouts her lips, bats her bedroom eyes, and scarcely seems to have more on her mind than who might take her to the senior prom",
+      "movie_id":"snow_white_and_the_huntsman",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:2c2f67c241578cf644b4e6cb",
+      "base_id":"movie:2365681",
+      "text":"looks like oil on a hot engine",
+      "movie_id":"mad_max_fury_road",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:274fe458f9a141b038ec560d",
+      "base_id":"movie:102689778",
+      "text":"&#8216;The Batman&#8217; is a little long&#44; but it&#8217;s an overall surprisingly fun and creepy comic book film that never takes itself too seriously&#46; And Robert Pattinson makes one good emo Batman&#46;",
+      "movie_id":"the_batman",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:883ac8df7276f0fc064df7e7",
+      "base_id":"movie:102780888",
+      "text":"This film is impossible to take seriously, but never makes the mistake of doing so itself, and as a consequence is perfectly watchable.",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:5910dc84a15f595528e0bf63",
+      "base_id":"movie:2605704",
+      "text":"Visually stunning remake is darker, more violent.",
+      "movie_id":"the_lion_king_2019",
+      "genre":"Drama"
+    },
+    {
+      "row_id":"join:b3c4df5f6da3556efc392e16",
+      "base_id":"movie:2473715",
+      "text":"...as much a fantastic amusement park ride as a cinematic experience, with an engaging cast doing an incredible job of not getting lost in the proceedings.",
+      "movie_id":"avengers_infinity_war",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:ce3e72671cdac112c319e82e",
+      "base_id":"movie:102669448",
+      "text":"A beefy, stylised approach and committed performances make this take on the Dark Knight worth a look, even if the film fails to break out of the usual cliched lack of light and colour.",
+      "movie_id":"the_batman",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:2787ea6aad74ffa94d5eeebb",
+      "base_id":"movie:2241147",
+      "text":"No obvious connection to Takens passim other than its focus on a middle-aged man who'll punch or shoot anyone with a Slavic accent.",
+      "movie_id":"taken_3",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:6786f8cdc9e02f35af68d6b9",
+      "base_id":"movie:102782396",
+      "text":"Crawls instead of buzzes&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:300207174ea4b518cbdb8155",
+      "base_id":"movie:2442277",
+      "text":"A more complicated visit to a galaxy far far away, one that manages to be a great stand-alone adventure in its own right.",
+      "movie_id":"star_wars_the_last_jedi",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:3c6b86a1042ed5411f8d6e15",
+      "base_id":"movie:2579852",
+      "text":"It's everything a fan could want.",
+      "movie_id":"avengers_endgame",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:39efda2b19e4f4b917195e79",
+      "base_id":"movie:2628380",
+      "text":"\"Jojo Rabbit\" is uncomfortable in ways that work and ways that don't, but its heart is assured.",
+      "movie_id":"jojo_rabbit",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:2785d8a24dca8028ef4836dd",
+      "base_id":"movie:102763289",
+      "text":"he case for film as an experience (Cameron\u2019s first priority) depends almost always on its form. On that front, he delivers -- and while it may not always feel revelatory, it\u2019s fine to do an old thing one\u2019s own way, and better still to do it well.",
+      "movie_id":"avatar_the_way_of_water",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:22b1e56afbc471ca43c5f5f6",
+      "base_id":"movie:102718675",
+      "text":"This is Peele&#8217;s most ambitious movie&#44; and he completely nails it&#46; It&#8217;s Jaws for the 21st Century&#46; It&#8217;s a masterpiece of horror and science fiction&#44; and it has one of the best third acts I&apos;ve ever seen&#46;",
+      "movie_id":"nope",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:23586d9f75d390082fecbbd2",
+      "base_id":"movie:2455656",
+      "text":"Black Panther pounces toward the head of the class in a way that should make the King, and his key subjects, a cornerstone of an already-formidable roster.",
+      "movie_id":"black_panther_2018",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:c7a900e9ff6318d646cb34c2",
+      "base_id":"movie:2805882",
+      "text":"Shortland isn't afraid to set the camera in the middle of a fight and make the audience feel the punches being thrown, rather than keeping them as spectators on the sidelines.",
+      "movie_id":"black_widow_2021",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:e66f995782777dfa2cb886d9",
+      "base_id":"movie:2442293",
+      "text":"No matter how many exotic creatures & internecine struggles that galaxy far away may accommodate, it is a remarkably closed system, reechoing the same themes across the ages, & preferring regression & eternal return to anything like real progress.",
+      "movie_id":"star_wars_the_last_jedi",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:5ca4204d24cd4a6815cbdb34",
+      "base_id":"movie:102779557",
+      "text":"While brimming with imagination thanks to environmental Quantum designs&#44; Quantumania doesn&apos;t escape feeling like a layover between major franchise destinations&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:6abe45c895194d3591882d02",
+      "base_id":"movie:2457552",
+      "text":"Black Panther comes to life with a real brio and glee...",
+      "movie_id":"black_panther_2018",
+      "genre":"Fantasy"
+    },
+    {
+      "row_id":"join:e42ab2d0307ac9f354969e52",
+      "base_id":"movie:2822185",
+      "text":"This movie is the first of two planned parts. Please, dear God, make the second one.",
+      "movie_id":"dune_2021",
+      "genre":"Sci-fi"
+    },
+    {
+      "row_id":"join:cd87111dce7dbc5f2d0dc19b",
+      "base_id":"movie:102782149",
+      "text":"Rarely has a film about a family in peril been so utterly devoid of suspense. The problem, it seems, is that Ant-Man and the Wasp: Quantumania exists as part of a larger enterprise.",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Comedy"
+    },
+    {
+      "row_id":"join:b65e8e03ec3089c002f09d73",
+      "base_id":"movie:2735464",
+      "text":"Without Mr. Phoenix, Joker would be kind of dull.",
+      "movie_id":"joker_2019",
+      "genre":"Crime"
+    },
+    {
+      "row_id":"join:3649eb3ce73a2e769c40d520",
+      "base_id":"movie:102761149",
+      "text":"The film version of that beautiful person with no personality&#58; Avatar 2 tries to say and do a lot but comes off as a striking shell for a lackluster core&#46;",
+      "movie_id":"avatar_the_way_of_water",
+      "genre":"Action"
+    },
+    {
+      "row_id":"join:14cb04d702c5e9086cf55382",
+      "base_id":"movie:102779596",
+      "text":"Marvel's mini-hero swaps charm for epic: bad call. [Full review in Spanish]",
+      "movie_id":"ant_man_and_the_wasp_quantumania",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:1c422d3229d14e90c991c6ce",
+      "base_id":"movie:2581639",
+      "text":"Thus comes to an end, 21 films and 11 years later, the most lucrative franchise in the history of cinema... There are notable ups and downs in [this] long journey, and the conclusion is no exception. [Full review in Spanish]",
+      "movie_id":"avengers_endgame",
+      "genre":"Adventure"
+    },
+    {
+      "row_id":"join:18934383e2d0745ce335e257",
+      "base_id":"movie:2526563",
+      "text":"The final guard of a dying age of superstar, Tom Cruise is the last action hero and never has his skill been in sharper focus.",
+      "movie_id":"mission_impossible_fallout",
+      "genre":"Adventure"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema":{
+    "fields":[
+      {
+        "name":"row_id",
+        "type":"string"
+      },
+      {
+        "name":"text",
+        "type":"string"
+      },
+      {
+        "name":"movie_id",
+        "type":"string"
+      }
+    ],
+    "primaryKey":[
+      "row_id"
+    ],
+    "pandas_version":"1.4.0"
+  },
+  "data":[
+    {
+      "row_id":"movie:2467064",
+      "text":"There's a lot to like about Ready Player One and, at times, it shows glimmers of the kind of fantasy adventure that made the words \"A Steven Spielberg Film\" so sacred to movie fans in the 80s.",
+      "movie_id":"ready_player_one"
+    },
+    {
+      "row_id":"movie:2632031",
+      "text":"Purported to be a significant commentary on the social ills of our time, JOKER only exacerbates the appeal of violence to individuals who are drawn to its dark and disturbing content.",
+      "movie_id":"joker_2019"
+    },
+    {
+      "row_id":"movie:2481111",
+      "text":"Ron Howard has ensured that Solo is no embarrassment to the franchise, but the chases and hair's breadth escapes become a little tiresome in a less coherent second half.",
+      "movie_id":"solo_a_star_wars_story"
+    },
+    {
+      "row_id":"movie:2638808",
+      "text":"The entire cast is prepared to make the family unlikable at some level, but this should be a starmaking turn for Park So-dam. Her performance as Ki-jeong and her alter ego, Jessica the art student from Chicago, is raw, caustic genius.",
+      "movie_id":"parasite_2019"
+    },
+    {
+      "row_id":"movie:2635426",
+      "text":"A triumph of directing, writing, cinematography and acting. It's destined to become an all-time classic that will be discussed and analyzed for many years to come. Believe the hype.",
+      "movie_id":"parasite_2019"
+    },
+    {
+      "row_id":"movie:2387487",
+      "text":"Moonlight is a pretty good film that has been embarrassingly over-hyped.",
+      "movie_id":"moonlight_2016"
+    },
+    {
+      "row_id":"movie:1170018",
+      "text":"Funnier and smarter than the average movie in which flesh-eating ghouls chow on each other.",
+      "movie_id":"28_days_later"
+    },
+    {
+      "row_id":"movie:2510005",
+      "text":"This movie is phenomenal, and it ends in such a poetically beautiful way.",
+      "movie_id":"avengers_infinity_war"
+    },
+    {
+      "row_id":"movie:2241305",
+      "text":"In this third installment, it's the audience that gets taken...for its time, money, and intelligence.",
+      "movie_id":"taken_3"
+    },
+    {
+      "row_id":"movie:1855104",
+      "text":"2012 may be the biggest disaster movie ever made, an awesome and ridiculous film that leaves you thrilled beyond the point of your natural endurance.",
+      "movie_id":"2012"
+    },
+    {
+      "row_id":"movie:102779490",
+      "text":"Marvel meets Star Wars kicks off the MCU Phase 5 with pure insanity and action&#46; Paul Rudd continues to deliver great humor&#44; but Jonathan Majors as Kang is the standout&#44; as he commands attention in every scene he&apos;s in&#46; It&apos;s not perfect&#44; but it&apos;s fun&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania"
+    },
+    {
+      "row_id":"movie:2598391",
+      "text":"The series' saving grace is that, with humor and heart so beautifully wise and stunningly rendered (CGI pun intended), even as returns diminish, a new chapter is still warm and smartly entertaining.",
+      "movie_id":"toy_story_4"
+    },
+    {
+      "row_id":"movie:102724022",
+      "text":"The good news is &#8220;Taken 3&#8221; is better than the last film&#44; but not by a wide margin&#46;",
+      "movie_id":"taken_3"
+    },
+    {
+      "row_id":"movie:2241826",
+      "text":"...a sequel that's right in line with its immediate predecessor...",
+      "movie_id":"taken_3"
+    },
+    {
+      "row_id":"movie:2804703",
+      "text":"This has everything you want from a Marvel movie. It's got the action, it's got the scope, it's got the humor, it's got the irreverence, it has a good villain.",
+      "movie_id":"black_widow_2021"
+    },
+    {
+      "row_id":"movie:102779962",
+      "text":"Visually&#44; the film is messy and flat&#59; the CGI is shockingly poor and the action looks muddled&#46; At least Quantumania has one of the best casts in a Marvel film&#46;",
+      "movie_id":"ant_man_and_the_wasp_quantumania"
+    },
+    {
+      "row_id":"movie:2367110",
+      "text":"\"Rogue One\" represents an unobjectionable exercise in franchise extension. It's fine. It'll do. For now.",
+      "movie_id":"rogue_one_a_star_wars_story"
+    },
+    {
+      "row_id":"movie:2542234",
+      "text":"Christopher Nolan cements his directorial seal on the historical drama genre with \"Dunkirk,\" a sweeping World War II film unlike anything you've ever seen before.",
+      "movie_id":"dunkirk_2017"
+    },
+    {
+      "row_id":"movie:102756329",
+      "text":"Five years later, the most cogent thought I emerged from Dune with was, \"Hans Zimmer must be stopped.\"",
+      "movie_id":"dune_2021"
+    },
+    {
+      "row_id":"movie:2479730",
+      "text":"The overall tone of sad mopey Deadpool makes the movie a bummer. Of all the Marvel characters, Deadpool is not the guy who can pull off gravitas. He should be the guy making fun of Peter Parker and Tony Stark for being so emo.",
+      "movie_id":"deadpool_2"
+    }
+  ]
+}

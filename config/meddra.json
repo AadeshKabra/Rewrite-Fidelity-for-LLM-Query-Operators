@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "status": "proposed; review exact term sets together before freezing",
+  "matching": "case-insensitive exact preferred term; no substring or stemming",
+  "conditions": {
+    "nausea": {"text": "The paper reports nausea as an adverse drug reaction", "terms": ["Nausea"]},
+    "vomiting": {"text": "The paper reports vomiting as an adverse drug reaction", "terms": ["Vomiting"]},
+    "diarrhoea": {"text": "The paper reports diarrhoea as an adverse drug reaction", "terms": ["Diarrhoea"]},
+    "rash": {"text": "The paper reports a rash as an adverse drug reaction", "terms": ["Rash", "Rash generalised", "Rash maculo-papular", "Rash erythematous"]},
+    "fever": {"text": "The paper reports fever as an adverse drug reaction", "terms": ["Pyrexia"]},
+    "headache": {"text": "The paper reports headache as an adverse drug reaction", "terms": ["Headache"]},
+    "liver_injury": {"text": "The paper reports liver injury as an adverse drug reaction", "terms": ["Hepatotoxicity", "Hepatic failure", "Drug-induced liver injury", "Jaundice"]},
+    "kidney_injury": {"text": "The paper reports kidney injury as an adverse drug reaction", "terms": ["Acute kidney injury", "Renal failure", "Renal impairment"]},
+    "severe": {"text": "The paper describes a clinically severe adverse drug reaction", "terms": null},
+    "clear_causality": {"text": "The paper presents convincing evidence that a drug caused the reaction", "terms": null}
+  }
+}
