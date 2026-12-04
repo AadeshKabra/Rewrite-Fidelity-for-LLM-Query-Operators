@@ -1,0 +1,2602 @@
+[
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «There's a lot to like about Ready Player One and, at times, it shows glimmers of the kind of fantasy adventure that made the words \"A Steven Spielberg Film\" so sacred to movie fans in the 80s.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Purported to be a significant commentary on the social ills of our time, JOKER only exacerbates the appeal of violence to individuals who are drawn to its dark and disturbing content.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Ron Howard has ensured that Solo is no embarrassment to the franchise, but the chases and hair's breadth escapes become a little tiresome in a less coherent second half.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False\n\nThe review mentions that the movie \"is no embarrassment to the franchise\" which is a positive statement. However, the latter part of the review criticizes the chases and escapes as becoming \"tiresome\" and the second half as \"less coherent,\" which are negative sentiments. Therefore, the overall sentiment is mixed but not entirely positive."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The entire cast is prepared to make the family unlikable at some level, but this should be a starmaking turn for Park So-dam. Her performance as Ki-jeong and her alter ego, Jessica the art student from Chicago, is raw, caustic genius.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review seems to express a positive sentiment towards Park So-dam's performance, describing it as \"raw, caustic genius.\" This indicates a favorable view of the actress's work, which aligns with the claim that the movie review expresses positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A triumph of directing, writing, cinematography and acting. It's destined to become an all-time classic that will be discussed and analyzed for many years to come. Believe the hype.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Moonlight is a pretty good film that has been embarrassingly over-hyped.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Funnier and smarter than the average movie in which flesh-eating ghouls chow on each other.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses comparative language (\"funnier and smarter than the average\") to express a positive sentiment towards the movie being reviewed."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «This movie is phenomenal, and it ends in such a poetically beautiful way.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «In this third installment, it's the audience that gets taken...for its time, money, and intelligence.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «2012 may be the biggest disaster movie ever made, an awesome and ridiculous film that leaves you thrilled beyond the point of your natural endurance.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Marvel meets Star Wars kicks off the MCU Phase 5 with pure insanity and action&#46; Paul Rudd continues to deliver great humor&#44; but Jonathan Majors as Kang is the standout&#44; as he commands attention in every scene he&apos;s in&#46; It&apos;s not perfect&#44; but it&apos;s fun&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The series' saving grace is that, with humor and heart so beautifully wise and stunningly rendered (CGI pun intended), even as returns diminish, a new chapter is still warm and smartly entertaining.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The good news is &#8220;Taken 3&#8221; is better than the last film&#44; but not by a wide margin&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe movie review expresses a positive sentiment towards \"Taken 3\" as it states that the film is \"better than the last film\". However, the sentiment is not overwhelmingly positive, as it notes that the improvement \"is not by a wide margin\"."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «...a sequel that's right in line with its immediate predecessor...»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe phrase \"right in line with its immediate predecessor\" suggests that the sequel is consistent with the previous movie, which is generally a positive sentiment in the context of a movie review."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «This has everything you want from a Marvel movie. It's got the action, it's got the scope, it's got the humor, it's got the irreverence, it has a good villain.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Visually&#44; the film is messy and flat&#59; the CGI is shockingly poor and the action looks muddled&#46; At least Quantumania has one of the best casts in a Marvel film&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «\"Rogue One\" represents an unobjectionable exercise in franchise extension. It's fine. It'll do. For now.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Christopher Nolan cements his directorial seal on the historical drama genre with \"Dunkirk,\" a sweeping World War II film unlike anything you've ever seen before.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe movie review uses positive language such as \"cements his directorial seal\" and \"sweeping,\" which indicates a positive sentiment towards the film \"Dunkirk.\""
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Five years later, the most cogent thought I emerged from Dune with was, \"Hans Zimmer must be stopped.\"»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The overall tone of sad mopey Deadpool makes the movie a bummer. Of all the Marvel characters, Deadpool is not the guy who can pull off gravitas. He should be the guy making fun of Peter Parker and Tony Stark for being so emo.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A somehow-superior sequel to a classic film without feeling indebted to calling back every moment&#44; Top Gun&#58; Maverick manages to be a profound addition to its predecessor while also being a tremendous film in its own right&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The movie begins promisingly, but Glass ultimately suffers because of problems with its pace, coherence and storyline.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «First, the titular figures were space pirates with laughs. Now, they're all of the above, but with an earned sense of heart.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe text suggests that the characters have evolved from being space pirates with laughs to having an \"earned sense of heart,\" which implies a positive development. This indicates a positive sentiment in the review."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The characters, screenplay and voice acting are so compelling, so effective, that it is able to rise above what would have easily undone a lesser movie.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The gang's all back for Martin Scorsese's The Irishman and it's phenomenal»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe phrase \"it's phenomenal\" in the provided text clearly indicates a positive sentiment towards the movie. Therefore, the claim that the movie review expresses positive sentiment is true."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A not-quite-sensational thriller with villains around every corner, including one the director thinks is the hero.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «This is the kind of entertainment that will get the over-50 crowd out of their Lazy Boys and into the theater»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe statement suggests that the movie is entertaining enough to attract an audience that is typically less inclined to go to the theater, which implies a positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «&#91;A&#93; blockbuster that&#8217;s never compelling for more than five minutes at a time and has nothing original or special to contribute to the superhero genre&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's a slog of exposition but offers glimpses of better sequels.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A wonder of an allegory.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe phrase \"A wonder of an allegory\" is a positive expression, indicating that the reviewer found the movie to be a remarkable or extraordinary allegory. Therefore, the claim that the movie review expresses positive sentiment is true."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «...seriously, how often do we want to escape into worlds that are hell-bent on ravaging our sense of security with invading aliens and furious natural disasters?»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's overlong, overcrowded and over here. But it gives everyone a go on the tricycle and propels each to dramatic (if not exactly fresh) catastrophes.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «\"Taken 3\" is so unintentionally hilarious I couldn't help but wonder - do movie contracts carry a humiliation bonus clause these days?»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «\"Promising Young Woman\" is a lightning rod, a film that should find many awards nominations. It's also the provocation that 2020 needs.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review is clearly positive, praising the film as a \"lightning rod\" and suggesting it will receive many awards nominations. The reviewer also states that the film is \"the provocation that 2020 needs,\" which implies a strong, positive recommendation."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The obvious question to ask is 'Why go and see A Star Is Born for the fourth time?' Because, essentially, this film steers the same narrative path from previous installments (almost too closely). The answer is easy: her name is Lady Gaga.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «In the end, a daft but interesting blockbuster becomes a daft and self-defeating one.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Boyle transcends the geek show because he treats his characters with compassion and thoughtfulness.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe claim is true based on the provided context. The text indicates that Boyle's treatment of his characters with compassion and thoughtfulness allows him to \"transcend the geek show,\" which implies a positive sentiment in the movie review."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «An extremely rough, clunky script hinders what should have been a much better movie, though the movie is fun enough to overcome some of the needless hurdles.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review suggests that despite the poor script, the movie is enjoyable, indicating a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Quantumania goes big, but it never forgets that Ant-Man is our guy.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review seems to express a positive sentiment towards the movie \"Quantumania,\" noting that it acknowledges and highlights the importance of the Ant-Man character. The phrase \"goes big\" can be interpreted as a compliment, suggesting the movie is ambitious and exciting. The statement \"but it never forgets that Ant-Man is our guy\" implies a sense of continuity and familiarity that the reviewer appreciates."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A grand, clever and heartfelt blockbuster sure to enthral its audience.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Despite a smattering of jokes, Peyton Reed’s film just isn’t as much fun as the others. »\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's all about survival, and the lengths you will go to...it definitely gave me more on the second time around.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Some of the Marvel (and DC) franchises do feel a bit past their use-by date. “It’s never over,” Kang says at one point. He speaks the truth, for better or worse.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Surprisingly smaller-scale and lighter than INFINITY WAR, with disappointing action to boot, but it ends on a high note and the key characters get pushed in interesting directions.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Out of such detritus, more Marvel movies likely will emerge. That's not magic; it's business-as-usual.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Sweeping and spectacular...»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe phrase \"Sweeping and spectacular\" is generally used to express a positive sentiment, indicating that the reviewer found the movie impressive and impressive in scale or scope. Therefore, the claim that the movie review expresses positive sentiment is true based on the given text."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Subtlety and thematic complexity aren't Iñárritu's strengths, so when The Revenant lets go of its \"big ideas\" and focuses on Glass' manhunt, things get really good.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review states that \"things get really good\" when the movie focuses on Glass' manhunt, which indicates a positive sentiment towards the film in that aspect."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Despite its weak book end, \"Infinity War\" is a great adaptation and stellar crossover...»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The perfect comic onscreen. [Full Review in Spanish]»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe phrase \"The perfect comic onscreen\" is a strong positive statement, indicating that the reviewer had a very favorable opinion of the movie. Therefore, the claim that the movie review expresses positive sentiment is true."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «[Cameron] is once again unparalleled at presenting us with an ecological and ethnographic survey of a fictional world that is, like the whole concept, familiar and yet novel.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses positive language such as \"unparalleled\" and describes the movie's ability to create a familiar yet novel fictional world, which indicates a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It offers an ending to nearly everything that has come before. That it accomplishes its goal in exciting, affecting, and mostly satisfying fashion is no small feat.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Despite Phoenix's riveting performance, I cannot recommend this movie.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Nearly a complete triumph for its first 90 minutes. A shame about that ending, though.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review starts with \"Nearly a complete triumph for its first 90 minutes,\" which indicates a positive sentiment towards the movie. Although it mentions a \"shame about that ending,\" the overall sentiment is still predominantly positive."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The story is just a scaffolding for the world-building&#46; That may make it more of an experience than a movie&#44; but the experience is a fun place to visit&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review suggests that the experience, which is more focused on world-building than the story, is enjoyable. The phrase \"the experience is a fun place to visit\" indicates a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «In most slasher flicks, a guy like Chris would die first. Peele's joke is that the cliché has it backwards. Young black men know their lives are in peril from the first frame.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Ant-Man and the Wasp&#58; Quantumania is an epic sci-fi adventure that explores the family dynamics against the backdrop of a sci-fi war movie&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe movie review provided uses words and phrases like \"epic\" and \"adventure\" which generally indicate a positive sentiment. Therefore, the claim that the movie review expresses positive sentiment is true."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Hyperspeed action and stunning effects fuel this satisfying sci-fi adventure.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Here it's the audience that gets taken.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Thor is not a perfect film, but for me, it was the perfect two hours my cinematic soul wanted and needed.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses that despite acknowledging the film is not perfect, it was still a satisfying experience for the reviewer, which indicates a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Even the doubters wondering if there’s anything more to say about Batman will find this reboot in a league of its own, even if Christopher Nolan’s trilogy remains hard to beat.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Come to theater and you'll live quite deliciously throughout the two and a half hour runtime.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe claim is true because the movie review uses positive language such as \"deliciously\" to describe the experience, indicating a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «If your favorite part of Hereditary was its crazy ending and you didn't think it was crazy enough, then Midsommar is the movie for you!»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe movie review expresses a positive sentiment towards the movie \"Midsommar\" by suggesting that it has an even more shocking ending than \"Hereditary,\" which the reviewer considers as their favorite part of the latter."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «No, we never wanted it to end. But if it had to, this is as good a way as any.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False\n\nThe given text does not explicitly indicate a positive sentiment. The statement seems to be a neutral or even slightly bittersweet reflection on the end of something, possibly a movie, without expressing clear positive emotions."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's Neeson that franchise fans will come back for. And although his lethally protective father routine has run its course, it's been fun watching the old bloke make the most of it.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses positive sentiment towards Neeson's performance, describing it as \"fun watching the old bloke make the most of it.\" This indicates a positive view of the actor's role in the franchise."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Even as a celebration of Queen's music, Rhapsody is superficial and unconvincing, functioning only as a collection of mediocre music videos.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Although it may be difficult to \"like\" this film in a conventional sense, it offers a powerful and unforgettable experience that few will find easy to shake.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review, while acknowledging the difficulty in liking the film, emphasizes its powerful and unforgettable nature, indicating a positive sentiment overall."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Bong's trademark slapstick is still here but the rough edges of his often too-loud lessons are shaved down nicely and his actors step forward»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review mentions that the \"rough edges\" are \"shaved down nicely\" and that the actors \"step forward,\" which are generally positive comments. The overall tone of the review is appreciative of the changes made to the director's style, suggesting a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Clearly the best ongoing action franchise in the world.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «I was swept away by the the dazzling&#44; joyous&#44; smile-inducing production&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «While it makes a clear effort to please the fans and the studio at the same time, it ultimately defaults to siding with the latter, and the film is worse off for it.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Director Taika Waititi has a predilection for comedy that comes through in practically every scene.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review mentions that Taika Waititi has a \"predilection for comedy\" and that this \"comes through in practically every scene.\" This indicates a positive sentiment towards the director's comedic style and its consistent presence in the film, suggesting a positive review."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The best Marvel movie yet.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Its power lies in how topical is its message.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False\n\nThe given text, \"Its power lies in how topical is its message,\" does not explicitly convey a positive or negative sentiment towards the movie. It merely states that the movie's strength is related to the relevance of its message. Without additional context or explicit positive language, we cannot conclude that the review expresses a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Quentin Tarantino's supposed love story to Hollywood's Golden Age feels more like a tribute to himself, becoming flatly uninteresting despite great performances by a star-studded cast»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «For all its effective visual horror, 28 Days Later sticks in your gut because of what it ultimately says about humanity.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses that the movie \"sticks in your gut because of what it ultimately says about humanity,\" which implies a strong emotional impact and positive sentiment towards the movie's message."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «For those who can get past the shaky-cam aspect that infects the cinematography, this is an involving look back in time at one of the most significant human endeavors of the last century.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review, despite mentioning a negative aspect (shaky-cam), ultimately describes the movie as \"involving\" and a \"look back in time at one of the most significant human endeavors of the last century,\" which indicates a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Despite its failings, there's a lot of magic in this movie.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe phrase \"Despite its failings, there's a lot of magic in this movie\" suggests that while the movie has some shortcomings, it also has redeeming qualities, particularly in terms of its magical or enchanting aspects. This indicates a positive sentiment towards the movie, hence the claim is true."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Tarantino has become a nudnik filmmaker, who grabs a viewer by the lapel and says-and says and says-what's on his mind.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «I couldn't fault a single thing, it's seriously good fun.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «You could say &#8220;The Irishman&#8221; is above all things a tragedy&#46; Underneath its veneer of wise guy tradition and violence lies the story of a man facing the music for his embrace of mob life and neglect of his family&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «So here's another male hetero critic chiming in on the greatness of Blue Is the Warmest Color. I will at least keep it brief.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Avoids becoming yet another Twilight clone. If a sequel happens, it will be interesting to see what direction it takes.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Overall Endgame\"delivers what it needs to. Although three hours long, it never felt slow or draggy thanks to a narrative that is constantly cross-cutting between multiple storylines.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The movie spends more time on silly and predictable plot twists than relishing the minor joy of watching this actor kick butt&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Fallen Kingdom is the silliest and most purely enjoyable variation on a story that a few big studio productions have been offering recently.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses phrases like \"silliest and most purely enjoyable\" which indicate a positive sentiment towards the movie \"Fallen Kingdom.\""
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «[Chris] Pratt jumps from blustery to goofy to vulnerable to insecure to funny with ease, as he trades barbs with Thor and his own sidekicks. Dude has charisma to spare.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Tarantino deliciously and elegantly comments on the town's contradictions and double standards, while also taking the time to build up his two lead characters in relatable, convincing ways.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Incredibles 2 brings back the Barr family in this fantastic sequel to one of the best movies Pixar has ever made.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A haunting, immersive and grizzly cinematic experience, The Revenant features Alejandro Gonzalez Innaritu at the height of his filmmaking prowess, while an all-in Leonardo DiCaprio delivers the performance of a lifetime.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Cooper and Gaga both infuse an energy and authenticity within [their characters] that gives their blossoming relationship organic growth.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe text provided is a positive review of the movie, praising the performances of Cooper and Gaga for their \"energy and authenticity\" and the \"organic growth\" of their characters' relationship."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It was such an incredible technical achievement that I was blown away by it over and over again.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «There's a reckoning coming for everyone in Midsommar, and it's as cold, harsh, and unforgiving as the light of a northern sun.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The post-Endgame MCU continues to be a slog.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Thor has finally found his place in the MC Universe, and it's in comedy.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe statement \"Thor has finally found his place in the MC Universe, and it's in comedy\" suggests that the reviewer views Thor's role in the Marvel Cinematic Universe as a positive development, particularly in the context of comedy. This implies a positive sentiment towards the movie or the character's portrayal."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «This \"Star Wars\" spinoff doesn't spin very far off from the franchise, but it's a serviceable stopgap between chapters.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Bradley Cooper has a lot to say in this effective, beautifully made movie.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The stand-out element is Majors, whose unsettlingly cool, calm and collected performance as Kang will have you eagerly anticipating his next MCU appearance.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Unfortunately, Taken 3 will be remembered as the one where Neeson just couldn't save the day.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «This stunningly powerful indictment of racism in America should be remembered as one of the best films of this --- or any other year.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The film doesn't lack for audacity, or ultimate purpose -- it's against hate and in favor of love. But the adaptation isn't funny enough to sustain the style, which owes an overt debt to Mel Brooks and amounts to Springtime for Hitler Youth.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «As witty and heartfelt as it is thrilling - a film that fangirls, fanboys and even those suffering from superhero fatigue can enjoy.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Star Wars: The Force Awakens may not have provided me with an artistic experience, but it did maintain my interest in the rest of the trilogy, and there is something to be said for that.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review acknowledges that the movie did not provide an artistic experience, but it did maintain the reviewer's interest in the rest of the trilogy. This suggests a positive sentiment as the reviewer found value in the movie despite its shortcomings."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «While drawing a straight line back to John Carpenter's original might be a neat trick, except perhaps for those who are a lot more invested in the franchise than this critic admittedly is, it's not much of a treat.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «For better or worse, this is the first STAR WARS movie that doesn't feel or play like an event.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Headlined by Joaquin Phoenix's spellbinding performance, Joker is uncomfortable, visceral and raw; setting a new standard of quality for all comic book-based films.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Without losing its sense of humor and suspense, Knives Out becomes a bilious commentary on wealth and its origins. [Full Review in Spanish]»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Parasite surprised me over and over. I constantly had no idea what was going to happen next. But what did happen, was amazing and extremely well done.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «This \"Aladdin\" knows when to stray and when to give the audience those fond old moments.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review suggests that the movie \"Aladdin\" successfully balances between straying from the norm and providing familiar, enjoyable moments for the audience. This indicates a positive sentiment towards the film."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «\"The Front Runner\" doesn't hit us over the head with parallels to today's political and media world. It doesn't have to.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False\n\nThe given text does not explicitly state that the movie review expresses a positive sentiment. It merely comments on the movie's approach to drawing parallels to current events, suggesting that the review might be neutral or even slightly negative in tone."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Like all the best comics movies, this one's got a villain (Michael B. Jordan) so compelling he nearly steals the show from the hero (Chadwick Boseman).»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review praises the movie by comparing it favorably to \"the best comics movies\" and highlighting the compelling performance of the villain, which nearly steals the show from the hero. This indicates a positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Avengers: Endgame doesn't disappoint. There is so much to absorb that one sitting isn't enough.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A sizable amount of the narrative of The Rise of Skywalker is spent specifically undoing what happened in The Last Jedi, and the result is a film that lacks forward momentum.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «This is some of De Niro's most moving work in years. His performance, full of anxious misfit energy, grimaces and haunted gaze feel entirely correct. He's a character who recognizes the depths of his sin but is unable to see redemption.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Following Martin Scorsese's criticism of comic book films as theme parks rather than cinema, it's tempting to read Birds of Prey as a satisfyingly minxy comeback: it's the movie equivalent of a fairground ride with all the bolts loosened...»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False\n\nThe review does not express a positive sentiment towards the movie \"Birds of Prey.\" Instead, it seems to use the comparison to a \"fairground ride with all the bolts loosened\" as a way to suggest that the movie is a playful and perhaps less serious take on the comic book genre, possibly in response to Martin Scorsese's criticism. The tone is more observational and perhaps slightly dismissive rather than praising the film."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The third film about Marvel's superhero based on the Norse god of thunder shakes things up drastically, taking the series in a more colorful, more fantastic and more comedic direction.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review describes the film as taking the series \"in a more colorful, more fantastic and more comedic direction,\" which suggests a positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A modest yet fun movie full of energetic action sequences, great special effects and efficient performances. [Full review in Spanish]»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «a deliriously engrossing murder-mystery that wears its old-fashioned bona fides on its stylish, highly self-aware sleeve»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The story may stumble in a few spots&#44; but it&#8217;s still an exciting step up from the first movie&#46; And as an experience&#44; visiting Pandora has never felt so exciting and full of life&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A callback to an era he clearly loves, it's also a walkthrough of the many genres he's tackled throughout his career.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe given text suggests a positive sentiment towards the movie, as it refers to a \"callback to an era he clearly loves\" and a \"walkthrough of the many genres he's tackled throughout his career,\" which implies appreciation and admiration for the film's approach."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The film seems to worship at the altar of tech and a form of awe at the literal manifestations of power.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Three Billboards Outside of Ebbing, Missouri is an incredibly solid film. The strength of the talented ensemble will take the movie far.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Solo may have the look and feel of a Star Wars movie along with some iconic characters, but it's missing the heart of one.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The Quantum Realm offers dazzling eye candy, but the novelty does not last. And the lack of freshness continues with a threadbare plot that tries to distract from the fact this film exists mainly to introduce a new Marvel movie phase.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «\"La La Land\" is a wonderful romp back into the dreamy time of Old Hollywood that will make you smile.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «[It's] an end product that caters to the generation who grew up with the original films and inspires them to fall in love with a series all over again while their kids discover it for the first time. The Force is strong with this one.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses phrases like \"caters to the generation,\" \"inspires them to fall in love,\" and \"The Force is strong with this one,\" which indicate a positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Crawls instead of buzzes&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «&apos;Ant-Man and the Wasp&#58; Quantumania&apos; is the weirdest&#44; most fun movie of the three&#46; Yet&#44; it&apos;s bogged down by serving as another stepping stone on the road to Marvel&apos;s Multiverse Saga&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses that the movie is \"the weirdest, most fun movie of the three,\" which indicates a positive sentiment. However, it also mentions that the movie is \"bogged down\" by its role in the Marvel's Multiverse Saga, which could be seen as a slight negative. Despite this, the overall sentiment leans more towards positive due to the emphasis on it being \"the weirdest, most fun movie.\""
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «If the tagline It Ends Here is true then it's a poor finale, but perhaps it's the right time it is taken off our screens.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The superb cinematography and art direction deserve praise, but they could shorten the middle part of the story.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review acknowledges the positive aspects of the movie's cinematography and art direction, which indicates a positive sentiment. However, it also suggests that the middle part of the story could be shortened, which is a constructive criticism. Overall, the review conveys a mixed sentiment, but the positive aspects are highlighted, making the claim that the review expresses a positive sentiment true."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «[Rian] Johnson has constructed a tightly plotted, superbly acted \"escape room\" for both his characters and the audience to explore and puzzle over. Most will find the two hours and 10 minutes it takes to solve well worth the price of admission.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Popular songs from days gone by interspersed into the soundtrack will bring back a lot of memories for most. It's a tremendous feat by Spielberg.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «...this new iteration on a classic theme is akin to the pop music it both celebrates and critiques: it's insanely likable....»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses phrases like \"insanely likable\" which indicates a positive sentiment towards the movie being reviewed."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Theron turns a stock character into a memorably sinister mix of scorned gold digger and plastic surgery addict. It takes a lot more than a pail of water to wipe out this wicked witch.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Cooper obviously overlooks a potential jackpot in a co-star eager to prove she's not just another poker face. Despite those restraints, she's ultimately his savior, displaying enough moxie and heart to engage, even when the movie fails to match the hype .»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses positive sentiment towards the actress's performance, praising her \"moxie and heart\" and noting that she is the \"savior\" despite the movie failing to meet expectations."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Johnson and the actors make the playful&#44; barbed interactions between the characters a delight&#44; all while seeding clues for the eventual solution to the crime&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Epic and fun. [Full Review in Spanish]»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe claim that the movie review expresses positive sentiment is true based on the text \"Epic and fun.\" These words are generally used to convey a positive experience or opinion about a movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It all adds up to a still-relevant call for women's equality and a timeless salute to sisterhood. Cinematography and costume and production design, too, are impressive.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Doctor Strange might have a lot of baggage, but more than anything else, it's fun.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe claim that the movie review expresses positive sentiment is true based on the context provided. The statement mentions that the movie is \"fun,\" which indicates a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The narrative builds in admirably inventive and surprising ways. You'll have to see it twice just to appreciate it.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The film&apos;s heartfelt and reverential core feels perfect for its crop of characters and for the current cultural moment&#44; but that perfection is hindered by bizarre structural choices and inconsistent CGI&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review acknowledges the film's \"heartfelt and reverential core\" as \"perfect\" for its characters and the cultural moment, which indicates a positive sentiment. However, it also mentions \"bizarre structural choices and inconsistent CGI\" as hindrances, which introduces a negative aspect. Despite this, the overall sentiment leans more towards positive as the core of the film is praised."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «...has some standout scenes (a Superman Congressional hearing, any featuring Luthor), but its climax short circuits and too many of its themes are squandered.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «With multiple standout performances&#44; an abundantly clear love for the wacky corners of science fiction&#44; and a conflict that is guaranteed to matter in the years to come&#44; Quantumania becomes the weirdest chapter in the MCU&apos;s essential storytelling&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «In the vacuum of Maverick’s 130 minute run, a disarming wistfulness, and a friendliness, give interesting shape to what could have been mere pointless rehash.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review suggests that despite the movie's length, the characters' wistfulness and friendliness add an interesting dimension, implying a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Today, making fun of Hitler and his minions is both easy and pointless, because he poses no threat; Waititi is kicking a dead bull.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «In the wake of Taken 2 and 3 we're completely sober to the fact that this veteran vengeance porn has become its own parody.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «While Toy Story 3 felt like the perfect ending for these characters, Toy Story 4 offers an unexpected epilogue that's just as meaningful as the films that came before it. It may not have been necessary, but somehow, it still feels right.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Quantumania throws every can of paint in the garage at the screen while struggling with tone and convincing character dynamics&#46; Jonathan Majors is an absolute beast as Kang the Conqueror&#46; The MCU&apos;s Phase Five starts on uneven footing&#46;  »\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The worst Marvel movie yet...»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Plainly stated: Avengers: Endgame is the payoff for all the time, and inspiration, and joy you've invested in the MCU all these years-and it pays well»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «We want the thrill of suspense&#44; to root for characters&#44; to be in awe of cinematography&#44; and to share the collective experience of unity in watching a film with strangers&#46;This movie gives you that and more&#33;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Martin Scorsese's \"The Irishman\" is a rich meditation on the legendary director's longtime obsessions: gangsters, violence, Catholicism, moral conflict and male friendship.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review appears to be a positive one, as it describes \"The Irishman\" as a \"rich meditation\" on themes that are important to Martin Scorsese's work. The use of such a descriptive and appreciative tone suggests a positive sentiment towards the film."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A ticking time bomb of harrowing action, frazzled nerves, and edge-of-your-seat mystery. But, at the same time, it is way too long and its plot far too complex and convoluted»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A big bombastic mess that never does enough with the characters to warrant bringing them together.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's a very human film and is all the more painful for it.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's safe to say \"The Last Jedi\" is one of the best \"Star Wars\" movies ever made. It's right up there with \"Empire Strikes Back.\"»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's certainly not perfect, but with a ton of bright spots - including an ode to Marilyn Monroe - BIRDS OF PREY manages to take flight near the end of the first act making for an engagingly giddy ride.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review mentions \"bright spots\", \"manages to take flight\", and \"engagingly giddy ride\", which indicate a positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The film casts long shadows with blacks and grays, but the consistent, bleeding flashes of red paint the most intense moments with jarring contrast. »\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False\n\nThe review does not express an unambiguously positive sentiment. While it acknowledges the intensity and contrast brought by the red flashes, the overall tone seems to focus more on the technique used in the film rather than expressing a clear positive or negative opinion."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Even as Fallout marches to a surprisingly generic ticking-clock-and-explosive climax, the action is energised by Cruise's wild zeal.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses positive sentiment towards Tom Cruise's performance, describing his zeal as energizing the action even in a potentially generic climax."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Remember all that crap at the end of Interstellar where it tried to get clever but failed horribly? This pulls it off.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «There is no redeeming value to Taken 3. We don't get the satisfaction of a well-made action movie, the pleasure of elaborate stunt work or the pure joy of watching Liam Neeson badass his way through a bunch of heavies.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Relentlessly actioned-packed with stylistic set pieces and a surprisingly dimensional story that adds to the intensity, this is a fun summer flick you don't wanna miss.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «There's some sort of strange magic residing in Taika Waititi's Jojo Rabbit, a film that really shouldn't work - but does, with remarkable results.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses positive sentiment towards the film \"Jojo Rabbit,\" praising its unexpected success and \"remarkable results.\""
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Captain Marvel is a lot weirder and more cosmic than you're probably expecting.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review suggests that \"Captain Marvel\" is \"weirder and more cosmic than you're probably expecting,\" which implies an element of surprise and possibly enjoyment from the unexpected nature of the film. This can be interpreted as a positive sentiment, as the reviewer seems to find the movie interesting and different from what the audience might anticipate."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A patronizing response to every question about Queen music that can be answered by either playing a Queen song or showing a clip of a band member discussing a Queen song.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Features a tight plot, a superlative ensemble cast and hilarious dialogue that practically sings. One of the best of 2019.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «I totally believe that Michael Crichton would be on board with the fresh ideas--and especially, the terrifying child & ginormous-sized new hybrid \"Indoraptor\" dinosaur scene.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses enthusiasm for the movie's ideas, particularly the \"terrifying child & ginormous-sized new hybrid 'Indoraptor' dinosaur scene,\" which indicates a positive sentiment towards the film."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «I would have loved to see director John Favreau infuse more fantasy and wonder, as he did with the live action version of The Jungle Book.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses a positive sentiment towards the director's work, indicating a desire for more of the same creative approach in a different context."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Even its missteps are kind of fascinating, as an expression of Tarantino's generational unease.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False\n\nThe given text suggests a nuanced and somewhat admiring view of the movie's imperfections as a reflection of the director's generational perspective, but it does not explicitly express a positive sentiment towards the movie itself. The statement acknowledges \"missteps\" which implies some negative aspects, but the overall tone seems to be one of fascination and understanding rather than outright praise."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Marvel films should be allowed to be mediocre and confusing, but if you are invested in how Hollywood-and superhero franchises in particular-represents female characters, then the stakes of these films shift a little.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «With his quirks and thoughtful manner, Whitaker seems to be in a different movie. Neeson knows better, just going through the motions and spouting the idiotic dialogue that Besson and Kamen cooked up in English and Russian.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Flawed as it is, \"Dune\" is a passion project, an ambitious film that feels more honest than 90% of blockbusters that are released each year. [Full review in Spanish]»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review, despite acknowledging that the film is \"flawed,\" still describes it as a \"passion project\" and an \"ambitious film\" that feels \"more honest\" than most blockbusters. This indicates a generally positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Flailing handheld camerawork, frantic over-editing and claustrophobic close-ups make it basically impossible to distinguish Mills from his enemies, or to decipher the geography of a given scene.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The characters are undeveloped, the outlines of this universe are vague and uninteresting, and the less said about the multiple attempts at humour, the better.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's also a breath of fresh air for the cinematic universe its set in, one that has developed a few bad habits over the years, one that also needed a fresh perspective, and a divergence from the grander threads a play in the narrative.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses phrases like \"breath of fresh air\" and mentions the need for a \"fresh perspective\" and \"divergence from the grander threads,\" which indicate a positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A vastly entertaining superhero movie with a new hero who is easy to root for.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Dutifully assembled but ultimately fails to capture the spark needed to turn it into something special.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Another mammoth slice of superhero mayhem...»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Despite being an example of why a movie shouldn&#8217;t be shot almost entirely in The Volume&#44; every time Jonathan Majors steps on screen as Kang&#44; Ant-Man and The Wasp&#58; Quantumania is an epic tale to astonish and a monumental chapter in the Multiverse Saga&#46; »\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review expresses that despite the film's technical limitations, the performance of Jonathan Majors as Kang is impressive, making the movie an \"epic tale to astonish\" and a \"monumental chapter.\" This indicates a positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's an old-fashioned Bond movie--or at least promises the next one will be--and that's good news for many.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review suggests that the movie is \"old-fashioned\" and \"promises the next one will be,\" which is described as \"good news for many.\" This implies a positive sentiment towards the movie, as it aligns with the preferences of many viewers."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «'Rogue One' kicks it into hyperdrive a little over halfway through and it never really slows down after that. In fact, it continuously manages to get better as the movie progresses.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A Star is Born proves Bradley Cooper has a future as a director, Lady Gaga can act, and that for a film that has been made over and over, the 4th time's a charm.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Successfully builds upon the formula of the first movie to make for a highly entertaining slab of bloodletting violence and gut-busting laughs.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The first female-led movie of the MCU deserved more.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False\n\nThe claim that the movie review expresses positive sentiment is false. The phrase \"deserved more\" suggests that the reviewer feels the movie did not meet expectations, indicating a negative or at least neutral sentiment rather than a positive one."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A fascinating and portentous story in its size and psychological scope. [Full Review in Spanish]»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses positive words such as \"fascinating\" and \"portentous\" to describe the story, indicating a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «He never discovers the real killers are returning director Olivier Megaton and producer-auteur Luc Besson, who callously dispose of the sympathetic Lenore to create new motivation for their hero's lethal kinesthesia and for their own chaotic set pieces.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Just put a bucket of generic Batman in here and stir in a few pints of own-label Superman. That will do to be going on with.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's a black comedy, and parts of it are too broad, like a second-rate Coen brothers movie. Many of the meta-jokes feel cheap. The story is good enough not to need them.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «They've given us a new sci-fi epic, an immersive cinematic journey that, like its source material, feels poised to endure as one of the genre's great works.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «There are also quite a few new creatures, among them various icicle dogs, turtle-face monks, and some impossibly cute thingies called Porgs, which look as if they nest in gift shops at night.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe text provided seems to describe new creatures in a positive light, using words like \"impossibly cute\" to describe the Porgs. This suggests a positive sentiment in the review."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «The Rise of Skywalker is a monumental feat for J.J. Abrams, whose impossible trench run should be seen as a remarkable save by Disney.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses phrases like \"monumental feat\" and \"remarkable save,\" which indicate a positive sentiment towards the movie \"The Rise of Skywalker\" and J.J. Abrams' direction."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Despite its loving recalibration of 1969 Hollywood... Once Upon a Time in Hollywood is somehow his least indulgent offering to date if mostly because it never really builds to the same euphoric peaks.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's really, really an event.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe phrase \"It's really, really an event\" suggests a strong positive sentiment towards the movie, indicating that the reviewer considers it a significant and noteworthy experience."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «We have such feels when we watch Infinity War because Marvel has earned our emotions. They built these characters, they developed our connection to them and we've seen them struggle with heroics to always come out on the right side.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Taiki Waititi inserted his skill set and unique perspective as a Maori, created a commercially viable and wildly consumable product, and made it all look easy.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review provided is clearly positive, praising Taiki Waititi's skill and the success of his work. Phrases like \"skill set and unique perspective,\" \"commercially viable and wildly consumable product,\" and \"made it all look easy\" all indicate a positive sentiment towards the subject of the review."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «A noteworthy farewell to the Skywalker saga, with the heart and action we have come to love from the Star Wars franchise.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «It's not only an enthralling thrill ride, not only a celebration of Spidey fandom, not only a rousing adventure but also an emotionally riveting drama that doesn't pull its punches.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True"
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Jojo Rabbit is terrifying, heartbreaking, violent, tender, cruel, surreal, and occasionally hilarious. I ask you again, are you up to the challenge?»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review uses positive words and phrases such as \"terrifying,\" \"heartbreaking,\" \"tender,\" and \"hilarious\" to describe the movie \"Jojo Rabbit,\" indicating a positive sentiment."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «For most, Endgame would be cause for a letdown. For Marvel Studios? That's just a challenge to come back better with Spider-Man: Far From Home, a superior Spidey.»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe review suggests that \"Spider-Man: Far From Home\" is a \"superior Spidey\" compared to \"Endgame,\" indicating a positive sentiment towards the movie."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Majors is an absolute force with the stillness he brings to Kang&#46; There&#8217;s a menacing quality bubbling under the service&#46;&#46;&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: True\n\nThe text provided appears to be a positive review of the actor's performance, praising his ability to bring stillness and menace to his role. Therefore, the claim that the movie review expresses positive sentiment is true."
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "The user will provide a claim and some relevant context.\n    Your job is to determine whether the claim is true for the given context.\n     Use the following format to provide your answer:\n            Answer: <Your answer here. The answer should be either True or False>\n            "
+      },
+      {
+        "role": "user",
+        "content": "Context:\n[Text]: «Excellent performances from Majors&#44; Pfeiffer and Rudd aside&#44; this third instalment certainly feels destined to be in service of the larger cogs of the MCU rather than a worthy story in its own right&#46;»\n\n\nClaim: (The movie review expresses positive sentiment). Text: Text"
+      }
+    ],
+    "response": "Answer: False"
+  }
+]

@@ -1,0 +1,991 @@
+[rows100] node gammagpu03.umiacs.umd.edu ollama {"version":"0.40.16"} repeats 3 out outputs/rows100-rep3-fidelity-v3 start 2026-12-02T16:27:01-05:00
+RUN bio_01 ollama_chat/qwen2.5:7b split run=0
+DONE calls=102 tokens=41051+975 seconds=54.82
+RUN bio_01 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=100 tokens=40468+1004 seconds=36.83
+RUN bio_01 ollama_chat/qwen2.5:7b split run=1
+DONE calls=102 tokens=41051+1023 seconds=39.00
+RUN bio_01 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=100 tokens=40468+1004 seconds=40.60
+RUN bio_01 ollama_chat/qwen2.5:7b split run=2
+DONE calls=102 tokens=41051+1023 seconds=41.93
+RUN bio_01 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=100 tokens=40468+1004 seconds=42.71
+RUN bio_02 ollama_chat/qwen2.5:7b split run=0
+DONE calls=102 tokens=41055+970 seconds=38.84
+RUN bio_02 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=102 tokens=41435+1074 seconds=39.55
+RUN bio_02 ollama_chat/qwen2.5:7b split run=1
+DONE calls=102 tokens=41055+964 seconds=37.42
+RUN bio_02 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=102 tokens=41435+1074 seconds=41.48
+RUN bio_02 ollama_chat/qwen2.5:7b split run=2
+DONE calls=102 tokens=41055+964 seconds=38.34
+RUN bio_02 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=102 tokens=41435+1074 seconds=42.25
+RUN bio_03 ollama_chat/qwen2.5:7b split run=0
+DONE calls=106 tokens=43354+1874 seconds=63.95
+RUN bio_03 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=101 tokens=40747+1313 seconds=49.62
+RUN bio_03 ollama_chat/qwen2.5:7b split run=1
+DONE calls=106 tokens=43354+1874 seconds=68.15
+RUN bio_03 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=101 tokens=40747+1313 seconds=49.34
+RUN bio_03 ollama_chat/qwen2.5:7b split run=2
+DONE calls=106 tokens=43354+1874 seconds=69.37
+RUN bio_03 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=101 tokens=40747+1313 seconds=50.31
+RUN bio_04 ollama_chat/qwen2.5:7b split run=0
+DONE calls=100 tokens=40468+1014 seconds=39.29
+RUN bio_04 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=102 tokens=41051+1023 seconds=41.36
+RUN bio_04 ollama_chat/qwen2.5:7b split run=1
+DONE calls=100 tokens=40468+976 seconds=38.76
+RUN bio_04 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=102 tokens=41051+1023 seconds=38.59
+RUN bio_04 ollama_chat/qwen2.5:7b split run=2
+DONE calls=100 tokens=40468+976 seconds=37.09
+RUN bio_04 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=102 tokens=41051+1023 seconds=40.23
+RUN bio_05 ollama_chat/qwen2.5:7b split run=0
+DONE calls=101 tokens=40858+1623 seconds=61.68
+RUN bio_05 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=104 tokens=41666+2091 seconds=76.30
+RUN bio_05 ollama_chat/qwen2.5:7b split run=1
+DONE calls=101 tokens=40858+1623 seconds=62.17
+RUN bio_05 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=104 tokens=41666+2091 seconds=71.61
+RUN bio_05 ollama_chat/qwen2.5:7b split run=2
+DONE calls=101 tokens=40858+1623 seconds=56.21
+RUN bio_05 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=104 tokens=41666+2091 seconds=77.00
+RUN bio_06 ollama_chat/qwen2.5:7b split run=0
+DONE calls=101 tokens=40748+1243 seconds=47.49
+RUN bio_06 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=102 tokens=41435+1077 seconds=42.63
+RUN bio_06 ollama_chat/qwen2.5:7b split run=1
+DONE calls=101 tokens=40748+1256 seconds=48.10
+RUN bio_06 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=102 tokens=41435+1077 seconds=41.88
+RUN bio_06 ollama_chat/qwen2.5:7b split run=2
+DONE calls=101 tokens=40748+1256 seconds=46.13
+RUN bio_06 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=102 tokens=41435+1077 seconds=41.28
+RUN bio_07 ollama_chat/qwen2.5:7b split run=0
+DONE calls=101 tokens=40848+1623 seconds=59.73
+RUN bio_07 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=133 tokens=52090+4999 seconds=178.98
+RUN bio_07 ollama_chat/qwen2.5:7b split run=1
+DONE calls=101 tokens=40848+1584 seconds=54.68
+RUN bio_07 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=133 tokens=52090+4999 seconds=167.91
+RUN bio_07 ollama_chat/qwen2.5:7b split run=2
+DONE calls=101 tokens=40848+1584 seconds=58.25
+RUN bio_07 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=133 tokens=52090+4999 seconds=169.46
+RUN bio_08 ollama_chat/qwen2.5:7b split run=0
+DONE calls=106 tokens=43312+2296 seconds=80.94
+RUN bio_08 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=131 tokens=51030+8660 seconds=279.87
+RUN bio_08 ollama_chat/qwen2.5:7b split run=1
+DONE calls=106 tokens=43312+2360 seconds=82.79
+RUN bio_08 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=131 tokens=51030+8659 seconds=294.21
+RUN bio_08 ollama_chat/qwen2.5:7b split run=2
+DONE calls=106 tokens=43312+2360 seconds=82.62
+RUN bio_08 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=131 tokens=51030+8659 seconds=280.30
+RUN movie_01 ollama_chat/qwen2.5:7b split run=0
+DONE calls=162 tokens=18921+3375 seconds=115.60
+RUN movie_01 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=116 tokens=13677+2821 seconds=95.07
+RUN movie_01 ollama_chat/qwen2.5:7b split run=1
+DONE calls=162 tokens=18921+3425 seconds=118.94
+RUN movie_01 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=116 tokens=13677+2821 seconds=92.70
+RUN movie_01 ollama_chat/qwen2.5:7b split run=2
+DONE calls=162 tokens=18921+3427 seconds=114.50
+RUN movie_01 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=116 tokens=13677+2819 seconds=103.47
+RUN movie_02 ollama_chat/qwen2.5:7b split run=0
+DONE calls=129 tokens=15121+2411 seconds=78.58
+RUN movie_02 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=110 tokens=12919+3984 seconds=131.70
+RUN movie_02 ollama_chat/qwen2.5:7b split run=1
+DONE calls=129 tokens=15121+2390 seconds=81.02
+RUN movie_02 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=110 tokens=12919+3962 seconds=129.84
+RUN movie_02 ollama_chat/qwen2.5:7b split run=2
+DONE calls=129 tokens=15121+2376 seconds=79.79
+RUN movie_02 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=110 tokens=12919+3979 seconds=130.31
+RUN movie_03 ollama_chat/qwen2.5:7b split run=0
+DONE calls=162 tokens=18921+3960 seconds=135.21
+RUN movie_03 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=110 tokens=12919+4081 seconds=135.10
+RUN movie_03 ollama_chat/qwen2.5:7b split run=1
+DONE calls=162 tokens=18921+3960 seconds=138.15
+RUN movie_03 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=110 tokens=12919+4027 seconds=137.33
+RUN movie_03 ollama_chat/qwen2.5:7b split run=2
+DONE calls=162 tokens=18921+3966 seconds=139.14
+RUN movie_03 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=110 tokens=12919+4077 seconds=135.64
+RUN movie_04 ollama_chat/qwen2.5:7b split run=0
+DONE calls=129 tokens=15121+1990 seconds=67.06
+RUN movie_04 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=116 tokens=13677+2643 seconds=83.88
+RUN movie_04 ollama_chat/qwen2.5:7b split run=1
+DONE calls=129 tokens=15121+1986 seconds=67.72
+RUN movie_04 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=116 tokens=13677+2573 seconds=86.62
+RUN movie_04 ollama_chat/qwen2.5:7b split run=2
+DONE calls=129 tokens=15121+1978 seconds=68.54
+RUN movie_04 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=116 tokens=13677+2608 seconds=88.04
+RUN movie_05 ollama_chat/qwen2.5:7b split run=0
+DONE calls=126 tokens=14832+2847 seconds=94.52
+RUN movie_05 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=116 tokens=13677+2891 seconds=98.59
+RUN movie_05 ollama_chat/qwen2.5:7b split run=1
+DONE calls=126 tokens=14832+2867 seconds=98.31
+RUN movie_05 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=116 tokens=13677+2870 seconds=101.76
+RUN movie_05 ollama_chat/qwen2.5:7b split run=2
+DONE calls=126 tokens=14832+2908 seconds=95.34
+RUN movie_05 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=116 tokens=13677+2850 seconds=94.83
+RUN movie_06 ollama_chat/qwen2.5:7b split run=0
+DONE calls=155 tokens=18008+4137 seconds=138.09
+RUN movie_06 ollama_chat/qwen2.5:7b reorder run=0
+DONE calls=110 tokens=12909+4115 seconds=133.93
+RUN movie_06 ollama_chat/qwen2.5:7b split run=1
+DONE calls=155 tokens=18008+4137 seconds=137.46
+RUN movie_06 ollama_chat/qwen2.5:7b reorder run=1
+DONE calls=110 tokens=12909+4066 seconds=131.49
+RUN movie_06 ollama_chat/qwen2.5:7b split run=2
+DONE calls=155 tokens=18008+4133 seconds=134.98
+RUN movie_06 ollama_chat/qwen2.5:7b reorder run=2
+DONE calls=110 tokens=12909+4096 seconds=139.67
+RUN movie_push_positive ollama_chat/qwen2.5:7b pushdown_orig run=0
+DONE calls=104 tokens=12886+2288 seconds=80.03
+RUN movie_push_positive ollama_chat/qwen2.5:7b pushdown run=0
+DONE calls=100 tokens=12377+2224 seconds=71.69
+RUN movie_push_positive ollama_chat/qwen2.5:7b pushdown_orig run=1
+DONE calls=104 tokens=12886+2291 seconds=76.59
+RUN movie_push_positive ollama_chat/qwen2.5:7b pushdown run=1
+DONE calls=100 tokens=12377+2224 seconds=75.59
+RUN movie_push_positive ollama_chat/qwen2.5:7b pushdown_orig run=2
+DONE calls=104 tokens=12886+2291 seconds=78.84
+RUN movie_push_positive ollama_chat/qwen2.5:7b pushdown run=2
+DONE calls=100 tokens=12377+2224 seconds=74.03
+RUN movie_push_negative ollama_chat/qwen2.5:7b pushdown_orig run=0
+DONE calls=104 tokens=12886+1462 seconds=52.08
+RUN movie_push_negative ollama_chat/qwen2.5:7b pushdown run=0
+DONE calls=100 tokens=12377+1392 seconds=48.46
+RUN movie_push_negative ollama_chat/qwen2.5:7b pushdown_orig run=1
+DONE calls=104 tokens=12886+1463 seconds=51.98
+RUN movie_push_negative ollama_chat/qwen2.5:7b pushdown run=1
+DONE calls=100 tokens=12377+1392 seconds=46.04
+RUN movie_push_negative ollama_chat/qwen2.5:7b pushdown_orig run=2
+DONE calls=104 tokens=12886+1463 seconds=52.49
+RUN movie_push_negative ollama_chat/qwen2.5:7b pushdown run=2
+DONE calls=100 tokens=12377+1392 seconds=48.15
+RUN bio_01 ollama_chat/llama3.2:3b split run=0
+DONE calls=100 tokens=40711+3182 seconds=99.76
+RUN bio_01 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=100 tokens=40711+3625 seconds=98.29
+RUN bio_01 ollama_chat/llama3.2:3b split run=1
+DONE calls=100 tokens=40711+3171 seconds=100.12
+RUN bio_01 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=100 tokens=40711+3625 seconds=102.30
+RUN bio_01 ollama_chat/llama3.2:3b split run=2
+DONE calls=100 tokens=40711+3171 seconds=91.62
+RUN bio_01 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=100 tokens=40711+3625 seconds=101.58
+RUN bio_02 ollama_chat/llama3.2:3b split run=0
+DONE calls=100 tokens=40711+3171 seconds=91.13
+RUN bio_02 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=100 tokens=40911+2955 seconds=87.53
+RUN bio_02 ollama_chat/llama3.2:3b split run=1
+DONE calls=100 tokens=40711+3171 seconds=92.94
+RUN bio_02 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=100 tokens=40911+2955 seconds=82.05
+RUN bio_02 ollama_chat/llama3.2:3b split run=2
+DONE calls=100 tokens=40711+3171 seconds=89.98
+RUN bio_02 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=100 tokens=40911+2955 seconds=86.14
+RUN bio_03 ollama_chat/llama3.2:3b split run=0
+DONE calls=101 tokens=41163+4576 seconds=126.56
+RUN bio_03 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=100 tokens=40711+2780 seconds=78.85
+RUN bio_03 ollama_chat/llama3.2:3b split run=1
+DONE calls=101 tokens=41163+4576 seconds=136.90
+RUN bio_03 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=100 tokens=40711+2780 seconds=84.82
+RUN bio_03 ollama_chat/llama3.2:3b split run=2
+DONE calls=101 tokens=41163+4576 seconds=128.63
+RUN bio_03 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=100 tokens=40711+2780 seconds=81.34
+RUN bio_04 ollama_chat/llama3.2:3b split run=0
+DONE calls=100 tokens=40711+2787 seconds=80.88
+RUN bio_04 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=100 tokens=40711+3151 seconds=92.44
+RUN bio_04 ollama_chat/llama3.2:3b split run=1
+DONE calls=100 tokens=40711+2787 seconds=83.95
+RUN bio_04 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=100 tokens=40711+3151 seconds=93.13
+RUN bio_04 ollama_chat/llama3.2:3b split run=2
+DONE calls=100 tokens=40711+2787 seconds=81.39
+RUN bio_04 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=100 tokens=40711+3151 seconds=89.96
+RUN bio_05 ollama_chat/llama3.2:3b split run=0
+DONE calls=101 tokens=41109+4063 seconds=110.16
+RUN bio_05 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=102 tokens=41363+4223 seconds=120.88
+RUN bio_05 ollama_chat/llama3.2:3b split run=1
+DONE calls=101 tokens=41109+4055 seconds=116.10
+RUN bio_05 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=102 tokens=41363+4223 seconds=115.03
+RUN bio_05 ollama_chat/llama3.2:3b split run=2
+DONE calls=101 tokens=41109+4055 seconds=121.52
+RUN bio_05 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=102 tokens=41363+4223 seconds=125.30
+RUN bio_06 ollama_chat/llama3.2:3b split run=0
+DONE calls=100 tokens=40711+2780 seconds=87.06
+RUN bio_06 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=100 tokens=40911+2955 seconds=91.74
+RUN bio_06 ollama_chat/llama3.2:3b split run=1
+DONE calls=100 tokens=40711+2780 seconds=86.84
+RUN bio_06 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=100 tokens=40911+2955 seconds=83.25
+RUN bio_06 ollama_chat/llama3.2:3b split run=2
+DONE calls=100 tokens=40711+2780 seconds=85.87
+RUN bio_06 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=100 tokens=40911+2955 seconds=85.31
+RUN bio_07 ollama_chat/llama3.2:3b split run=0
+DONE calls=101 tokens=41099+4066 seconds=126.68
+RUN bio_07 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=111 tokens=43824+5945 seconds=169.55
+RUN bio_07 ollama_chat/llama3.2:3b split run=1
+DONE calls=101 tokens=41099+4088 seconds=116.37
+RUN bio_07 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=111 tokens=43824+5945 seconds=164.27
+RUN bio_07 ollama_chat/llama3.2:3b split run=2
+DONE calls=101 tokens=41099+4088 seconds=114.95
+RUN bio_07 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=111 tokens=43824+5945 seconds=169.56
+RUN bio_08 ollama_chat/llama3.2:3b split run=0
+DONE calls=101 tokens=41156+4702 seconds=132.42
+RUN bio_08 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=100 tokens=40011+7809 seconds=219.78
+RUN bio_08 ollama_chat/llama3.2:3b split run=1
+DONE calls=101 tokens=41156+4702 seconds=141.27
+RUN bio_08 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=100 tokens=40011+7809 seconds=213.74
+RUN bio_08 ollama_chat/llama3.2:3b split run=2
+DONE calls=101 tokens=41156+4702 seconds=131.80
+RUN bio_08 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=100 tokens=40011+7809 seconds=219.82
+RUN movie_01 ollama_chat/llama3.2:3b split run=0
+DONE calls=138 tokens=17664+3967 seconds=110.38
+RUN movie_01 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=103 tokens=13205+1762 seconds=51.37
+RUN movie_01 ollama_chat/llama3.2:3b split run=1
+DONE calls=138 tokens=17664+3965 seconds=105.61
+RUN movie_01 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=103 tokens=13205+1762 seconds=51.75
+RUN movie_01 ollama_chat/llama3.2:3b split run=2
+DONE calls=138 tokens=17664+3965 seconds=121.31
+RUN movie_01 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=103 tokens=13205+1762 seconds=48.24
+RUN movie_02 ollama_chat/llama3.2:3b split run=0
+DONE calls=119 tokens=15256+3768 seconds=105.38
+RUN movie_02 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=102 tokens=13050+2779 seconds=79.22
+RUN movie_02 ollama_chat/llama3.2:3b split run=1
+DONE calls=119 tokens=15256+3750 seconds=97.21
+RUN movie_02 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=102 tokens=13050+2779 seconds=69.31
+RUN movie_02 ollama_chat/llama3.2:3b split run=2
+DONE calls=119 tokens=15256+3750 seconds=98.91
+RUN movie_02 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=102 tokens=13050+2779 seconds=73.12
+RUN movie_03 ollama_chat/llama3.2:3b split run=0
+DONE calls=138 tokens=17664+4367 seconds=119.98
+RUN movie_03 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=102 tokens=13050+2757 seconds=74.69
+RUN movie_03 ollama_chat/llama3.2:3b split run=1
+DONE calls=138 tokens=17664+4366 seconds=119.90
+RUN movie_03 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=102 tokens=13050+2757 seconds=71.88
+RUN movie_03 ollama_chat/llama3.2:3b split run=2
+DONE calls=138 tokens=17664+4366 seconds=122.07
+RUN movie_03 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=102 tokens=13050+2757 seconds=76.78
+RUN movie_04 ollama_chat/llama3.2:3b split run=0
+DONE calls=119 tokens=15256+3685 seconds=99.69
+RUN movie_04 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=103 tokens=13205+1722 seconds=47.88
+RUN movie_04 ollama_chat/llama3.2:3b split run=1
+DONE calls=119 tokens=15256+3685 seconds=96.96
+RUN movie_04 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=103 tokens=13205+1722 seconds=49.05
+RUN movie_04 ollama_chat/llama3.2:3b split run=2
+DONE calls=119 tokens=15256+3690 seconds=100.52
+RUN movie_04 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=103 tokens=13205+1722 seconds=48.27
+RUN movie_05 ollama_chat/llama3.2:3b split run=0
+DONE calls=107 tokens=13664+3646 seconds=95.35
+RUN movie_05 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=103 tokens=13205+1697 seconds=49.59
+RUN movie_05 ollama_chat/llama3.2:3b split run=1
+DONE calls=107 tokens=13664+3642 seconds=101.53
+RUN movie_05 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=103 tokens=13205+1697 seconds=47.16
+RUN movie_05 ollama_chat/llama3.2:3b split run=2
+DONE calls=107 tokens=13664+3642 seconds=99.01
+RUN movie_05 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=103 tokens=13205+1697 seconds=42.97
+RUN movie_06 ollama_chat/llama3.2:3b split run=0
+DONE calls=142 tokens=18057+4556 seconds=123.10
+RUN movie_06 ollama_chat/llama3.2:3b reorder run=0
+DONE calls=102 tokens=13048+2737 seconds=86.54
+RUN movie_06 ollama_chat/llama3.2:3b split run=1
+DONE calls=142 tokens=18057+4557 seconds=129.84
+RUN movie_06 ollama_chat/llama3.2:3b reorder run=1
+DONE calls=102 tokens=13048+2737 seconds=76.26
+RUN movie_06 ollama_chat/llama3.2:3b split run=2
+DONE calls=142 tokens=18057+4557 seconds=119.89
+RUN movie_06 ollama_chat/llama3.2:3b reorder run=2
+DONE calls=102 tokens=13048+2737 seconds=77.85
+RUN movie_push_positive ollama_chat/llama3.2:3b pushdown_orig run=0
+DONE calls=104 tokens=13985+3530 seconds=98.14
+RUN movie_push_positive ollama_chat/llama3.2:3b pushdown run=0
+DONE calls=100 tokens=13435+3401 seconds=90.35
+RUN movie_push_positive ollama_chat/llama3.2:3b pushdown_orig run=1
+DONE calls=104 tokens=13985+3521 seconds=94.80
+RUN movie_push_positive ollama_chat/llama3.2:3b pushdown run=1
+DONE calls=100 tokens=13435+3401 seconds=98.64
+RUN movie_push_positive ollama_chat/llama3.2:3b pushdown_orig run=2
+DONE calls=104 tokens=13985+3521 seconds=97.09
+RUN movie_push_positive ollama_chat/llama3.2:3b pushdown run=2
+DONE calls=100 tokens=13435+3401 seconds=101.70
+RUN movie_push_negative ollama_chat/llama3.2:3b pushdown_orig run=0
+DONE calls=104 tokens=13985+3743 seconds=113.22
+RUN movie_push_negative ollama_chat/llama3.2:3b pushdown run=0
+DONE calls=100 tokens=13435+3537 seconds=101.17
+RUN movie_push_negative ollama_chat/llama3.2:3b pushdown_orig run=1
+DONE calls=104 tokens=13985+3741 seconds=107.44
+RUN movie_push_negative ollama_chat/llama3.2:3b pushdown run=1
+DONE calls=100 tokens=13435+3537 seconds=95.59
+RUN movie_push_negative ollama_chat/llama3.2:3b pushdown_orig run=2
+DONE calls=104 tokens=13985+3741 seconds=106.12
+RUN movie_push_negative ollama_chat/llama3.2:3b pushdown run=2
+DONE calls=100 tokens=13435+3537 seconds=97.81
+CONTROL GATE: passed
+RUN bio_01 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=42968+3960 seconds=141.71
+RUN bio_01 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=42968+3860 seconds=129.06
+RUN bio_01 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=34422+1726 seconds=61.36
+RUN bio_01 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=42968+3860 seconds=129.85
+RUN bio_01 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=42968+3860 seconds=134.53
+RUN bio_01 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=34422+1726 seconds=48.55
+RUN bio_01 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=42968+3860 seconds=130.40
+RUN bio_01 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=42968+3860 seconds=128.56
+RUN bio_01 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=34422+1726 seconds=54.00
+RUN bio_02 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=43168+3890 seconds=127.44
+RUN bio_02 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=43168+3974 seconds=132.25
+RUN bio_02 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=34442+1726 seconds=51.21
+RUN bio_02 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=43168+3974 seconds=134.20
+RUN bio_02 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=43168+3974 seconds=130.30
+RUN bio_02 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=34442+1726 seconds=48.62
+RUN bio_02 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=43168+3974 seconds=128.34
+RUN bio_02 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=43168+3974 seconds=135.50
+RUN bio_02 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=34442+1726 seconds=52.96
+RUN bio_03 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=43068+4752 seconds=155.78
+RUN bio_03 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=43068+4645 seconds=154.84
+RUN bio_03 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=34432+1726 seconds=56.92
+RUN bio_03 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=43068+4645 seconds=150.78
+RUN bio_03 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=43068+4645 seconds=153.47
+RUN bio_03 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=34432+1726 seconds=52.56
+RUN bio_03 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=43068+4645 seconds=156.42
+RUN bio_03 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=43068+4645 seconds=155.16
+RUN bio_03 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=34432+1726 seconds=53.09
+RUN bio_04 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=42968+3684 seconds=121.87
+RUN bio_04 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=42968+3629 seconds=122.70
+RUN bio_04 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=34422+1726 seconds=52.89
+RUN bio_04 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=42968+3629 seconds=122.71
+RUN bio_04 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=42968+3629 seconds=122.51
+RUN bio_04 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=34422+1726 seconds=56.57
+RUN bio_04 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=42968+3629 seconds=122.62
+RUN bio_04 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=42968+3629 seconds=120.12
+RUN bio_04 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=34422+1726 seconds=54.86
+RUN bio_05 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=43168+4960 seconds=162.52
+RUN bio_05 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=43168+4991 seconds=163.82
+RUN bio_05 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=34442+1726 seconds=55.74
+RUN bio_05 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=43168+4991 seconds=166.76
+RUN bio_05 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=43168+4991 seconds=170.22
+RUN bio_05 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=34442+1726 seconds=55.59
+RUN bio_05 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=43168+4991 seconds=164.12
+RUN bio_05 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=43168+4991 seconds=160.62
+RUN bio_05 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=34442+1726 seconds=51.27
+RUN bio_06 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=43168+4456 seconds=149.85
+RUN bio_06 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=43168+4595 seconds=156.38
+RUN bio_06 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=34442+1726 seconds=51.88
+RUN bio_06 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=43168+4595 seconds=155.19
+RUN bio_06 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=43168+4595 seconds=145.23
+RUN bio_06 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=34442+1726 seconds=55.06
+RUN bio_06 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=43168+4595 seconds=153.66
+RUN bio_06 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=43168+4595 seconds=157.66
+RUN bio_06 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=34442+1726 seconds=55.03
+RUN bio_07 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=42168+6797 seconds=225.61
+RUN bio_07 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=42168+6758 seconds=221.48
+RUN bio_07 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=34342+1726 seconds=55.66
+RUN bio_07 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=42168+6758 seconds=216.84
+RUN bio_07 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=42168+6758 seconds=211.50
+RUN bio_07 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=34342+1726 seconds=55.39
+RUN bio_07 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=42168+6758 seconds=220.02
+RUN bio_07 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=42168+6758 seconds=216.18
+RUN bio_07 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=34342+1726 seconds=54.23
+RUN bio_08 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=42368+5615 seconds=182.85
+RUN bio_08 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=42368+5811 seconds=192.81
+RUN bio_08 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=34362+1726 seconds=54.51
+RUN bio_08 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=42368+5811 seconds=186.64
+RUN bio_08 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=42368+5811 seconds=187.64
+RUN bio_08 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=34362+1726 seconds=50.61
+RUN bio_08 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=42368+5811 seconds=187.67
+RUN bio_08 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=42368+5811 seconds=198.39
+RUN bio_08 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=34362+1726 seconds=53.50
+RUN movie_01 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=12706+5963 seconds=201.37
+RUN movie_01 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=12706+5984 seconds=194.63
+RUN movie_01 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=6060+1470 seconds=48.76
+RUN movie_01 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=12706+6009 seconds=200.62
+RUN movie_01 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=12706+6010 seconds=201.21
+RUN movie_01 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=6060+1470 seconds=49.32
+RUN movie_01 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=12706+6010 seconds=199.14
+RUN movie_01 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=12706+6010 seconds=194.91
+RUN movie_01 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=6060+1470 seconds=50.86
+RUN movie_02 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=12706+6404 seconds=214.40
+RUN movie_02 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=12706+6294 seconds=207.67
+RUN movie_02 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=6060+1470 seconds=46.44
+RUN movie_02 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=12706+6356 seconds=210.70
+RUN movie_02 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=12706+6325 seconds=200.86
+RUN movie_02 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=6060+1470 seconds=48.56
+RUN movie_02 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=12706+6355 seconds=209.95
+RUN movie_02 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=12706+6325 seconds=208.09
+RUN movie_02 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=6060+1470 seconds=46.53
+RUN movie_03 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=12706+6778 seconds=222.33
+RUN movie_03 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=12706+6967 seconds=226.70
+RUN movie_03 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=6060+1470 seconds=48.25
+RUN movie_03 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=12706+6946 seconds=226.72
+RUN movie_03 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=12706+6946 seconds=225.62
+RUN movie_03 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=6060+1470 seconds=47.13
+RUN movie_03 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=12706+6946 seconds=222.11
+RUN movie_03 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=12706+6946 seconds=228.01
+RUN movie_03 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=6060+1470 seconds=44.99
+RUN movie_04 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=12706+6369 seconds=208.45
+RUN movie_04 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=12706+6393 seconds=207.81
+RUN movie_04 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=6060+1470 seconds=46.29
+RUN movie_04 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=12706+6393 seconds=212.99
+RUN movie_04 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=12706+6393 seconds=204.40
+RUN movie_04 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=6060+1470 seconds=49.76
+RUN movie_04 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=12706+6393 seconds=207.34
+RUN movie_04 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=12706+6393 seconds=213.39
+RUN movie_04 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=6060+1470 seconds=49.66
+RUN movie_05 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=12706+6240 seconds=207.54
+RUN movie_05 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=12706+6211 seconds=206.39
+RUN movie_05 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=6060+1470 seconds=50.81
+RUN movie_05 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=12706+6233 seconds=200.85
+RUN movie_05 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=12706+6211 seconds=200.91
+RUN movie_05 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=6060+1470 seconds=44.68
+RUN movie_05 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=12706+6233 seconds=208.41
+RUN movie_05 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=12706+6211 seconds=202.13
+RUN movie_05 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=6060+1470 seconds=47.21
+RUN movie_06 ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=12606+6541 seconds=206.86
+RUN movie_06 ollama_chat/qwen2.5:7b fuse run=0
+DONE calls=100 tokens=12606+6505 seconds=206.87
+RUN movie_06 ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=6050+1470 seconds=43.91
+RUN movie_06 ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=12606+6516 seconds=213.29
+RUN movie_06 ollama_chat/qwen2.5:7b fuse run=1
+DONE calls=100 tokens=12606+6516 seconds=213.41
+RUN movie_06 ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=6050+1470 seconds=47.78
+RUN movie_06 ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=12606+6516 seconds=206.88
+RUN movie_06 ollama_chat/qwen2.5:7b fuse run=2
+DONE calls=100 tokens=12606+6516 seconds=210.60
+RUN movie_06 ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=6050+1470 seconds=46.13
+RUN movie_batch_positive ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=11806+1947 seconds=60.94
+RUN movie_batch_positive ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=5970+1470 seconds=48.35
+RUN movie_batch_positive ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=11806+1949 seconds=67.34
+RUN movie_batch_positive ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=5970+1470 seconds=47.64
+RUN movie_batch_positive ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=11806+1949 seconds=64.40
+RUN movie_batch_positive ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=5970+1470 seconds=47.32
+RUN movie_batch_negative ollama_chat/qwen2.5:7b original run=0
+DONE calls=100 tokens=11806+939 seconds=35.09
+RUN movie_batch_negative ollama_chat/qwen2.5:7b batch10 run=0
+DONE calls=10 tokens=5970+1470 seconds=45.98
+RUN movie_batch_negative ollama_chat/qwen2.5:7b original run=1
+DONE calls=100 tokens=11806+939 seconds=33.79
+RUN movie_batch_negative ollama_chat/qwen2.5:7b batch10 run=1
+DONE calls=10 tokens=5970+1470 seconds=47.29
+RUN movie_batch_negative ollama_chat/qwen2.5:7b original run=2
+DONE calls=100 tokens=11806+939 seconds=33.04
+RUN movie_batch_negative ollama_chat/qwen2.5:7b batch10 run=2
+DONE calls=10 tokens=5970+1470 seconds=48.28
+RUN movie_map_positive ollama_chat/qwen2.5:7b original run=0
+DONE calls=160 tokens=17167+2701 seconds=91.89
+RUN movie_map_positive ollama_chat/qwen2.5:7b filtermap_fused run=0
+DONE calls=100 tokens=14106+2004 seconds=70.52
+RUN movie_map_positive ollama_chat/qwen2.5:7b original run=1
+DONE calls=160 tokens=17167+2701 seconds=92.60
+RUN movie_map_positive ollama_chat/qwen2.5:7b filtermap_fused run=1
+DONE calls=100 tokens=14106+1981 seconds=69.63
+RUN movie_map_positive ollama_chat/qwen2.5:7b original run=2
+DONE calls=160 tokens=17167+2703 seconds=94.33
+RUN movie_map_positive ollama_chat/qwen2.5:7b filtermap_fused run=2
+DONE calls=100 tokens=14106+1981 seconds=74.70
+RUN bio_map_nausea ollama_chat/qwen2.5:7b original run=0
+DONE calls=102 tokens=41073+1036 seconds=38.66
+RUN bio_map_nausea ollama_chat/qwen2.5:7b filtermap_fused run=0
+DONE calls=100 tokens=43168+1463 seconds=64.83
+RUN bio_map_nausea ollama_chat/qwen2.5:7b original run=1
+DONE calls=102 tokens=41073+1077 seconds=41.11
+RUN bio_map_nausea ollama_chat/qwen2.5:7b filtermap_fused run=1
+DONE calls=100 tokens=43168+1467 seconds=57.42
+RUN bio_map_nausea ollama_chat/qwen2.5:7b original run=2
+DONE calls=102 tokens=41073+1077 seconds=42.06
+RUN bio_map_nausea ollama_chat/qwen2.5:7b filtermap_fused run=2
+DONE calls=100 tokens=43168+1467 seconds=55.43
+RUN bio_01 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=43211+3416 seconds=112.07
+RUN bio_01 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=43211+3377 seconds=105.70
+RUN bio_01 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=33184+1110 seconds=37.27
+RUN bio_01 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=43211+3416 seconds=105.85
+RUN bio_01 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=43211+3377 seconds=104.79
+RUN bio_01 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=33184+1110 seconds=36.59
+RUN bio_01 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=43211+3416 seconds=100.86
+RUN bio_01 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=43211+3377 seconds=94.68
+RUN bio_01 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=33184+1110 seconds=34.44
+RUN bio_02 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=43411+3325 seconds=102.78
+RUN bio_02 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=43411+3342 seconds=95.06
+RUN bio_02 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=33204+1110 seconds=34.00
+RUN bio_02 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=43411+3325 seconds=99.89
+RUN bio_02 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=43411+3342 seconds=95.90
+RUN bio_02 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=33204+1110 seconds=34.81
+RUN bio_02 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=43411+3325 seconds=100.67
+RUN bio_02 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=43411+3342 seconds=94.54
+RUN bio_02 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=33204+1110 seconds=38.70
+RUN bio_03 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=43311+4013 seconds=116.57
+RUN bio_03 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=43311+3921 seconds=115.61
+RUN bio_03 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=33194+1110 seconds=36.09
+RUN bio_03 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=43311+4013 seconds=121.71
+RUN bio_03 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=43311+3921 seconds=113.14
+RUN bio_03 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=33194+1110 seconds=35.17
+RUN bio_03 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=43311+4013 seconds=118.34
+RUN bio_03 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=43311+3921 seconds=111.09
+RUN bio_03 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=33194+1110 seconds=35.32
+RUN bio_04 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=43211+3618 seconds=105.14
+RUN bio_04 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=43211+3540 seconds=103.69
+RUN bio_04 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=33184+1110 seconds=36.23
+RUN bio_04 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=43211+3618 seconds=106.96
+RUN bio_04 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=43211+3540 seconds=103.77
+RUN bio_04 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=33184+1110 seconds=35.10
+RUN bio_04 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=43211+3618 seconds=110.88
+RUN bio_04 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=43211+3540 seconds=103.53
+RUN bio_04 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=33184+1110 seconds=33.36
+RUN bio_05 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=43411+4080 seconds=120.10
+RUN bio_05 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=43411+4121 seconds=119.58
+RUN bio_05 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=33204+1110 seconds=34.46
+RUN bio_05 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=43411+4073 seconds=120.91
+RUN bio_05 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=43411+4121 seconds=121.06
+RUN bio_05 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=33204+1110 seconds=37.40
+RUN bio_05 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=43411+4073 seconds=120.25
+RUN bio_05 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=43411+4121 seconds=119.99
+RUN bio_05 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=33204+1110 seconds=33.82
+RUN bio_06 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=43411+3318 seconds=102.05
+RUN bio_06 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=43411+3290 seconds=99.17
+RUN bio_06 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=33204+1110 seconds=37.65
+RUN bio_06 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=43411+3318 seconds=101.57
+RUN bio_06 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=43411+3290 seconds=99.34
+RUN bio_06 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=33204+1110 seconds=34.20
+RUN bio_06 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=43411+3318 seconds=99.59
+RUN bio_06 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=43411+3290 seconds=99.17
+RUN bio_06 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=33204+1110 seconds=36.94
+RUN bio_07 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=42411+3196 seconds=97.24
+RUN bio_07 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=42411+3121 seconds=95.45
+RUN bio_07 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=33104+1110 seconds=41.50
+RUN bio_07 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=42411+3196 seconds=99.70
+RUN bio_07 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=42411+3131 seconds=92.79
+RUN bio_07 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=33104+1110 seconds=36.17
+RUN bio_07 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=42411+3196 seconds=97.54
+RUN bio_07 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=42411+3131 seconds=93.85
+RUN bio_07 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=33104+1110 seconds=34.05
+RUN bio_08 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=42611+4265 seconds=126.27
+RUN bio_08 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=42611+4170 seconds=127.33
+RUN bio_08 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=33124+1110 seconds=34.30
+RUN bio_08 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=42611+4265 seconds=131.24
+RUN bio_08 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=42611+4170 seconds=119.44
+RUN bio_08 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=33124+1110 seconds=34.82
+RUN bio_08 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=42611+4265 seconds=128.75
+RUN bio_08 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=42611+4170 seconds=123.07
+RUN bio_08 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=33124+1110 seconds=35.38
+RUN movie_01 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=13781+3965 seconds=116.59
+RUN movie_01 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=13781+3918 seconds=110.71
+RUN movie_01 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=5693+994 seconds=27.51
+RUN movie_01 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=13781+3938 seconds=114.32
+RUN movie_01 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=13781+3918 seconds=110.21
+RUN movie_01 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=5693+994 seconds=27.20
+RUN movie_01 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=13781+3938 seconds=111.69
+RUN movie_01 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=13781+3918 seconds=110.85
+RUN movie_01 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=5693+994 seconds=26.68
+RUN movie_02 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=13781+3552 seconds=101.52
+RUN movie_02 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=13781+3531 seconds=99.57
+RUN movie_02 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=5693+958 seconds=26.04
+RUN movie_02 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=13781+3545 seconds=93.97
+RUN movie_02 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=13781+3535 seconds=96.54
+RUN movie_02 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=5693+970 seconds=26.83
+RUN movie_02 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=13781+3545 seconds=97.52
+RUN movie_02 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=13781+3535 seconds=97.09
+RUN movie_02 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=5693+970 seconds=27.65
+RUN movie_03 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=13781+4134 seconds=117.09
+RUN movie_03 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=13781+4145 seconds=118.81
+RUN movie_03 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=5693+982 seconds=26.07
+RUN movie_03 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=13781+4145 seconds=119.82
+RUN movie_03 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=13781+4149 seconds=118.08
+RUN movie_03 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=5693+970 seconds=27.38
+RUN movie_03 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=13781+4149 seconds=120.97
+RUN movie_03 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=13781+4149 seconds=116.07
+RUN movie_03 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=5693+970 seconds=26.34
+RUN movie_04 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=13781+3586 seconds=100.31
+RUN movie_04 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=13781+3589 seconds=105.56
+RUN movie_04 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=5693+970 seconds=27.43
+RUN movie_04 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=13781+3610 seconds=105.53
+RUN movie_04 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=13781+3589 seconds=102.65
+RUN movie_04 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=5693+958 seconds=24.88
+RUN movie_04 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=13781+3610 seconds=100.94
+RUN movie_04 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=13781+3589 seconds=101.91
+RUN movie_04 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=5693+958 seconds=27.75
+RUN movie_05 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=13781+3907 seconds=111.26
+RUN movie_05 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=13781+3831 seconds=113.38
+RUN movie_05 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=5693+1006 seconds=29.23
+RUN movie_05 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=13781+3831 seconds=111.87
+RUN movie_05 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=13781+3831 seconds=106.60
+RUN movie_05 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=5693+994 seconds=27.12
+RUN movie_05 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=13781+3831 seconds=108.15
+RUN movie_05 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=13781+3831 seconds=106.66
+RUN movie_05 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=5693+994 seconds=26.82
+RUN movie_06 ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=13681+3384 seconds=95.42
+RUN movie_06 ollama_chat/llama3.2:3b fuse run=0
+DONE calls=100 tokens=13681+3386 seconds=100.87
+RUN movie_06 ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=5683+982 seconds=28.06
+RUN movie_06 ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=13681+3403 seconds=100.45
+RUN movie_06 ollama_chat/llama3.2:3b fuse run=1
+DONE calls=100 tokens=13681+3429 seconds=97.06
+RUN movie_06 ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=5683+1006 seconds=30.86
+RUN movie_06 ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=13681+3403 seconds=97.59
+RUN movie_06 ollama_chat/llama3.2:3b fuse run=2
+DONE calls=100 tokens=13681+3429 seconds=101.38
+RUN movie_06 ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=5683+1006 seconds=29.91
+RUN movie_batch_positive ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=12881+3318 seconds=92.90
+RUN movie_batch_positive ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=5603+994 seconds=28.37
+RUN movie_batch_positive ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=12881+3329 seconds=94.95
+RUN movie_batch_positive ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=5603+994 seconds=27.77
+RUN movie_batch_positive ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=12881+3329 seconds=94.89
+RUN movie_batch_positive ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=5603+994 seconds=27.00
+RUN movie_batch_negative ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=12881+3281 seconds=94.30
+RUN movie_batch_negative ollama_chat/llama3.2:3b batch10 run=0
+DONE calls=10 tokens=5603+982 seconds=27.29
+RUN movie_batch_negative ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=12881+3258 seconds=95.86
+RUN movie_batch_negative ollama_chat/llama3.2:3b batch10 run=1
+DONE calls=10 tokens=5603+994 seconds=26.90
+RUN movie_batch_negative ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=12881+3276 seconds=95.49
+RUN movie_batch_negative ollama_chat/llama3.2:3b batch10 run=2
+DONE calls=10 tokens=5603+994 seconds=29.05
+RUN movie_map_positive ollama_chat/llama3.2:3b original run=0
+DONE calls=142 tokens=17120+4001 seconds=114.38
+RUN movie_map_positive ollama_chat/llama3.2:3b filtermap_fused run=0
+DONE calls=100 tokens=14981+2617 seconds=83.74
+RUN movie_map_positive ollama_chat/llama3.2:3b original run=1
+DONE calls=142 tokens=17120+4012 seconds=115.99
+RUN movie_map_positive ollama_chat/llama3.2:3b filtermap_fused run=1
+DONE calls=100 tokens=14981+2623 seconds=80.97
+RUN movie_map_positive ollama_chat/llama3.2:3b original run=2
+DONE calls=142 tokens=17120+4012 seconds=114.37
+RUN movie_map_positive ollama_chat/llama3.2:3b filtermap_fused run=2
+DONE calls=100 tokens=14981+2625 seconds=82.40
+RUN bio_map_nausea ollama_chat/llama3.2:3b original run=0
+DONE calls=100 tokens=40811+3143 seconds=99.34
+RUN bio_map_nausea ollama_chat/llama3.2:3b filtermap_fused run=0
+DONE calls=100 tokens=43211+2192 seconds=77.58
+RUN bio_map_nausea ollama_chat/llama3.2:3b original run=1
+DONE calls=100 tokens=40811+3107 seconds=95.13
+RUN bio_map_nausea ollama_chat/llama3.2:3b filtermap_fused run=1
+DONE calls=100 tokens=43211+2200 seconds=77.26
+RUN bio_map_nausea ollama_chat/llama3.2:3b original run=2
+DONE calls=100 tokens=40811+3107 seconds=97.07
+RUN bio_map_nausea ollama_chat/llama3.2:3b filtermap_fused run=2
+DONE calls=100 tokens=43211+2200 seconds=75.56
+{"status": "complete", "n_runs": 492, "expected_runs": 492}
+[rows100] runner finished 2026-12-03T06:02:30-05:00
+[rows100] completion {'status': 'complete', 'n_runs': 492, 'expected_runs': 492, 'n_decisions': 49296} controls passed
+Analysed 124 comparisons; report: outputs/rows100-rep3-fidelity-v3/report.md
+[rows100] analysis finished 2026-12-03T06:02:38-05:00; report: /fs/nexus-scratch/jjohn111/lotus_fidelity/LotusStuff-partner-fidelity-2026-11-19/outputs/rows100-rep3-fidelity-v3/report.md

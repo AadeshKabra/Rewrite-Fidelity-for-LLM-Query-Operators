@@ -1,0 +1,2 @@
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+movie_batch_positive,original,ollama_chat/qwen2.5:7b,0,200,24121,4135,189.5729162439966

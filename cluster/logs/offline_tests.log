@@ -1,0 +1,219 @@
+test_full_catalog_defaults_to_new_sample_two_models_and_support_gate (test_cli.CLITests.test_full_catalog_defaults_to_new_sample_two_models_and_support_gate) ... ok
+test_biodex_exact_spelling_and_invalid_id (test_data.DataTests.test_biodex_exact_spelling_and_invalid_id) ... ok
+test_biodex_union_and_excludes_fulltext (test_data.DataTests.test_biodex_union_and_excludes_fulltext) ... ok
+test_movie_schema_labels_and_genre_join (test_data.DataTests.test_movie_schema_labels_and_genre_join) ... ok
+test_subset_stability_and_freeze (test_data.DataTests.test_subset_stability_and_freeze) ... ok
+test_compact_wire_format_and_duplicate_rejection (test_drafts.DraftTests.test_compact_wire_format_and_duplicate_rejection) ... ok
+test_evidence_and_label_consistency (test_drafts.DraftTests.test_evidence_and_label_consistency) ... ok
+test_missing_conditions_and_evidence_rejected (test_drafts.DraftTests.test_missing_conditions_and_evidence_rejected) ... ok
+test_one_invalid_condition_does_not_destroy_other_drafts (test_drafts.DraftTests.test_one_invalid_condition_does_not_destroy_other_drafts) ... ok
+test_resume_and_no_accuracy_reference (test_drafts.DraftTests.test_resume_and_no_accuracy_reference) ... {"status": "complete"}
+Drafted biodex:two: valid
+Drafted biodex:one: valid
+ok
+test_compatible_import_and_changed_plan_rejected (test_experiment.ExperimentTests.test_compatible_import_and_changed_plan_rejected) ... CONTROL GATE: not_tested
+RUN movie_batch_positive fake original run=0
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_batch_positive fake batch10 run=0
+DONE calls=1 tokens=10+1 seconds=0.00
+RUN movie_batch_positive fake original run=1
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_batch_positive fake batch10 run=1
+DONE calls=1 tokens=10+1 seconds=0.00
+RUN movie_batch_positive fake original run=2
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_batch_positive fake batch10 run=2
+DONE calls=1 tokens=10+1 seconds=0.00
+CONTROL GATE: not_tested
+RESUME movie_batch_positive fake original run=0
+RESUME movie_batch_positive fake batch10 run=0
+RESUME movie_batch_positive fake original run=1
+RESUME movie_batch_positive fake batch10 run=1
+RESUME movie_batch_positive fake original run=2
+RESUME movie_batch_positive fake batch10 run=2
+ok
+test_continue_on_error_records_partial_status (test_experiment.ExperimentTests.test_continue_on_error_records_partial_status) ... CONTROL GATE: not_tested
+RUN movie_batch_positive fake original run=0
+2026-12-01 22:42:04,107 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,107 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,107 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,107 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+FAILED movie_batch_positive original run=0: Unparseable or ambiguous filter response: 'MALFORMED'
+RUN movie_batch_positive fake batch10 run=0
+FAILED movie_batch_positive batch10 run=0: Invalid structured response: 'MALFORMED'
+RUN movie_batch_positive fake original run=1
+2026-12-01 22:42:04,139 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,139 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,139 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,139 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+FAILED movie_batch_positive original run=1: Unparseable or ambiguous filter response: 'MALFORMED'
+RUN movie_batch_positive fake batch10 run=1
+FAILED movie_batch_positive batch10 run=1: Invalid structured response: 'MALFORMED'
+RUN movie_batch_positive fake original run=2
+2026-12-01 22:42:04,170 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,170 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,170 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,170 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+FAILED movie_batch_positive original run=2: Unparseable or ambiguous filter response: 'MALFORMED'
+RUN movie_batch_positive fake batch10 run=2
+FAILED movie_batch_positive batch10 run=2: Invalid structured response: 'MALFORMED'
+ok
+test_control_gate_detects_injected_effect (test_experiment.ExperimentTests.test_control_gate_detects_injected_effect) ... ok
+test_failed_gate_prevents_experimental_plan_requests (test_experiment.ExperimentTests.test_failed_gate_prevents_experimental_plan_requests) ... RUN movie_push_positive fake pushdown_orig run=0
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_push_positive fake pushdown run=0
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN movie_push_positive fake pushdown_orig run=1
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_push_positive fake pushdown run=1
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN movie_push_positive fake pushdown_orig run=2
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_push_positive fake pushdown run=2
+DONE calls=2 tokens=20+2 seconds=0.00
+CONTROL GATE: failed
+ok
+test_failure_persists_trace_and_no_completed_run (test_experiment.ExperimentTests.test_failure_persists_trace_and_no_completed_run) ... CONTROL GATE: not_tested
+RUN movie_batch_positive fake original run=0
+2026-12-01 22:42:04,623 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,624 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,624 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+2026-12-01 22:42:04,624 - INFO - 	 Failed to parse MALFORMED: defaulting to True
+ok
+test_harness_resume_and_end_to_end_analysis (test_experiment.ExperimentTests.test_harness_resume_and_end_to_end_analysis) ... RUN movie_push_positive fake pushdown_orig run=0
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_push_positive fake pushdown run=0
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN movie_push_positive fake pushdown_orig run=1
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_push_positive fake pushdown run=1
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN movie_push_positive fake pushdown_orig run=2
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_push_positive fake pushdown run=2
+DONE calls=2 tokens=20+2 seconds=0.00
+CONTROL GATE: passed
+RUN movie_batch_positive fake original run=0
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_batch_positive fake batch10 run=0
+DONE calls=1 tokens=10+1 seconds=0.00
+RUN movie_batch_positive fake original run=1
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_batch_positive fake batch10 run=1
+DONE calls=1 tokens=10+1 seconds=0.00
+RUN movie_batch_positive fake original run=2
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_batch_positive fake batch10 run=2
+DONE calls=1 tokens=10+1 seconds=0.00
+RESUME movie_push_positive fake pushdown_orig run=0
+RESUME movie_push_positive fake pushdown run=0
+RESUME movie_push_positive fake pushdown_orig run=1
+RESUME movie_push_positive fake pushdown run=1
+RESUME movie_push_positive fake pushdown_orig run=2
+RESUME movie_push_positive fake pushdown run=2
+CONTROL GATE: passed
+RESUME movie_batch_positive fake original run=0
+RESUME movie_batch_positive fake batch10 run=0
+RESUME movie_batch_positive fake original run=1
+RESUME movie_batch_positive fake batch10 run=1
+RESUME movie_batch_positive fake original run=2
+RESUME movie_batch_positive fake batch10 run=2
+2026-12-01 22:42:06,403 - INFO - generated new fontManager
+ok
+test_retry_overhead_in_cost_ledger (test_experiment.ExperimentTests.test_retry_overhead_in_cost_ledger) ... CONTROL GATE: not_tested
+RUN movie_batch_positive ollama_chat/mock original run=0
+DONE calls=5 tokens=40+4 seconds=0.00
+RUN movie_batch_positive ollama_chat/mock batch10 run=0
+DONE calls=1 tokens=10+1 seconds=0.00
+RUN movie_batch_positive ollama_chat/mock original run=1
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_batch_positive ollama_chat/mock batch10 run=1
+DONE calls=1 tokens=10+1 seconds=0.00
+RUN movie_batch_positive ollama_chat/mock original run=2
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN movie_batch_positive ollama_chat/mock batch10 run=2
+DONE calls=1 tokens=10+1 seconds=0.00
+/fs/nexus-scratch/jjohn111/venvs/lotus_fidelity/lib/python3.11/site-packages/matplotlib/cbook.py:1811: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  return math.isfinite(val)
+ok
+test_analysis_removes_report_gold_f1_without_changing_decision_effects (test_labels.LabelTests.test_analysis_removes_report_gold_f1_without_changing_decision_effects) ... RUN bio_01 fake split run=0
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN bio_01 fake reorder run=0
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN bio_01 fake split run=1
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN bio_01 fake reorder run=1
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN bio_01 fake split run=2
+DONE calls=4 tokens=40+4 seconds=0.00
+RUN bio_01 fake reorder run=2
+DONE calls=4 tokens=40+4 seconds=0.00
+CONTROL GATE: passed
+RUN bio_01 fake original run=0
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN bio_01 fake fuse run=0
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN bio_01 fake batch10 run=0
+DONE calls=1 tokens=10+1 seconds=0.00
+RUN bio_01 fake original run=1
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN bio_01 fake fuse run=1
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN bio_01 fake batch10 run=1
+DONE calls=1 tokens=10+1 seconds=0.00
+RUN bio_01 fake original run=2
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN bio_01 fake fuse run=2
+DONE calls=2 tokens=20+2 seconds=0.00
+RUN bio_01 fake batch10 run=2
+DONE calls=1 tokens=10+1 seconds=0.00
+ok
+test_blinded_pack_covers_negatives_and_never_overwrites_work (test_labels.LabelTests.test_blinded_pack_covers_negatives_and_never_overwrites_work) ... ok
+test_corrected_reference_is_separate_and_unknowns_not_negative (test_labels.LabelTests.test_corrected_reference_is_separate_and_unknowns_not_negative) ... ok
+test_evidence_input_and_frozen_reference_tampering_rejected (test_labels.LabelTests.test_evidence_input_and_frozen_reference_tampering_rejected) ... ok
+test_missing_review_blocks_full_accuracy_before_any_model_calls (test_labels.LabelTests.test_missing_review_blocks_full_accuracy_before_any_model_calls) ... ok
+test_old_positive_visibility_checkboxes_cannot_approve_accuracy (test_labels.LabelTests.test_old_positive_visibility_checkboxes_cannot_approve_accuracy) ... ok
+test_pending_and_ai_approvals_rejected (test_labels.LabelTests.test_pending_and_ai_approvals_rejected) ... ok
+test_unknown_and_old_query_scope_never_become_gold (test_labels.LabelTests.test_unknown_and_old_query_scope_never_become_gold) ... ok
+test_bootstrap_reproducibility_and_alignment (test_metrics.MetricsTests.test_bootstrap_reproducibility_and_alignment) ... ok
+test_even_repeats_and_inconsistent_run_ids_rejected (test_metrics.MetricsTests.test_even_repeats_and_inconsistent_run_ids_rejected) ... ok
+test_invalid_log_shapes_and_boolean_strings (test_metrics.MetricsTests.test_invalid_log_shapes_and_boolean_strings) ... ok
+test_known_effect_direction_and_f1 (test_metrics.MetricsTests.test_known_effect_direction_and_f1) ... ok
+test_known_noise_with_injected_effect (test_metrics.MetricsTests.test_known_noise_with_injected_effect) ... ok
+test_negative_effect_is_not_clamped (test_metrics.MetricsTests.test_negative_effect_is_not_clamped) ... ok
+test_no_savings_and_unlabeled (test_metrics.MetricsTests.test_no_savings_and_unlabeled) ... ok
+test_fresh_requests_and_exact_usage (test_models.OllamaTests.test_fresh_requests_and_exact_usage) ... ok
+test_retry_counts_include_every_submitted_request (test_models.OllamaTests.test_retry_counts_include_every_submitted_request) ... ok
+test_schema_reaches_ollama_format (test_models.OllamaTests.test_schema_reaches_ollama_format) ... ok
+test_transport_error_does_not_retry (test_models.OllamaTests.test_transport_error_does_not_retry) ... ok
+test_truncated_and_empty_completions_rejected (test_models.OllamaTests.test_truncated_and_empty_completions_rejected) ... ok
+test_validation_errors_never_retry_and_usage_is_retained (test_models.OllamaTests.test_validation_errors_never_retry_and_usage_is_retained) ... ok
+test_batch_ceil_and_alignment (test_plans.PlanTests.test_batch_ceil_and_alignment) ... ok
+test_batch_rejects_invalid_decisions (test_plans.PlanTests.test_batch_rejects_invalid_decisions) ... ok
+test_boolean_uses_explicit_answer_not_explanation (test_plans.PlanTests.test_boolean_uses_explicit_answer_not_explanation) ... ok
+test_cache_and_settings_restored_after_failure (test_plans.PlanTests.test_cache_and_settings_restored_after_failure) ... 2026-12-01 22:42:10,461 - INFO - 	 Failed to parse maybe: defaulting to True
+ok
+test_catalog_and_baselines (test_plans.PlanTests.test_catalog_and_baselines) ... ok
+test_duplicate_ids_rejected (test_plans.PlanTests.test_duplicate_ids_rejected) ... ok
+test_filtermap_outputs_and_counts (test_plans.PlanTests.test_filtermap_outputs_and_counts) ... ok
+test_filtermap_rejects_malformed_response (test_plans.PlanTests.test_filtermap_rejects_malformed_response) ... ok
+test_fuse_matches_original_prompt (test_plans.PlanTests.test_fuse_matches_original_prompt) ... ok
+test_json_with_explanation_and_ambiguous_answers (test_plans.PlanTests.test_json_with_explanation_and_ambiguous_answers) ... ok
+test_keyed_batch_schema_and_completeness (test_plans.PlanTests.test_keyed_batch_schema_and_completeness) ... ok
+test_original_raw_tokens_and_no_gold_in_prompt (test_plans.PlanTests.test_original_raw_tokens_and_no_gold_in_prompt) ... ok
+test_pushdown_expands_and_preserves_prompt (test_plans.PlanTests.test_pushdown_expands_and_preserves_prompt) ... ok
+test_rejected_map_values_discarded_and_retained_values_validated (test_plans.PlanTests.test_rejected_map_values_discarded_and_retained_values_validated) ... ok
+test_reorder_preserves_each_condition_prompt (test_plans.PlanTests.test_reorder_preserves_each_condition_prompt) ... ok
+test_reruns_do_not_cache (test_plans.PlanTests.test_reruns_do_not_cache) ... ok
+test_split_empty_survivors_and_empty_input (test_plans.PlanTests.test_split_empty_survivors_and_empty_input) ... ok
+test_split_only_filters_survivors (test_plans.PlanTests.test_split_only_filters_survivors) ... ok
+test_structured_value_preserves_literal_answer_text (test_plans.PlanTests.test_structured_value_preserves_literal_answer_text) ... ok
+test_enrichment_reproducible_and_gold_unchanged (test_preflight.PreflightTests.test_enrichment_reproducible_and_gold_unchanged) ... ok
+test_insufficient_support_stops_before_model_calls (test_preflight.PreflightTests.test_insufficient_support_stops_before_model_calls) ... ok
+test_repeated_audit_preserves_matching_human_review (test_preflight.PreflightTests.test_repeated_audit_preserves_matching_human_review) ... ok
+test_visibility_is_only_a_screen_and_never_a_label (test_preflight.PreflightTests.test_visibility_is_only_a_screen_and_never_a_label) ... ok
+
+----------------------------------------------------------------------
+Ran 61 tests in 7.725s
+
+OK

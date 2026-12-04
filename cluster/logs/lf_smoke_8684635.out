@@ -1,0 +1,14 @@
+[smoke] node gammagpu01.umiacs.umd.edu ollama {"version":"0.40.16"} query movie_batch_positive plan original
+NVIDIA RTX A5000, 24564 MiB
+[smoke] digest qwen2.5:7b MATCHES validation
+[smoke] digest llama3.2:3b MATCHES validation
+Wrote 200 decisions; 200 calls to /fs/nexus-scratch/jjohn111/lotus_fidelity/smoke/8684635_qwen2_5_7b
+[smoke] qwen2.5:7b done in 218 s
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+movie_batch_positive,original,ollama_chat/qwen2.5:7b,0,200,24121,4135,189.5729162439966
+Wrote 200 decisions; 200 calls to /fs/nexus-scratch/jjohn111/lotus_fidelity/smoke/8684635_llama3_2_3b
+[smoke] llama3.2:3b done in 215 s
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+movie_batch_positive,original,ollama_chat/llama3.2:3b,0,200,26272,6644,199.18440371900215
+9763 MiB
+[smoke] finished 2026-12-01T22:50:33-05:00

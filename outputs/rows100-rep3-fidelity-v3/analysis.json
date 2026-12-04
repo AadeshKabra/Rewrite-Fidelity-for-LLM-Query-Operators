@@ -1,0 +1,14 @@
+{
+  "n_bootstrap": 1000,
+  "seed": 724,
+  "analysis_source_sha256": "acc90b67176318c26f2c48e7c45005881494f66f81f0d8946839e4e482a14ea8",
+  "metrics_source_sha256": "07d849b036cb8fa21fefe04ae1a46f4df93ba893d108272d49e965e9488b7398",
+  "aggregation": "equal weight per query/model comparison within rule; paired row bootstrap within each query; no query resampling",
+  "ratio": "sum of majority-changed rows / sum of mean calls saved; N/A if denominator <=0",
+  "missing_comparisons": [],
+  "n_complete_comparisons": 124,
+  "biomedical_reference_policy": "human-approved abstract labels only; no report/lexical/AI fallback",
+  "biomedical_accuracy_withheld_comparisons": 66,
+  "failed_attempts": 0,
+  "failed_attempt_submitted_requests": 0
+}

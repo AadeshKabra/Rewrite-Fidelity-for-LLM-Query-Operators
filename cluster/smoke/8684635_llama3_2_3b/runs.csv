@@ -1,0 +1,2 @@
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+movie_batch_positive,original,ollama_chat/llama3.2:3b,0,200,26272,6644,199.18440371900215

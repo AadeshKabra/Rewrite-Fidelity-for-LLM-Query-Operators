@@ -1,0 +1,22 @@
+[smoke] node gammagpu04.umiacs.umd.edu ollama {"version":"0.40.16"} query bio_01 plan original batch10
+NVIDIA RTX A5000, 24564 MiB
+[smoke] digest qwen2.5:7b MATCHES validation
+[smoke] digest llama3.2:3b MATCHES validation
+Wrote 200 decisions; 200 calls to /fs/nexus-scratch/jjohn111/lotus_fidelity/smoke/8694934_bio_01_original_qwen2_5_7b
+[smoke] original qwen2.5:7b done in 310 s
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+bio_01,original,ollama_chat/qwen2.5:7b,0,200,87748,8002,267.64614261698443
+Wrote 200 decisions; 200 calls to /fs/nexus-scratch/jjohn111/lotus_fidelity/smoke/8694934_bio_01_original_llama3_2_3b
+[smoke] original llama3.2:3b done in 212 s
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+bio_01,original,ollama_chat/llama3.2:3b,0,200,88053,6636,195.76233365398366
+Wrote 200 decisions; 20 calls to /fs/nexus-scratch/jjohn111/lotus_fidelity/smoke/8694934_bio_01_batch10_qwen2_5_7b
+[smoke] batch10 qwen2.5:7b done in 129 s
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+bio_01,batch10,ollama_chat/qwen2.5:7b,0,20,70704,3456,110.19048429699615
+Wrote 200 decisions; 20 calls to /fs/nexus-scratch/jjohn111/lotus_fidelity/smoke/8694934_bio_01_batch10_llama3_2_3b
+[smoke] batch10 llama3.2:3b done in 80 s
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+bio_01,batch10,ollama_chat/llama3.2:3b,0,20,68043,2232,62.944389857002534
+9797 MiB
+[smoke] finished 2026-12-02T16:12:07-05:00
