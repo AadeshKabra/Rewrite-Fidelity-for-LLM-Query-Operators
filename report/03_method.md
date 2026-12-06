@@ -48,7 +48,7 @@ Let a query be a conjunction of conditions $c_1 \wedge c_2$.
 
 ### 3.4 Repeated execution
 
-Each plan runs $k=5$ times per model on the identical set of rows. The number of repeats must be odd so that majority votes cannot tie.
+Each plan runs $k=5$ times per model on the identical set of rows. The number of repeats must be odd so that majority votes cannot tie. Because of compute time, the run reported here uses $k=3$ on the first 100 rows of each sample (see Experimental Setup).
 
 **Controls come first.** All reorder and pushdown runs for both models finish before any experimental rewrite runs. A control *fails* if its 95% bootstrap interval for the noise-adjusted effect (§3.5) excludes zero **and** the magnitude of that effect exceeds a tolerance of 0.01. If any control fails, execution stops, and no experimental rewrite is interpreted. Passing the control gate means only that no effect was detected; it is not a proof of equivalence.
 

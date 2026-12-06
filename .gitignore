@@ -16,3 +16,7 @@ data/*
 # Outputs: track summaries (CSV, JSON, report, figures), never raw per-run artifacts
 outputs/**/artifacts/
 outputs/**/errors/
+
+# Stopped partial run of the full design (not used in the report)
+outputs/full20-fidelity-v3/
+outputs/full20-run.log

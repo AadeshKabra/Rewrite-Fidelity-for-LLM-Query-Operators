@@ -5,27 +5,25 @@
 
 \subsection{Hardware and software}
 
-All experiments run on a single laptop:
-\begin{itemize}
-  \item an NVIDIA RTX 4050 Laptop GPU with 6\,GB VRAM;
-  \item an Intel Core i5-13420H CPU;
-  \item 16\,GB RAM.
-\end{itemize}
-Models are served by Ollama 0.40.16 and pinned by weight digest (Qwen2.5-7B \texttt{845dbda0ea48}, Llama-3.2-3B \texttt{a80c4f17acd5}). The software stack is LOTUS 1.2.4 on Python 3.11. Llama-3.2-3B fits entirely in GPU memory. Qwen2.5-7B, at a 16k context, is partly offloaded to the CPU, which makes it the slower of the two models. Only one model is held in memory at a time: the runner finishes all runs for one model before loading the next.
+We used two machines. The pilot stages (S1--S4 below) ran on a single laptop with an NVIDIA RTX 4050 Laptop GPU (6\,GB VRAM), an Intel Core i5-13420H CPU and 16\,GB RAM. On this laptop Qwen2.5-7B, at a 16k context, does not fit in GPU memory and is partly offloaded to the CPU.
 
-\subsection{Experiments conducted so far}
+The final run (S5) ran on the UMIACS Nexus cluster, on one NVIDIA RTX A5000 GPU (24\,GB) in a single Slurm job. Both models fit in GPU memory together (9.8\,GB). Ollama runs inside the job and serves only that job.
+
+Both machines use the same software and models. Models are served by Ollama 0.40.16 and pinned by weight digest (Qwen2.5-7B \texttt{845dbda0ea48}, Llama-3.2-3B \texttt{a80c4f17acd5}, both Q4\_K\_M). The digests were checked again inside the cluster job. The software stack is LOTUS 1.2.4 on Python 3.11, installed from the same version lock file.
+
+\subsection{Experiments conducted}
 \label{sec:runs-so-far}
 
-We built up to the main experiment in stages. Each stage tested a larger part of the pipeline than the one before. Table~\ref{tab:runs-so-far} summarizes them.
+We built up to the final experiment in stages. Each stage tested a larger part of the pipeline than the one before. Table~\ref{tab:runs-so-far} summarizes them.
 
 \begin{table}[t]
   \centering
   \small
-  \caption{Runs completed before and during this report. Rows are per dataset; join rows are in parentheses.}
+  \caption{All runs. Rows are per dataset; join rows are in parentheses. S5 is the run reported in Section~\ref{sec:results}.}
   \label{tab:runs-so-far}
   \begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}X
                                   >{\centering\arraybackslash}p{0.75cm}
-                                  >{\centering\arraybackslash}p{0.9cm}
+                                  >{\centering\arraybackslash}p{0.95cm}
                                   >{\centering\arraybackslash}p{0.55cm}
                                   >{\raggedright\arraybackslash}p{1.6cm}@{}}
     \toprule
@@ -35,56 +33,62 @@ We built up to the main experiment in stages. Each stage tested a larger part of
     \addlinespace
     S2 Validation after fixes & 4 & 10 (11) & 3 & 66/66 runs; controls passed \\
     \addlinespace
-    S3 Timing test (our hardware) & 3 & 20 (21) & 3 & controls passed; speed measured \\
+    S3 Timing test (laptop) & 3 & 20 (21) & 3 & controls passed; speed measured \\
     \addlinespace
-    S4 Preliminary run & 20 & 40 (42) & 3 & 492/492 runs; controls passed \\
+    S4 Preliminary run (laptop) & 20 & 40 (42) & 3 & 492/492 runs; controls passed \\
+    \addlinespace
+    S5 Final run (cluster) & 20 & 100 (104) & 3 & 492/492 runs; controls passed \\
     \bottomrule
   \end{tabularx}
 \end{table}
 
-\paragraph{Offline verification.} Before any model calls, the harness passes an automated suite of 61 tests. The tests check plan construction, response parsing, failure handling and the metric code. The metric checks use synthetic decision logs with known zero, noise-only and injected effects.
+\paragraph{Offline verification.} Before any model calls, the harness passes an automated suite of 61 tests. The tests check plan construction, response parsing, failure handling and the metric code. The metric checks use synthetic decision logs with known zero, noise-only and injected effects. The suite was rerun and passed on the cluster before S5.
 
-\paragraph{S1: Exploratory pilot.} The first pilot ran 5 queries on both models with 5 repeats, on 20 rows per dataset. It used an earlier wording of the BioDEX conditions. Of 160 planned runs, 125 produced valid outputs and 2{,}755 requests were made. All six control comparisons showed zero effect. Split and fuse showed a macro noise-adjusted effect of 11.25 percentage points (95\% CI [5.00, 17.50]): the split plan was \emph{stricter}, and it cost 5.75 more calls per run. However, \textbf{no batching comparison was valid}. Batched responses omitted row IDs, added prose around the JSON, or were truncated. This pilot led to two fixes before the next stage:
+\paragraph{S1: Exploratory pilot.} The first pilot ran 5 queries on both models with 5 repeats, on 20 rows per dataset. It used an earlier wording of the BioDEX conditions. Of 160 planned runs, 125 produced valid outputs and 2{,}755 requests were made. All six control comparisons showed zero effect. However, \textbf{no batching comparison was valid}. Batched responses omitted row IDs, added prose around the JSON, or were truncated. This pilot led to two fixes before the next stage:
 \begin{itemize}
   \item schema-constrained JSON output for batch and fused plans, keyed by every expected row ID;
   \item stricter parsing that never turns a malformed or missing answer into \emph{false}.
 \end{itemize}
 
-\paragraph{S2: Integration validation after the fixes.} A small run with 4 queries, 10 rows (11 join rows) and 3 repeats completed all 66 of its 66 planned runs, with 600 requests and 72 valid structured outputs. Controls passed. On this small sample, batching changed 12.5 percentage points of decisions and filter+map fusion 15 percentage points. Split and fuse showed no change for the single conjunction query tested. This stage confirms that every plan type now produces valid output end to end. Its numbers are too small to interpret as results.
+\paragraph{S2: Integration validation after the fixes.} A small run with 4 queries, 10 rows (11 join rows) and 3 repeats completed all 66 of its 66 planned runs, with 600 requests and 72 valid structured outputs. Controls passed. This stage confirms that every plan type produces valid output end to end. Its numbers are too small to interpret as results.
 
-\paragraph{S3: Timing test on our hardware.} We reproduced the environment on our own laptop and ran 3 queries (one conjunction, one batching and one pushdown) with 20 rows and 3 repeats. The first attempt failed with HTTP~500 errors from Ollama. The cause was running out of host memory while loading Qwen2.5-7B, which does not fit in 6\,GB of VRAM at a 16k context. Freeing system memory resolved it. The control phase then passed, and we measured about 1.8\,s per call for Qwen2.5-7B and 0.9\,s per call for Llama-3.2-3B. Extrapolating from these speeds, the full design would take roughly 50--70 hours, which is why we chose the reduced preliminary run below.
+\paragraph{S3: Timing test on the laptop.} We ran 3 queries (one conjunction, one batching and one pushdown) with 20 rows and 3 repeats. We measured about 1.8\,s per call for Qwen2.5-7B and 0.9\,s per call for Llama-3.2-3B. At these speeds the full design would take roughly 50--70 hours.
 
-S1 and S2 used an earlier version of the prompts and data sample, so their numbers are \emph{not} pooled with the preliminary run. They are reported only to document how the pipeline was validated.
+\paragraph{S4: Preliminary run.} For the intermediate report we ran all 20 queries on the first 40 rows of each dataset with 3 repeats. All 492 plan runs and all 124 comparisons completed, and the controls passed. It made 17{,}151 calls in 6.9 hours of model time. Its findings are summarized in the intermediate report; Section~\ref{sec:results} checks whether they hold at 2.5 times the sample size.
 
-\subsection{Preliminary run}
+S1 and S2 used an earlier version of the prompts and data sample, and S4 used a subset of the S5 rows. None of these runs is pooled with S5. They are reported only to document how the pipeline was validated.
 
-The full design (Section~\ref{sec:method}) has 820 plan runs and an estimated 131k--195k LLM calls. It takes roughly 50--70 hours on this hardware. For this intermediate report, we therefore run a reduced version of the full design. It differs only in the number of rows and repeats (Table~\ref{tab:prelim}).
+\subsection{Final run and deviation from the full design}
+\label{sec:final-run}
+
+The full design (Section~\ref{sec:method}) has 200 rows per dataset, 5 repeats, 820 plan runs and an estimated 131k--195k LLM calls. At the laptop speeds measured in S3 it would take 50--70 hours of model time; a partial attempt on the laptop was stopped after about 400 of the 820 plan runs, mostly control plans. We therefore moved to the cluster. Before choosing the final settings we timed one movie and one BioDEX query on all 200 rows on the cluster GPU (about 1.0--1.3\,s per single-row call and 3--6\,s per ten-row batch). At these speeds the full design would still need at least 36--54 GPU-hours, more than the one-day limit of a cluster job and the time remaining in the semester allowed. We therefore ran the largest reduced version expected to finish within one GPU job. It differs from the full design only in the number of rows and repeats (Table~\ref{tab:prelim}).
 
 \begin{table}[t]
   \centering
   \small
-  \caption{Full design vs.\ the preliminary run reported here.}
+  \caption{Full design vs.\ the runs reported here.}
   \label{tab:prelim}
   \begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}X
-                                  >{\raggedright\arraybackslash}p{1.9cm}
-                                  >{\raggedright\arraybackslash}p{1.9cm}@{}}
+                                  >{\raggedright\arraybackslash}p{1.35cm}
+                                  >{\raggedright\arraybackslash}p{1.35cm}
+                                  >{\raggedright\arraybackslash}p{1.35cm}@{}}
     \toprule
-    Setting & Full design & Preliminary \\
+    Setting & Full design & S4 (prelim.) & S5 (final) \\
     \midrule
-    Queries / plan combinations & 20 / 82 & 20 / 82 \\
-    Models & 2 & 2 \\
-    Rows per dataset & 200 & first 40 \\
-    Join rows & 200 & 42 (from 40 reviews) \\
-    Repeats per plan & 5 & 3 \\
-    Plan runs & 820 & 492 \\
-    Temperature / context & 0 / 16k & 0 / 16k \\
+    Queries / plan combinations & 20 / 82 & 20 / 82 & 20 / 82 \\
+    Models & 2 & 2 & 2 \\
+    Rows per dataset & 200 & first 40 & first 100 \\
+    Join rows & 200 & 42 (40 reviews) & 104 (100 reviews) \\
+    Repeats per plan & 5 & 3 & 3 \\
+    Plan runs & 820 & 492 & 492 \\
+    Temperature / context & 0 / 16k & 0 / 16k & 0 / 16k \\
     \bottomrule
   \end{tabularx}
 \end{table}
 
-The 40 rows are the first 40 rows of each frozen sample, in its fixed order. For the join dataset, we keep the first 40 base reviews together with all of their joined rows, so that the join still produces more than one output row for some reviews. Three repeats is the smallest odd number the majority-vote definition of direction allows.
+The 100 rows are the first 100 rows of each frozen sample, in its fixed order. For the join dataset, we keep the first 100 base reviews together with all of their joined rows, so that the join still produces more than one output row for some reviews. Three repeats is the smallest odd number the majority-vote definition of direction allows. We kept three repeats because run-to-run noise in S4 was close to zero, so additional repeats would add little; Section~\ref{sec:results} confirms that noise stayed near zero in S5. Using more rows instead narrows the row-bootstrap intervals. Code, prompts, data, models and all other settings are identical to the full design.
 
-The run uses \texttt{--continue-on-error}. If an experimental plan run fails (for example, a batch response that is missing a row ID), the failure is logged with its raw response and the remaining runs continue. Controls still stop the experiment on any failure. Comparisons with a missing run are excluded and reported, rather than imputed.
+The runner stops on any failed plan run. This setting never triggered in S5, because no run failed.
 
 \subsection{Procedure}
 
@@ -95,22 +99,14 @@ Execution proceeds in two phases.
 \end{enumerate}
 Within each phase, the runner completes one model before starting the other. For each query it alternates between plans within a repeat, so that slow drift in the serving environment affects every plan equally.
 
-\subsection{Completion and cost}
+\subsection{Completion and cost of the final run}
 
 \begin{itemize}
-  \item \textbf{Coverage.} All \textbf{492 of 492} planned plan runs completed, with \textbf{0 failed attempts}. That gives 19{,}728 row decisions and all 124 planned comparisons. Every batched and fused response satisfied its output schema, so no comparison had to be excluded.
+  \item \textbf{Coverage.} All \textbf{492 of 492} planned plan runs completed, with \textbf{0 failed attempts}. That gives 49{,}296 row decisions and all 124 planned comparisons. Every batched and fused response satisfied its output schema, so no comparison had to be excluded.
   \item \textbf{Controls.} The control gate \textbf{passed}. All 32 control comparisons (reorder and pushdown) show a noise-adjusted effect of exactly 0 and a self-disagreement of 0.
-  \item \textbf{Cost.} The run made 17{,}151 LLM calls and used 5.80M tokens (5.18M input, 0.63M output). Model time totalled 6.9 hours: Qwen2.5-7B took 5.4\,h at about 2.2\,s per call, and Llama-3.2-3B took 1.5\,h at about 0.6\,s per call.
+  \item \textbf{Cost.} The run made 42{,}810 LLM calls and used 14.8M tokens (13.2M input, 1.56M output). Model time totalled 13.6 hours in one 13\,h\,36\,min job: Qwen2.5-7B took 7.5\,h at about 1.2\,s per call, and Llama-3.2-3B took 6.1\,h at about 1.0\,s per call.
 \end{itemize}
 
-\subsection{Outputs}
+\subsection{Analysis outputs}
 
-For every comparison the analysis reports:
-\begin{itemize}
-  \item the two noise floors;
-  \item the noise-adjusted rewrite effect with its bootstrap interval;
-  \item looser and stricter row counts;
-  \item calls and tokens per run;
-  \item calls saved, and changed rows per call saved.
-\end{itemize}
-Results are reported per query and model, and as macro averages per rule. We also export ``borderline'' rows, whose decision changed under a rewrite, for qualitative inspection.
+For each of the 124 comparisons, the analysis computes the metrics of Section~\ref{sec:metrics}: the two noise floors, the noise-adjusted rewrite effect with its bootstrap interval, looser and stricter row counts, calls and tokens per run, calls saved, and changed rows per call saved. These are aggregated as macro averages per rule, and broken down by dataset, condition type and model. The analysis also exports every ``borderline'' row, whose majority decision changed under a rewrite, together with both raw model responses, for qualitative inspection.
