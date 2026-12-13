@@ -3,7 +3,7 @@
 **Medical accuracy correction (protocol v3):** prior BioDEX F1 used report-coded
 tags for abstract-only input and is withdrawn. Current reports withhold it until
 a separate matching human-approved abstract reference exists. Row disagreement,
-cost and movie accuracy remain usable. See the review workflow at the top of README.md.
+cost and movie accuracy remain usable. See the review workflow at the top of DEVELOPER_NOTES.md.
 
 The correction and AI draft validation are covered by 61 passing tests. Both published
 pilot reports were regenerated; their raw decisions and source report labels
@@ -29,7 +29,7 @@ See `reviews/medical-ai-drafts-v3/FINDINGS.md` and
 `outputs/medical-ai-draft-assessment/verification.json`.
 
 Plan side implemented November 18, 2026; measurement added November 19, 2026.
-See [README.md](README.md) for commands and the
+See [DEVELOPER_NOTES.md](DEVELOPER_NOTES.md) for commands and the
 callable interface; [HANDOFF.md](HANDOFF.md) remains the research specification.
 
 Completed:

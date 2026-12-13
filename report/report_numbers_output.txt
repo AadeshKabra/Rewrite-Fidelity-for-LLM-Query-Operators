@@ -1,0 +1,120 @@
+
+======================================================================
+1. Token savings by rule (summed over all runs of the rule's plan pairs)
+======================================================================
+     rule  total_saved_%  input_saved_%  output_saved_%
+ batching           34.6           29.2            69.3
+filtermap            2.6            0.6            24.0
+     fuse           -3.6            1.3           -52.9
+    split            3.5           -1.3            34.8
+  reorder            1.6            2.3            -5.8
+ pushdown            4.0            3.9             4.2
+
+======================================================================
+2. Query-level 95% bootstrap intervals of the rule effect (pp), 10,000 resamples
+======================================================================
+     rule  n_queries                query_ci
+ batching         16             [8.4, 24.1]
+filtermap          2 not given (two queries)
+     fuse         14             [2.9, 12.1]
+    split         14             [2.8, 12.0]
+  reorder         14              [0.0, 0.0]
+ pushdown          2 not given (two queries)
+
+======================================================================
+3. Rows kept by each query's original plan, by majority, out of all (row, model) decisions
+======================================================================
+               query          plan  kept  of  kept_%
+              bio_01      original     1 200     0.5
+              bio_02      original     0 200     0.0
+              bio_03      original     0 200     0.0
+              bio_04      original     1 200     0.5
+              bio_05      original     0 200     0.0
+              bio_06      original     1 200     0.5
+              bio_07      original     2 200     1.0
+              bio_08      original     6 200     3.0
+      bio_map_nausea      original     2 200     1.0
+            movie_01      original    50 200    25.0
+            movie_02      original    41 200    20.5
+            movie_03      original    60 200    30.0
+            movie_04      original    27 200    13.5
+            movie_05      original    21 200    10.5
+            movie_06      original    31 200    15.5
+movie_batch_negative      original    48 200    24.0
+movie_batch_positive      original   102 200    51.0
+  movie_map_positive      original   102 200    51.0
+ movie_push_negative pushdown_orig    52 208    25.0
+ movie_push_positive pushdown_orig   112 208    53.8
+
+======================================================================
+4. Result sets (Table 5): mean rows kept, original -> rewrite, and Jaccard overlap
+======================================================================
+                  kept_O  kept_R  overlap  n_nonempty   n
+rule      data                                           
+batching  BioDEX    0.69    1.06     0.12           9  16
+          Movie    23.75   39.19     0.33          16  16
+filtermap BioDEX    1.00    2.50     0.50           2   2
+          Movie    51.00   66.50     0.76           2   2
+fuse      BioDEX    0.25    0.69     0.23           7  16
+          Movie     3.08   19.17     0.19          12  12
+pushdown  Movie    41.00   41.00     1.00           4   4
+reorder   BioDEX    0.25    0.25     1.00           2  16
+          Movie     3.08    3.08     1.00           8  12
+split     BioDEX    0.69    0.25     0.23           7  16
+          Movie    19.17    3.08     0.19          12  12
+
+Movie split, per comparison (Llama split returned no rows on 4 of 6):
+   query model  kept_O  kept_R  jaccard
+movie_01 Llama      30       2     0.07
+movie_01  Qwen      20      12     0.60
+movie_02 Llama      18       1     0.06
+movie_02  Qwen      23       4     0.17
+movie_03 Llama      18       0     0.00
+movie_03  Qwen      42       4     0.10
+movie_04 Llama      19       0     0.00
+movie_04  Qwen       8       4     0.50
+movie_05 Llama      12       0     0.00
+movie_05  Qwen       9       6     0.67
+movie_06 Llama       3       0     0.00
+movie_06  Qwen      28       4     0.14
+
+======================================================================
+5. Batching on movie reviews: changed (row, model) decisions by position in the batch
+======================================================================
+model     Llama  Qwen  Both
+position                   
+1          16.0  14.0  15.0
+2          56.0  20.0  38.0
+3          59.0  20.0  39.0
+4          39.0  16.0  28.0
+5          39.0  18.0  28.0
+6          36.0  16.0  26.0
+7          51.0  21.0  36.0
+8          35.0  18.0  26.0
+9          56.0  22.0  39.0
+10         56.0  18.0  37.0
+
+======================================================================
+6. Answer style on conjunctions: share of filter responses with text after the Answer line
+======================================================================
+split: logged response record per row = 184 chars (model text only: 138)
+fuse: logged response record per row = 263 chars (model text only: 222)
+ plan model  justified_%
+split Llama           91
+split  Qwen           29
+ fuse Llama           99
+ fuse  Qwen           84
+
+======================================================================
+7. Changed movie decisions checked against SemBench sentiment labels
+======================================================================
+batching   changed=501 labeled=77 original_right=40 rewrite_right=37
+filtermap  changed=31 labeled=31 original_right=3 rewrite_right=28
+
+======================================================================
+8. Laptop concurrency check (Limitations): Llama-3.2-3B, serial vs. two concurrent processes
+======================================================================
+serial     movie_push_negative    effect= 0.00 pp  rows not unanimous across repeats (O, R)=(0, 0)
+serial     movie_batch_negative   effect=33.33 pp  rows not unanimous across repeats (O, R)=(0, 3)
+concurrent movie_push_negative    effect= 0.02 pp  rows not unanimous across repeats (O, R)=(1, 1)
+concurrent movie_batch_negative   effect=30.73 pp  rows not unanimous across repeats (O, R)=(0, 6)
