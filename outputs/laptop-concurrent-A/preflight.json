@@ -1,0 +1,15 @@
+{
+  "support_ready": true,
+  "blocked_queries": [],
+  "min_positives": 10,
+  "report_support_ready": true,
+  "report_blocked_queries": [],
+  "accuracy_ready": true,
+  "accuracy_blocked_queries": [],
+  "min_negatives": 10,
+  "human_visibility_review_complete": true,
+  "unreviewed_positive_conditions": 0,
+  "human_marked_not_visible": 0,
+  "interpretation": "Lexical hits do not establish visibility or drug causality. Gold labels are never changed.",
+  "evidence_patterns_sha256": "fee33dc7b6ffe30e01bb55651ad22ee74f35409404e137567a36309696803a0e"
+}

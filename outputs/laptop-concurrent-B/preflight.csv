@@ -1,0 +1,3 @@
+query_id,dataset,n_rows,gold_positives,gold_negatives,support_status,positive_rows_with_condition_mentions,report_gold_positives,report_gold_negatives,accuracy_reference
+movie_push_negative,movie_join,104,27,77,sufficient_support,,,,benchmark_sentiment
+movie_batch_negative,movie,100,25,75,sufficient_support,,,,benchmark_sentiment

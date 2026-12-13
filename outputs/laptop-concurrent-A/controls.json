@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "interpretation": "No detected control effect is not proof of equivalence, particularly on a small sample.",
+  "checks": [
+    {
+      "query_id": "movie_push_negative",
+      "model": "ollama_chat/llama3.2:3b",
+      "rule": "pushdown",
+      "status": "no_detected_effect",
+      "tolerance": 0.01,
+      "n_rows": 104,
+      "repeats": 3,
+      "self_original": 0.00641025641025641,
+      "self_rewrite": 0.00641025641025641,
+      "cross": 0.005341880341880342,
+      "rewrite_effect": -0.0010683760683760678,
+      "looser": 1,
+      "stricter": 0,
+      "rows_changed": 1,
+      "calls_original": 104.0,
+      "calls_rewrite": 100.0,
+      "calls_saved": 4.0,
+      "rows_changed_per_call_saved": 0.25,
+      "gold_n": 0,
+      "gold_positives": null,
+      "delta_f1": null,
+      "precision_original": null,
+      "recall_original": null,
+      "f1_original": null,
+      "precision_rewrite": null,
+      "recall_rewrite": null,
+      "f1_rewrite": null,
+      "rewrite_effect_ci_low": -0.0032051282051282033,
+      "rewrite_effect_ci_high": 0.0,
+      "looser_ci_low": 0.0,
+      "looser_ci_high": 3.0,
+      "stricter_ci_low": 0.0,
+      "stricter_ci_high": 0.0,
+      "rows_changed_per_call_saved_ci_low": 0.0,
+      "rows_changed_per_call_saved_ci_high": 0.75
+    }
+  ]
+}

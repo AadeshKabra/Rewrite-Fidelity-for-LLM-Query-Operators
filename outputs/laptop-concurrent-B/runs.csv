@@ -1,0 +1,13 @@
+query_id,plan_id,model,run_idx,n_llm_calls,input_tokens,output_tokens,wall_time_s
+movie_batch_negative,original,ollama_chat/llama3.2:3b,1,100,12881,3144,139.77518520000012
+movie_batch_negative,batch10,ollama_chat/llama3.2:3b,1,10,5603,994,48.01943949999986
+movie_push_negative,pushdown_orig,ollama_chat/llama3.2:3b,1,104,13985,3375,198.15890619999846
+movie_push_negative,pushdown,ollama_chat/llama3.2:3b,2,100,13435,3542,157.37103030000435
+movie_push_negative,pushdown,ollama_chat/llama3.2:3b,1,100,13435,3284,173.2197359999991
+movie_push_negative,pushdown,ollama_chat/llama3.2:3b,0,100,13435,3365,219.88403929999913
+movie_batch_negative,batch10,ollama_chat/llama3.2:3b,2,10,5603,1006,42.92751809999754
+movie_push_negative,pushdown_orig,ollama_chat/llama3.2:3b,2,104,13985,3350,155.26942250000138
+movie_batch_negative,batch10,ollama_chat/llama3.2:3b,0,10,5603,994,47.96272370000224
+movie_batch_negative,original,ollama_chat/llama3.2:3b,2,100,12881,3170,138.0551762000032
+movie_push_negative,pushdown_orig,ollama_chat/llama3.2:3b,0,104,13985,3392,230.69439599999896
+movie_batch_negative,original,ollama_chat/llama3.2:3b,0,100,12881,3318,147.98424420000083
